@@ -1,0 +1,233 @@
+{
+  "id": "bs-k12-tf-sedang-08",
+  "nama": "Bank Soal Sedang - Paket 8",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SEDANG",
+  "deskripsi": "Latihan penerapan translasi, refleksi, rotasi, dilatasi, dan matriks transformasi pada titik, garis, fungsi, serta bangun datar",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sedang-08-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $A(-4, 2)$ dicerminkan terhadap sumbu-$x$, lalu ditranslasikan oleh $T = (5, 3)$. Koordinat bayangan akhir titik $A$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(1, -5)" } ],
+        [ { "tipe": "paragraph", "text": "(9, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(-9, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 5)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan titik $A(-4, 2)$ terhadap sumbu-$x$ ($y \\rightarrow -y$)**" },
+        { "tipe": "formula_block", "latex": "A' = (-4, -2)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan $A'(-4, -2)$ oleh $T = (5, 3)$**" },
+        { "tipe": "formula_block", "latex": "A'' = (-4 + 5, -2 + 3) = (1, 1)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $A$ adalah **(1, 1)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $2x + 3y = 6$ dicerminkan terhadap garis $y = x$. Persamaan bayangan garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2x + 3y = 6" } ],
+        [ { "tipe": "paragraph", "text": "3x + 2y = 6" } ],
+        [ { "tipe": "paragraph", "text": "3x - 2y = 6" } ],
+        [ { "tipe": "paragraph", "text": "2x - 3y = 6" } ],
+        [ { "tipe": "paragraph", "text": "-3x + 2y = 6" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan aturan refleksi terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Tukarkan variabel $x$ dan $y$ menjadi $(x', y')$:" },
+        { "tipe": "formula_block", "latex": "x = y' \\quad \\text{dan} \\quad y = x'" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis $2x + 3y = 6$**" },
+        { "tipe": "formula_block", "latex": "2(y') + 3(x') = 6 \\Rightarrow 3x' + 2y' = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garis tersebut adalah **3x + 2y = 6**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Parabola $y = x^2 - 8x + 15$ digeser ke kiri sejauh $2$ satuan dan ke atas sejauh $3$ satuan. Koordinat titik puncak parabola hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(6, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(2, -4)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 2)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan koordinat titik puncak parabola awal $y = x^2 - 8x + 15$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-8}{2(1)} = 4" },
+        { "tipe": "formula_block", "latex": "y_p = (4)^2 - 8(4) + 15 = 16 - 32 + 15 = -1" },
+        { "tipe": "paragraph", "text": "Titik puncak awalnya adalah $P(4, -1)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser titik puncak ke kiri $2$ satuan dan ke atas $3$ satuan ($T = (-2, 3)$)**" },
+        { "tipe": "formula_block", "latex": "P' = (4 - 2, -1 + 3) = (2, 2)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik puncak parabola hasil pergeseran adalah **(2, 2)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $B(3, -4)$ dirotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$, lalu didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $k = 2$. Koordinat bayangan akhir titik $B$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(6, -8)" } ],
+        [ { "tipe": "paragraph", "text": "(-8, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 8)" } ],
+        [ { "tipe": "paragraph", "text": "(8, 6)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, 8)" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Rotasikan $B(3, -4)$ sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$**" },
+        { "tipe": "formula_block", "latex": "B' = (-(-4), 3) = (4, 3)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Dilatasikan $B'(4, 3)$ dengan pusat $O(0, 0)$ dan faktor skala $2$**" },
+        { "tipe": "formula_block", "latex": "B'' = (2(4), 2(3)) = (8, 6)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $B$ adalah **(8, 6)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2^{x + 1} - 3$ digeser ke kanan sejauh $2$ satuan dan ke atas sejauh $5$ satuan. Nilai fungsi hasil pergeseran tersebut saat $x = 3$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "18" } ],
+        [ { "tipe": "paragraph", "text": "12" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik setelah digeser ke kanan $2$ satuan ($x \\rightarrow x - 2$) dan ke atas $5$ satuan ($+5$)**" },
+        { "tipe": "formula_block", "latex": "y = 2^{(x - 2) + 1} - 3 + 5 = 2^{x - 1} + 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai fungsi saat $x = 3$**" },
+        { "tipe": "formula_block", "latex": "y(3) = 2^{3 - 1} + 2 = 2^2 + 2 = 4 + 2 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi hasil pergeseran tersebut saat $x = 3$ adalah **6**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $(x + 3)^2 + (y - 1)^2 = 9$ digeser oleh translasi $T = (4, -2)$. Koordinat titik pusat lingkaran bayangannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(-7, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(7, -3)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan koordinat titik pusat lingkaran awal**" },
+        { "tipe": "paragraph", "text": "Dari $(x + 3)^2 + (y - 1)^2 = 9$, titik pusat awalnya adalah $P(-3, 1)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan $P(-3, 1)$ oleh $T = (4, -2)$**" },
+        { "tipe": "formula_block", "latex": "P' = (-3 + 4, 1 + (-2)) = (1, -1)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik pusat lingkaran bayangannya adalah **(1, -1)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $g(x) = \\log_3(x + 2)$ digeser ke kanan sejauh $5$ satuan. Daerah asal (domain) grafik fungsi hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x > -2" } ],
+        [ { "tipe": "paragraph", "text": "x > 3" } ],
+        [ { "tipe": "paragraph", "text": "x > -7" } ],
+        [ { "tipe": "paragraph", "text": "x < 3" } ],
+        [ { "tipe": "paragraph", "text": "x > 5" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan fungsi setelah digeser ke kanan $5$ satuan ($x \\rightarrow x - 5$)**" },
+        { "tipe": "formula_block", "latex": "y = \\log_3((x - 5) + 2) = \\log_3(x - 3)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Terapkan syarat numerus logaritma harus positif**" },
+        { "tipe": "formula_block", "latex": "x - 3 > 0 \\Rightarrow x > 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, daerah asal grafik fungsi hasil pergeseran adalah **x > 3**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Segitiga dengan luas $15\\text{ cm}^2$ ditransformasikan oleh matriks $M = \\begin{pmatrix} 3 & 2 \\\\ 1 & 2 \\end{pmatrix}$. Luas segitiga bayangannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "30 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "75 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "60 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "45 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "90 cm^2" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan matriks transformasi $M$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (3)(2) - (2)(1) = 6 - 2 = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung luas segitiga bayangan**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}' = |\\det(M)| \\times \\text{Luas awal} = |4| \\times 15\\text{ cm}^2 = 60\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas segitiga bayangannya adalah **60 cm^2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $4x - y + 3 = 0$ dicerminkan terhadap sumbu-$x$. Persamaan bayangan garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "4x - y - 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y - 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "-4x + y + 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y + 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x + 4y + 3 = 0" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan aturan pencerminan terhadap sumbu-$x$ ($x \\rightarrow x'$ dan $y \\rightarrow -y'$)**" },
+        { "tipe": "formula_block", "latex": "4x' - (-y') + 3 = 0 \\Rightarrow 4x' + y' + 3 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garis tersebut adalah **4x + y + 3 = 0**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-08-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 6x + 12$ direfleksikan terhadap sumbu-$x$, lalu digeser ke atas sejauh $5$ satuan. Nilai maksimum grafik fungsi hasil transformasi tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "-3" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "-8" } ],
+        [ { "tipe": "paragraph", "text": "8" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan nilai minimum parabola awal $y = x^2 - 6x + 12$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-6}{2(1)} = 3 \\Rightarrow y_{\\text{min}} = (3)^2 - 6(3) + 12 = 9 - 18 + 12 = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan terhadap sumbu-$x$ lalu geser ke atas $5$ satuan**" },
+        { "tipe": "paragraph", "text": "Refleksi terhadap sumbu-$x$ mengubah nilai minimum $3$ menjadi nilai maksimum $-3$, lalu pergeseran ke atas $5$ satuan menambahkannya dengan $5$:" },
+        { "tipe": "formula_block", "latex": "y_{\\text{maks}} = -3 + 5 = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai maksimum grafik fungsi hasil transformasi tersebut adalah **2**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
