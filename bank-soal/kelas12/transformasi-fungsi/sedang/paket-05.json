@@ -1,0 +1,237 @@
+{
+  "id": "bs-k12-tf-sedang-05",
+  "nama": "Bank Soal Sedang - Paket 5",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SEDANG",
+  "deskripsi": "Penerapan translasi, refleksi, dan dilatasi pada fungsi eksponen dan logaritma beserta asimtot dan domainnya",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sedang-05-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2^{x + 1} - 4$ digeser ke kanan sejauh $3$ satuan dan ke atas sejauh $2$ satuan. Persamaan asimtot datar grafik fungsi hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = -2" } ],
+        [ { "tipe": "paragraph", "text": "y = -6" } ],
+        [ { "tipe": "paragraph", "text": "y = 2" } ],
+        [ { "tipe": "paragraph", "text": "y = -4" } ],
+        [ { "tipe": "paragraph", "text": "y = 4" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik setelah digeser ke kanan $3$ satuan dan ke atas $2$ satuan**" },
+        { "tipe": "formula_block", "latex": "y = 2^{(x - 3) + 1} - 4 + 2 = 2^{x - 2} - 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan asimtot datar fungsi eksponen**" },
+        { "tipe": "paragraph", "text": "Saat $x \\rightarrow -\\infty$, nilai $2^{x - 2} \\rightarrow 0$, sehingga $y \\rightarrow -2$." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan asimtot datar grafik fungsi hasil pergeseran adalah **y = -2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $g(x) = \\log_2(x - 3) + 1$ dicerminkan terhadap garis $y = x$. Persamaan grafik fungsi hasil pencerminan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = 2^(x + 1) + 3" } ],
+        [ { "tipe": "paragraph", "text": "y = 2^(x - 1) + 3" } ],
+        [ { "tipe": "paragraph", "text": "y = 2^(x - 3) + 1" } ],
+        [ { "tipe": "paragraph", "text": "y = 2^(x + 3) - 1" } ],
+        [ { "tipe": "paragraph", "text": "y = (1/2)^(x - 1) + 3" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tukarkan variabel $x$ dan $y$ pada persamaan $y = \\log_2(x - 3) + 1$**" },
+        { "tipe": "formula_block", "latex": "x = \\log_2(y - 3) + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Ubah bentuk logaritma ke bentuk eksponen dan selesaikan untuk $y$**" },
+        { "tipe": "formula_block", "latex": "\\log_2(y - 3) = x - 1 \\Rightarrow y - 3 = 2^{x - 1}" },
+        { "tipe": "formula_block", "latex": "y = 2^{x - 1} + 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan grafik fungsi hasil pencerminan tersebut adalah **y = 2^(x - 1) + 3**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 3^{x - 1} + 2$ dicerminkan terhadap sumbu-$x$, lalu digeser ke atas sejauh $5$ satuan. Nilai fungsi hasil transformasi tersebut saat $x = 1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "8" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan $y = 3^{x - 1} + 2$ terhadap sumbu-$x$ ($y \\rightarrow -y$)**" },
+        { "tipe": "formula_block", "latex": "y_1 = -(3^{x - 1} + 2) = -3^{x - 1} - 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser ke atas sejauh $5$ satuan ($+5$)**" },
+        { "tipe": "formula_block", "latex": "y_2 = -3^{x - 1} - 2 + 5 = -3^{x - 1} + 3" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai fungsi saat $x = 1$**" },
+        { "tipe": "formula_block", "latex": "y_2(1) = -3^{1 - 1} + 3 = -3^0 + 3 = -1 + 3 = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi hasil transformasi saat $x = 1$ adalah **2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $h(x) = \\log_5(x + 2)$ digeser ke kanan sejauh $4$ satuan. Daerah asal (domain) grafik fungsi hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x > -2" } ],
+        [ { "tipe": "paragraph", "text": "x > -6" } ],
+        [ { "tipe": "paragraph", "text": "x > 6" } ],
+        [ { "tipe": "paragraph", "text": "x > 2" } ],
+        [ { "tipe": "paragraph", "text": "x < 2" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan fungsi setelah digeser ke kanan $4$ satuan ($x \\rightarrow x - 4$)**" },
+        { "tipe": "formula_block", "latex": "y = \\log_5((x - 4) + 2) = \\log_5(x - 2)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Terapkan syarat numerus logaritma harus positif**" },
+        { "tipe": "formula_block", "latex": "x - 2 > 0 \\Rightarrow x > 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, daerah asal grafik fungsi hasil pergeseran adalah **x > 2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2^x$ diregangkan secara vertikal dengan faktor skala $3$, lalu digeser ke kiri sejauh $1$ satuan. Nilai $f_{\\text{baru}}(2)$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "12" } ],
+        [ { "tipe": "paragraph", "text": "18" } ],
+        [ { "tipe": "paragraph", "text": "9" } ],
+        [ { "tipe": "paragraph", "text": "24" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Regangkan secara vertikal dengan faktor skala $3$**" },
+        { "tipe": "formula_block", "latex": "y_1 = 3 \\cdot 2^x" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser ke kiri sejauh $1$ satuan ($x \\rightarrow x + 1$)**" },
+        { "tipe": "formula_block", "latex": "f_{\\text{baru}}(x) = 3 \\cdot 2^{x + 1}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai fungsi saat $x = 2$**" },
+        { "tipe": "formula_block", "latex": "f_{\\text{baru}}(2) = 3 \\cdot 2^{2 + 1} = 3 \\cdot 2^3 = 3 \\times 8 = 24" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsinya saat $x = 2$ adalah **24**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = \\log_3(x - 1) + 2$ digeser oleh translasi $T = (2, -3)$. Persamaan asimtot tegak grafik hasil translasi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x = 3" } ],
+        [ { "tipe": "paragraph", "text": "x = -1" } ],
+        [ { "tipe": "paragraph", "text": "x = 1" } ],
+        [ { "tipe": "paragraph", "text": "x = -3" } ],
+        [ { "tipe": "paragraph", "text": "x = 5" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan asimtot tegak awal grafik $f(x) = \\log_3(x - 1) + 2$**" },
+        { "tipe": "paragraph", "text": "Asimtot tegak terjadi saat numerus sama dengan nol: $x - 1 = 0 \\Rightarrow x = 1$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser asimtot tegak oleh translasi $T = (2, -3)$**" },
+        { "tipe": "formula_block", "latex": "x' = 1 + 2 = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan asimtot tegak grafik hasil translasi adalah **x = 3**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi eksponen $g(x) = 5^x$ dicerminkan terhadap sumbu-$y$, kemudian diregangkan secara vertikal dengan faktor skala $2$. Nilai fungsi hasil transformasi saat $x = -1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2/5" } ],
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "5/2" } ],
+        [ { "tipe": "paragraph", "text": "25" } ],
+        [ { "tipe": "paragraph", "text": "50" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan $y = 5^x$ terhadap sumbu-$y$ ($x \\rightarrow -x$) lalu regangkan vertikal skala $2$**" },
+        { "tipe": "formula_block", "latex": "y = 2 \\cdot 5^{-x}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai fungsi saat $x = -1$**" },
+        { "tipe": "formula_block", "latex": "y(-1) = 2 \\cdot 5^{-(-1)} = 2 \\cdot 5^1 = 10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi hasil transformasi saat $x = -1$ adalah **10**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = \\log_2(x + 4)$ dicerminkan terhadap sumbu-$y$. Titik potong grafik hasil pencerminan dengan sumbu-$x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(3, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(-4, 0)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik setelah dicerminkan terhadap sumbu-$y$ ($x \\rightarrow -x$)**" },
+        { "tipe": "formula_block", "latex": "y = \\log_2(-x + 4)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan titik potong dengan sumbu-$x$ ($y = 0$)**" },
+        { "tipe": "formula_block", "latex": "\\log_2(-x + 4) = 0 \\Rightarrow -x + 4 = 2^0 = 1 \\Rightarrow x = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, titik potong grafik hasil pencerminan dengan sumbu-$x$ adalah **(3, 0)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 3^{x + 2} - 1$ digeser ke kiri sejauh $1$ satuan dan ke bawah sejauh $2$ satuan. Nilai fungsi baru tersebut saat $x = -1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "0" } ],
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "-3" } ],
+        [ { "tipe": "paragraph", "text": "24" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Susun persamaan fungsi hasil pergeseran**" },
+        { "tipe": "paragraph", "text": "Geser ke kiri $1$ satuan ($x \\rightarrow x + 1$) dan ke bawah $2$ satuan ($-2$):" },
+        { "tipe": "formula_block", "latex": "y = 3^{(x + 1) + 2} - 1 - 2 = 3^{x + 3} - 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai fungsi saat $x = -1$**" },
+        { "tipe": "formula_block", "latex": "y(-1) = 3^{-1 + 3} - 3 = 3^2 - 3 = 9 - 3 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi baru saat $x = -1$ adalah **6**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-05-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $g(x) = \\log_2(x)$ dimampatkan secara horizontal dengan faktor skala $\\dfrac{1}{2}$, lalu digeser ke atas sejauh $1$ satuan. Nilai fungsi baru tersebut saat $x = 2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "0" } ],
+        [ { "tipe": "paragraph", "text": "4" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Mampatkan secara horizontal dengan faktor skala $\\dfrac{1}{2}$ ($x \\rightarrow 2x$) lalu geser ke atas $1$ satuan**" },
+        { "tipe": "formula_block", "latex": "y = \\log_2(2x) + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai fungsi saat $x = 2$**" },
+        { "tipe": "formula_block", "latex": "y(2) = \\log_2(2(2)) + 1 = \\log_2(4) + 1 = 2 + 1 = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi baru tersebut saat $x = 2$ adalah **3**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
