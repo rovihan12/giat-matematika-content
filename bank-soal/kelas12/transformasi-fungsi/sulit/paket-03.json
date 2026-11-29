@@ -1,0 +1,247 @@
+{
+  "id": "bs-k12-tf-sulit-baru-03",
+  "nama": "Bank Soal Sulit Lanjutan - Paket 3",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SULIT",
+  "deskripsi": "Invers transformasi matriks, pencerminan berulang, dilatasi berpusat umum, dan transformasi fungsi rasional, eksponen, serta kuadrat",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $A(x, y)$ ditransformasikan oleh matriks $M = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$ menghasilkan bayangan $A'(1, 1)$. Nilai $x - y$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "-4" } ],
+        [ { "tipe": "paragraph", "text": "1" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan dan invers matriks $M = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (3)(3) - (2)(4) = 9 - 8 = 1" },
+        { "tipe": "formula_block", "latex": "M^{-1} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan koordinat titik asal $A(x, y)$ dari $A'(1, 1)$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 3 - 2 \\\\ -4 + 3 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $x - y$**" },
+        { "tipe": "formula_block", "latex": "x - y = 1 - (-1) = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x - y$ adalah **2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $4x + 3y = 12$ dicerminkan terhadap garis $y = x$, kemudian digeser oleh translasi $T = (2, -1)$. Persamaan bayangan akhir garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3x + 4y = 22" } ],
+        [ { "tipe": "paragraph", "text": "3x + 4y = 14" } ],
+        [ { "tipe": "paragraph", "text": "3x + 4y = 10" } ],
+        [ { "tipe": "paragraph", "text": "4x + 3y = 14" } ],
+        [ { "tipe": "paragraph", "text": "3x - 4y = 14" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan garis $4x + 3y = 12$ terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Tukarkan $x$ dan $y$ menjadi $(x_1, y_1)$:" },
+        { "tipe": "formula_block", "latex": "4y_1 + 3x_1 = 12 \\Rightarrow 3x_1 + 4y_1 = 12" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser hasil refleksi oleh $T = (2, -1)$**" },
+        { "tipe": "paragraph", "text": "Substitusikan $x_1 = x' - 2$ dan $y_1 = y' + 1$:" },
+        { "tipe": "formula_block", "latex": "3(x' - 2) + 4(y' + 1) = 12" },
+        { "tipe": "formula_block", "latex": "3x' - 6 + 4y' + 4 = 12 \\Rightarrow 3x' + 4y' = 14" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan akhir garis tersebut adalah **3x + 4y = 14**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 6x + 8$ dicerminkan terhadap sumbu-$x$, kemudian digeser ke atas sejauh $5$ satuan. Nilai maksimum grafik fungsi hasil transformasi tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "9" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan nilai minimum parabola awal $y = x^2 - 6x + 8$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-6}{2(1)} = 3 \\Rightarrow y_{\\text{min}} = (3)^2 - 6(3) + 8 = 9 - 18 + 8 = -1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan terhadap sumbu-$x$ lalu geser ke atas $5$ satuan**" },
+        { "tipe": "paragraph", "text": "Refleksi terhadap sumbu-$x$ mengubah nilai minimum $-1$ menjadi nilai maksimum $1$, lalu pergeseran ke atas $5$ satuan menambahkannya dengan $5$:" },
+        { "tipe": "formula_block", "latex": "y_{\\text{maks}} = 1 + 5 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai maksimum grafik fungsi hasil transformasi tersebut adalah **6**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $C(-2, 4)$ dirotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $P(1, 2)$. Koordinat bayangan titik $C$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(3, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(3, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 3)" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus rotasi $[P(a, b), 90^{\\circ}]$ berlawanan arah jarum jam**" },
+        { "tipe": "formula_block", "latex": "x' = a - (y - b)" },
+        { "tipe": "formula_block", "latex": "y' = b + (x - a)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $P(1, 2)$ dan $C(-2, 4)$**" },
+        { "tipe": "formula_block", "latex": "x' = 1 - (4 - 2) = 1 - 2 = -1" },
+        { "tipe": "formula_block", "latex": "y' = 2 + (-2 - 1) = 2 - 3 = -1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan titik $C$ adalah **(-1, -1)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = \\dfrac{4x - 3}{x + 2}$ digeser oleh translasi $T = (3, -2)$. Persamaan asimtot tegak dan asimtot datar grafik hasil translasi berturut-turut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x = 1 dan y = 2" } ],
+        [ { "tipe": "paragraph", "text": "x = -5 dan y = 6" } ],
+        [ { "tipe": "paragraph", "text": "x = 1 dan y = 6" } ],
+        [ { "tipe": "paragraph", "text": "x = -2 dan y = 2" } ],
+        [ { "tipe": "paragraph", "text": "x = 5 dan y = 2" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan asimtot awal grafik $f(x) = \\dfrac{4x - 3}{x + 2}$**" },
+        { "tipe": "formula_block", "latex": "\\text{Asimtot tegak awal: } x + 2 = 0 \\Rightarrow x = -2" },
+        { "tipe": "formula_block", "latex": "\\text{Asimtot datar awal: } y = \\dfrac{4}{1} = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser kedua asimtot oleh translasi $T = (3, -2)$**" },
+        { "tipe": "formula_block", "latex": "x' = -2 + 3 = 1 \\quad \\text{dan} \\quad y' = 4 - 2 = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan asimtot tegak dan asimtot datar berturut-turut adalah **x = 1 dan y = 2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $(x + 2)^2 + (y - 5)^2 = 16$ didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $k = 2$, kemudian digeser oleh translasi $T = (-1, 3)$. Koordinat pusat lingkaran bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(-5, 13)" } ],
+        [ { "tipe": "paragraph", "text": "(-4, 10)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, 13)" } ],
+        [ { "tipe": "paragraph", "text": "(3, -7)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, 7)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan titik pusat lingkaran awal**" },
+        { "tipe": "paragraph", "text": "Dari $(x + 2)^2 + (y - 5)^2 = 16$, titik pusat awalnya adalah $P(-2, 5)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Dilatasikan dengan $[O, 2]$, lalu translasikan oleh $T = (-1, 3)$**" },
+        { "tipe": "formula_block", "latex": "P' = (2(-2), 2(5)) = (-4, 10)" },
+        { "tipe": "formula_block", "latex": "P'' = (-4 - 1, 10 + 3) = (-5, 13)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat pusat lingkaran bayangan akhirnya adalah **(-5, 13)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $g(x) = 3^{x - 2} - 4$ dicerminkan terhadap garis $y = x$. Jika titik $(a, 3)$ terletak pada grafik bayangannya, nilai $a$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "7" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik bayangan setelah dicerminkan terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Tukarkan $x$ dan $y$ pada $y = 3^{x - 2} - 4$:" },
+        { "tipe": "formula_block", "latex": "x = 3^{y - 2} - 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan titik $(a, 3)$ ($x = a$ dan $y = 3$)**" },
+        { "tipe": "formula_block", "latex": "a = 3^{3 - 2} - 4 = 3^1 - 4 = 3 - 4 = -1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a$ adalah **-1**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Segitiga $ABC$ memiliki luas $14\\text{ cm}^2$. Segitiga tersebut ditransformasikan oleh matriks $M = \\begin{pmatrix} 4 & 3 \\\\ 1 & 1 \\end{pmatrix}$. Luas segitiga bayangannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "28 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "14 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "98 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "42 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "56 cm^2" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan matriks transformasi $M$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (4)(1) - (3)(1) = 4 - 3 = 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung luas segitiga bayangan**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}' = |\\det(M)| \\times \\text{Luas awal} = |1| \\times 14\\text{ cm}^2 = 14\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas segitiga bayangannya adalah **14 cm^2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $h(x) = \\log_2(2x - 6)$ digeser ke kanan sejauh $2$ satuan. Daerah asal (domain) grafik fungsi hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x > 3" } ],
+        [ { "tipe": "paragraph", "text": "x > 5" } ],
+        [ { "tipe": "paragraph", "text": "x > 1" } ],
+        [ { "tipe": "paragraph", "text": "x < 5" } ],
+        [ { "tipe": "paragraph", "text": "x > 2" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan fungsi setelah digeser ke kanan $2$ satuan ($x \\rightarrow x - 2$)**" },
+        { "tipe": "formula_block", "latex": "y = \\log_2(2(x - 2) - 6) = \\log_2(2x - 10)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Terapkan syarat numerus logaritma harus positif**" },
+        { "tipe": "formula_block", "latex": "2x - 10 > 0 \\Rightarrow 2x > 10 \\Rightarrow x > 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, daerah asal grafik fungsi hasil pergeseran adalah **x > 5**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-baru-03-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $D(p, q)$ dicerminkan terhadap garis $y = -x$, kemudian ditranslasikan oleh $T = (4, -3)$ menghasilkan bayangan $D'(2, -1)$. Nilai $p + q$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "-4" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "0" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan $D(p, q)$ terhadap garis $y = -x$, lalu translasikan oleh $T = (4, -3)$**" },
+        { "tipe": "formula_block", "latex": "\\text{Refleksi } y = -x: (p, q) \\rightarrow (-q, -p)" },
+        { "tipe": "formula_block", "latex": "\\text{Translasi } T = (4, -3): (-q + 4, -p - 3) = (2, -1)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan nilai $p$ dan $q$**" },
+        { "tipe": "formula_block", "latex": "-q + 4 = 2 \\Rightarrow -q = -2 \\Rightarrow q = 2" },
+        { "tipe": "formula_block", "latex": "-p - 3 = -1 \\Rightarrow -p = 2 \\Rightarrow p = -2" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $p + q$**" },
+        { "tipe": "formula_block", "latex": "p + q = -2 + 2 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p + q$ adalah **0**." }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
