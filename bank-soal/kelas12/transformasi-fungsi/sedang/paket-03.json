@@ -1,0 +1,247 @@
+{
+  "id": "bs-k12-tf-sedang-03",
+  "nama": "Bank Soal Sedang - Paket 3",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SEDANG",
+  "deskripsi": "Komposisi dua transformasi dan penerapan matriks transformasi pada titik, garis, parabola, dan luas bangun datar",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sedang-03-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $A(4, -3)$ ditransformasikan oleh matriks $M = \\begin{pmatrix} 1 & -2 \\\\ 3 & 2 \\end{pmatrix}$. Koordinat bayangan titik $A$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(10, 6)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 6)" } ],
+        [ { "tipe": "paragraph", "text": "(10, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 18)" } ],
+        [ { "tipe": "paragraph", "text": "(10, 18)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kalikan matriks transformasi $M$ dengan vektor kolom titik $A(4, -3)$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x' \\\\ y' \\end{pmatrix} = \\begin{pmatrix} 1 & -2 \\\\ 3 & 2 \\end{pmatrix} \\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung elemen baris pertama dan baris kedua**" },
+        { "tipe": "formula_block", "latex": "x' = 1(4) + (-2)(-3) = 4 + 6 = 10" },
+        { "tipe": "formula_block", "latex": "y' = 3(4) + 2(-3) = 12 - 6 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan titik $A$ adalah **(10, 6)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $B(-1, 3)$ ditransformasikan oleh matriks $M_1 = \\begin{pmatrix} 2 & 1 \\\\ -1 & 0 \\end{pmatrix}$ yang dilanjutkan dengan matriks $M_2 = \\begin{pmatrix} 1 & 3 \\\\ 2 & -1 \\end{pmatrix}$. Koordinat bayangan akhir titik $B$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(4, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(4, -1)" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan bayangan pertama $B_1$ oleh matriks $M_1$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x_1 \\\\ y_1 \\end{pmatrix} = \\begin{pmatrix} 2 & 1 \\\\ -1 & 0 \\end{pmatrix} \\begin{pmatrix} -1 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} -2 + 3 \\\\ 1 + 0 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Transformasikan $B_1(1, 1)$ dengan matriks $M_2$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x_2 \\\\ y_2 \\end{pmatrix} = \\begin{pmatrix} 1 & 3 \\\\ 2 & -1 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 1 + 3 \\\\ 2 - 1 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $B$ adalah **(4, 1)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika bayangan titik $C(p, q)$ oleh matriks transformasi $\\begin{pmatrix} 4 & 3 \\\\ 5 & 4 \\end{pmatrix}$ adalah $C'(10, 13)$, nilai $p + q$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "5" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung invers matriks $M = \\begin{pmatrix} 4 & 3 \\\\ 5 & 4 \\end{pmatrix}$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (4)(4) - (3)(5) = 16 - 15 = 1" },
+        { "tipe": "formula_block", "latex": "M^{-1} = \\begin{pmatrix} 4 & -3 \\\\ -5 & 4 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan nilai $p$ dan $q$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} p \\\\ q \\end{pmatrix} = \\begin{pmatrix} 4 & -3 \\\\ -5 & 4 \\end{pmatrix} \\begin{pmatrix} 10 \\\\ 13 \\end{pmatrix} = \\begin{pmatrix} 40 - 39 \\\\ -50 + 52 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $p + q$**" },
+        { "tipe": "formula_block", "latex": "p + q = 1 + 2 = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p + q$ adalah **3**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan bayangan garis $3x - 2y + 6 = 0$ oleh transformasi matriks $\\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "12x - 7y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "12x + 7y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "7x - 12y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "12x - 7y - 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "-12x + 7y + 6 = 0" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan invers matriks $M = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ untuk menyatakan $(x, y)$ dalam $(x', y')$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (2)(2) - (1)(3) = 4 - 3 = 1" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2 & -1 \\\\ -3 & 2 \\end{pmatrix} \\begin{pmatrix} x' \\\\ y' \\end{pmatrix} = \\begin{pmatrix} 2x' - y' \\\\ -3x' + 2y' \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $x = 2x' - y'$ dan $y = -3x' + 2y'$ ke persamaan garis asal**" },
+        { "tipe": "formula_block", "latex": "3(2x' - y') - 2(-3x' + 2y') + 6 = 0" },
+        { "tipe": "formula_block", "latex": "6x' - 3y' + 6x' - 4y' + 6 = 0" },
+        { "tipe": "formula_block", "latex": "12x' - 7y' + 6 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garis tersebut adalah **12x - 7y + 6 = 0**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jajar genjang dengan alas $6\\text{ cm}$ dan tinggi $4\\text{ cm}$ ditransformasikan oleh matriks $M = \\begin{pmatrix} 5 & 2 \\\\ 3 & 2 \\end{pmatrix}$. Luas jajar genjang hasil transformasi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "48 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "72 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "120 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "144 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "96 cm^2" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung luas jajar genjang awal dan determinan matriks $M$**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas awal} = \\text{alas} \\times \\text{tinggi} = 6 \\times 4 = 24\\text{ cm}^2" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (5)(2) - (2)(3) = 10 - 6 = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung luas bangun hasil transformasi**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}' = |\\det(M)| \\times \\text{Luas awal} = |4| \\times 24\\text{ cm}^2 = 96\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas jajar genjang hasil transformasi adalah **96 cm^2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Parabola $y = x^2 + 2x - 3$ ditransformasikan oleh matriks $\\begin{pmatrix} -1 & 0 \\\\ 0 & 3 \\end{pmatrix}$. Persamaan bayangan parabola tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = 3x^2 - 6x - 9" } ],
+        [ { "tipe": "paragraph", "text": "y = 3x^2 + 6x - 9" } ],
+        [ { "tipe": "paragraph", "text": "y = -3x^2 + 6x + 9" } ],
+        [ { "tipe": "paragraph", "text": "y = 3x^2 - 6x - 3" } ],
+        [ { "tipe": "paragraph", "text": "y = (1/3)x^2 - (2/3)x - 1" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan $(x, y)$ dalam bentuk bayangan $(x', y')$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x' \\\\ y' \\end{pmatrix} = \\begin{pmatrix} -1 & 0 \\\\ 0 & 3 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} -x \\\\ 3y \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "Diperoleh $x = -x'$ dan $y = \\dfrac{y'}{3}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan parabola $y = x^2 + 2x - 3$**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{y'}{3} = (-x')^2 + 2(-x') - 3" },
+        { "tipe": "formula_block", "latex": "\\dfrac{y'}{3} = x'^2 - 2x' - 3 \\Rightarrow y' = 3x'^2 - 6x' - 9" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan parabola tersebut adalah **y = 3x^2 - 6x - 9**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $D(4, -1)$ dicerminkan terhadap garis $y = x$, kemudian ditransformasikan oleh matriks $\\begin{pmatrix} 2 & -1 \\\\ 1 & 3 \\end{pmatrix}$. Koordinat bayangan akhir titik $D$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(9, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, 11)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 11)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, -11)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 11)" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan titik $D(4, -1)$ terhadap garis $y = x$**" },
+        { "tipe": "formula_block", "latex": "D' = (-1, 4)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Transformasikan $D'(-1, 4)$ dengan matriks $\\begin{pmatrix} 2 & -1 \\\\ 1 & 3 \\end{pmatrix}$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x'' \\\\ y'' \\end{pmatrix} = \\begin{pmatrix} 2 & -1 \\\\ 1 & 3 \\end{pmatrix} \\begin{pmatrix} -1 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} -2 - 4 \\\\ -1 + 12 \\end{pmatrix} = \\begin{pmatrix} -6 \\\\ 11 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $D$ adalah **(-6, 11)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $4x + y - 5 = 0$ dirotasikan sebesar $90^{\\circ}$ searah jarum jam dengan pusat $O(0, 0)$, kemudian digeser oleh translasi $T = (2, -3)$. Persamaan bayangan akhir garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x - 4y - 19 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x + 4y + 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 4y - 9 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x - y - 19 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 4y + 19 = 0" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Rotasikan garis $4x + y - 5 = 0$ sebesar $90^{\\circ}$ searah jarum jam dengan pusat $O(0, 0)$**" },
+        { "tipe": "paragraph", "text": "Aturan rotasi $[O, -90^{\\circ}]$ adalah $(x, y) \\rightarrow (y, -x)$, sehingga $x = -y_1$ dan $y = x_1$:" },
+        { "tipe": "formula_block", "latex": "4(-y_1) + x_1 - 5 = 0 \\Rightarrow x_1 - 4y_1 - 5 = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan hasil rotasi oleh $T = (2, -3)$**" },
+        { "tipe": "paragraph", "text": "Substitusikan $x_1 = x' - 2$ dan $y_1 = y' + 3$:" },
+        { "tipe": "formula_block", "latex": "(x' - 2) - 4(y' + 3) - 5 = 0" },
+        { "tipe": "formula_block", "latex": "x' - 2 - 4y' - 12 - 5 = 0 \\Rightarrow x' - 4y' - 19 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan akhir garis tersebut adalah **x - 4y - 19 = 0** (pada indeks `0`)." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Matriks tunggal yang bersesuaian dengan dilatasi $[O, 3]$ yang dilanjutkan dengan pencerminan terhadap sumbu-$y$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "[[3, 0], [0, -3]]" } ],
+        [ { "tipe": "paragraph", "text": "[[-3, 0], [0, -3]]" } ],
+        [ { "tipe": "paragraph", "text": "[[0, -3], [3, 0]]" } ],
+        [ { "tipe": "paragraph", "text": "[[-3, 0], [0, 3]]" } ],
+        [ { "tipe": "paragraph", "text": "[[0, 3], [-3, 0]]" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tuliskan matriks dilatasi $[O, 3]$ dan matriks refleksi sumbu-$y$**" },
+        { "tipe": "formula_block", "latex": "M_1 = \\begin{pmatrix} 3 & 0 \\\\ 0 & 3 \\end{pmatrix} \\quad \\text{dan} \\quad M_2 = \\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung hasil perkalian matriks komposisi $M = M_2 \\cdot M_1$**" },
+        { "tipe": "formula_block", "latex": "M = \\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 3 & 0 \\\\ 0 & 3 \\end{pmatrix} = \\begin{pmatrix} -3 & 0 \\\\ 0 & 3 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, matriks tunggal yang bersesuaian adalah **[[-3, 0], [0, 3]]**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-03-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 4x + 6$ digeser ke kiri sejauh $1$ satuan, lalu direfleksikan terhadap garis $y = 1$. Koordinat titik puncak grafik hasil transformasi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(1, -2)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan koordinat titik puncak awal parabola $f(x) = x^2 - 4x + 6$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-4}{2(1)} = 2 \\quad \\text{dan} \\quad y_p = (2)^2 - 4(2) + 6 = 2" },
+        { "tipe": "paragraph", "text": "Diperoleh titik puncak awal $P(2, 2)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser titik puncak ke kiri sejauh $1$ satuan**" },
+        { "tipe": "formula_block", "latex": "P' = (2 - 1, 2) = (1, 2)" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Cerminkan $P'(1, 2)$ terhadap garis $y = 1$**" },
+        { "tipe": "formula_block", "latex": "P'' = (1, 2(1) - 2) = (1, 0)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik puncak grafik hasil transformasi adalah **(1, 0)**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
