@@ -1,0 +1,241 @@
+{
+  "id": "bs-k12-tf-sedang-06",
+  "nama": "Bank Soal Sedang - Paket 6",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SEDANG",
+  "deskripsi": "Latihan lanjutan kombinasi translasi, refleksi, rotasi, dilatasi, dan matriks transformasi pada berbagai objek matematika",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sedang-06-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $P(-3, 4)$ dicerminkan terhadap garis $x = 2$, lalu ditranslasikan oleh $T = (4, -3)$. Koordinat bayangan akhir titik $P$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(11, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(7, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(11, 7)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 1)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan titik $P(-3, 4)$ terhadap garis $x = 2$**" },
+        { "tipe": "formula_block", "latex": "P' = (2(2) - (-3), 4) = (4 + 3, 4) = (7, 4)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan $P'(7, 4)$ oleh $T = (4, -3)$**" },
+        { "tipe": "formula_block", "latex": "P'' = (7 + 4, 4 + (-3)) = (11, 1)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $P$ adalah **(11, 1)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $2x - 3y + 6 = 0$ dicerminkan terhadap garis $y = x$, kemudian dirotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$. Persamaan bayangan akhir garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2x - 3y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "2x + 3y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "2x + 3y - 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x + 2y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "-2x + 3y + 6 = 0" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan garis $2x - 3y + 6 = 0$ terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Tukarkan $x$ dan $y$ menjadi $(x_1, y_1)$:" },
+        { "tipe": "formula_block", "latex": "2y_1 - 3x_1 + 6 = 0 \\Rightarrow -3x_1 + 2y_1 + 6 = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Rotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$**" },
+        { "tipe": "paragraph", "text": "Aturan rotasi $[O, 90^{\\circ}]$ memetakan $(x_1, y_1) \\rightarrow (-y', x')$, sehingga $x_1 = -y'$ dan $y_1 = x'$:" },
+        { "tipe": "formula_block", "latex": "-3(-y') + 2(x') + 6 = 0 \\Rightarrow 2x' + 3y' + 6 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan akhir garis tersebut adalah **2x + 3y + 6 = 0**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Parabola $y = x^2 - 4x + 7$ digeser ke kanan sejauh $1$ satuan dan ke bawah sejauh $2$ satuan. Koordinat titik puncak parabola hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, 5)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 5)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 1)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan titik puncak awal parabola $y = x^2 - 4x + 7$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-4}{2(1)} = 2 \\quad \\text{dan} \\quad y_p = (2)^2 - 4(2) + 7 = 3" },
+        { "tipe": "paragraph", "text": "Titik puncak awalnya adalah $P(2, 3)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser titik puncak ke kanan $1$ satuan dan ke bawah $2$ satuan ($T = (1, -2)$)**" },
+        { "tipe": "formula_block", "latex": "P' = (2 + 1, 3 - 2) = (3, 1)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik puncak parabola hasil pergeseran adalah **(3, 1)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $Q(2, -5)$ didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $k = -3$, lalu dicerminkan terhadap sumbu-$x$. Koordinat bayangan akhir titik $Q$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(6, -15)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, 15)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 15)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, -15)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, -15)" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Dilatasikan $Q(2, -5)$ dengan pusat $O(0, 0)$ dan faktor skala $-3$**" },
+        { "tipe": "formula_block", "latex": "Q' = (-3(2), -3(-5)) = (-6, 15)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $Q'(-6, 15)$ terhadap sumbu-$x$ ($y \\rightarrow -y$)**" },
+        { "tipe": "formula_block", "latex": "Q'' = (-6, -15)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $Q$ adalah **(-6, -15)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2x^2 + 8x + 3$ dicerminkan terhadap sumbu-$y$, kemudian digeser ke atas sejauh $4$ satuan. Persamaan grafik fungsi hasil transformasi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = 2x^2 + 8x + 7" } ],
+        [ { "tipe": "paragraph", "text": "y = -2x^2 + 8x + 7" } ],
+        [ { "tipe": "paragraph", "text": "y = 2x^2 - 8x - 1" } ],
+        [ { "tipe": "paragraph", "text": "y = 2x^2 - 8x + 3" } ],
+        [ { "tipe": "paragraph", "text": "y = 2x^2 - 8x + 7" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cerminkan grafik $y = 2x^2 + 8x + 3$ terhadap sumbu-$y$ ($x \\rightarrow -x$)**" },
+        { "tipe": "formula_block", "latex": "y_1 = 2(-x)^2 + 8(-x) + 3 = 2x^2 - 8x + 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Geser grafik ke atas sejauh $4$ satuan ($+4$)**" },
+        { "tipe": "formula_block", "latex": "y_2 = 2x^2 - 8x + 3 + 4 = 2x^2 - 8x + 7" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan grafik fungsi hasil transformasi adalah **y = 2x^2 - 8x + 7**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Segitiga dengan luas $18\\text{ cm}^2$ ditransformasikan oleh matriks $M = \\begin{pmatrix} 3 & 1 \\\\ 2 & 2 \\end{pmatrix}$. Luas segitiga bayangannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "72 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "36 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "18 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "144 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "54 cm^2" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan matriks transformasi $M$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (3)(2) - (1)(2) = 6 - 2 = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung luas segitiga bayangan**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}' = |\\det(M)| \\times \\text{Luas awal} = |4| \\times 18\\text{ cm}^2 = 72\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas segitiga bayangannya adalah **72 cm^2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 3^x + 1$ digeser ke kiri sejauh $2$ satuan, lalu dicerminkan terhadap sumbu-$y$. Nilai fungsi hasil transformasi tersebut saat $x = -1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "28" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "82" } ],
+        [ { "tipe": "paragraph", "text": "12" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Geser ke kiri sejauh $2$ satuan ($x \\rightarrow x + 2$)**" },
+        { "tipe": "formula_block", "latex": "y_1 = 3^{x + 2} + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan terhadap sumbu-$y$ ($x \\rightarrow -x$)**" },
+        { "tipe": "formula_block", "latex": "y_2 = 3^{-x + 2} + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai fungsi saat $x = -1$**" },
+        { "tipe": "formula_block", "latex": "y_2(-1) = 3^{-(-1) + 2} + 1 = 3^3 + 1 = 27 + 1 = 28" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsi hasil transformasi saat $x = -1$ adalah **28**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $(x - 2)^2 + (y + 3)^2 = 16$ digeser oleh translasi $T = (-1, 5)$, kemudian didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $2$. Koordinat pusat lingkaran bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(2, -4)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan koordinat pusat lingkaran awal**" },
+        { "tipe": "paragraph", "text": "Dari $(x - 2)^2 + (y + 3)^2 = 16$, titik pusat awalnya adalah $P(2, -3)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan $P(2, -3)$ oleh $T = (-1, 5)$**" },
+        { "tipe": "formula_block", "latex": "P' = (2 + (-1), -3 + 5) = (1, 2)" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Dilatasikan $P'(1, 2)$ dengan pusat $O(0, 0)$ dan faktor skala $2$**" },
+        { "tipe": "formula_block", "latex": "P'' = (2(1), 2(2)) = (2, 4)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat pusat lingkaran bayangan akhirnya adalah **(2, 4)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $h(x) = \\log_3(2x - 4)$ digeser ke kanan sejauh $3$ satuan. Persamaan asimtot tegak grafik fungsi hasil pergeseran adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x = 2" } ],
+        [ { "tipe": "paragraph", "text": "x = -1" } ],
+        [ { "tipe": "paragraph", "text": "x = 3" } ],
+        [ { "tipe": "paragraph", "text": "x = 5" } ],
+        [ { "tipe": "paragraph", "text": "x = 10" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik setelah digeser ke kanan $3$ satuan ($x \\rightarrow x - 3$)**" },
+        { "tipe": "formula_block", "latex": "y = \\log_3(2(x - 3) - 4) = \\log_3(2x - 10)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan asimtot tegak dengan menyamakan numerus dengan nol**" },
+        { "tipe": "formula_block", "latex": "2x - 10 = 0 \\Rightarrow 2x = 10 \\Rightarrow x = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan asimtot tegak grafik fungsi hasil pergeseran adalah **x = 5**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-tf-sedang-06-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $R(a, b)$ dirotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$, lalu dicerminkan terhadap sumbu-$y$ menghasilkan bayangan $R'(-3, 4)$. Nilai $a - b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "7" } ],
+        [ { "tipe": "paragraph", "text": "-7" } ],
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "4" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Rotasikan $R(a, b)$ sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$**" },
+        { "tipe": "formula_block", "latex": "R_1 = (-b, a)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $R_1(-b, a)$ terhadap sumbu-$y$ dan samakan dengan $R'(-3, 4)$**" },
+        { "tipe": "formula_block", "latex": "(-(-b), a) = (b, a) = (-3, 4)" },
+        { "tipe": "paragraph", "text": "Diperoleh $b = -3$ dan $a = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $a - b$**" },
+        { "tipe": "formula_block", "latex": "a - b = 4 - (-3) = 7" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a - b$ adalah **7**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
