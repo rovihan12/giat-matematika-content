@@ -5,7 +5,7 @@
   "kategori": "Transformasi Fungsi",
   "tingkat": "SEDANG",
   "deskripsi": "Komposisi dua transformasi berturut-turut pada titik, garis, dan grafik fungsi",
-  "versi": "1.0.1",
+  "versi": "1.0.2",
   "soal": [
     {
       "id": "bs-k12-tf-sedang-04-q01",
@@ -208,7 +208,7 @@
         [ { "tipe": "paragraph", "text": "3" } ],
         [ { "tipe": "paragraph", "text": "4" } ]
       ],
-      "jawaban_benar": 3,
+      "jawaban_benar": 1,
       "pembahasan": [
         { "tipe": "paragraph", "text": "**Langkah 1: Telusuri transformasi dari titik awal $M(a, b)$**" },
         { "tipe": "paragraph", "text": "Pencerminan terhadap sumbu-$y$ menghasilkan $M_1(-a, b)$. Selanjutnya rotasi $90^{\\circ}$ searah jarum jam memetakan $(x, y) \\rightarrow (y, -x)$:" },
@@ -227,11 +227,11 @@
         { "tipe": "paragraph", "text": "Grafik fungsi $g(x) = \\sqrt{x}$ digeser ke kanan sejauh $4$ satuan, kemudian diregangkan secara horizontal dengan faktor skala $2$. Persamaan grafik fungsi hasil transformasi adalah..." }
       ],
       "pilihan": [
-        [ { "tipe": "paragraph", "text": "y = \\sqrt{2x - 4}" } ],
-        [ { "tipe": "paragraph", "text": "y = 2\\sqrt{x - 4}" } ],
-        [ { "tipe": "paragraph", "text": "y = \\sqrt{(1/2)x - 2}" } ],
-        [ { "tipe": "paragraph", "text": "y = \\sqrt{(1/2)x - 4}" } ],
-        [ { "tipe": "paragraph", "text": "y = \\sqrt{2x - 8}" } ]
+        [ { "tipe": "paragraph", "text": "y = akar(2x - 4)" } ],
+        [ { "tipe": "paragraph", "text": "y = 2 akar(x - 4)" } ],
+        [ { "tipe": "paragraph", "text": "y = akar((1/2)x - 2)" } ],
+        [ { "tipe": "paragraph", "text": "y = akar((1/2)x - 4)" } ],
+        [ { "tipe": "paragraph", "text": "y = akar(2x - 8)" } ]
       ],
       "jawaban_benar": 3,
       "pembahasan": [
@@ -240,7 +240,7 @@
         { "tipe": "paragraph", "text": "**Langkah 2: Regangkan secara horizontal dengan faktor skala $2$**" },
         { "tipe": "paragraph", "text": "Peregangan horizontal dengan faktor skala $k = 2$ mengganti $x$ dengan $\\dfrac{x}{2}$:" },
         { "tipe": "formula_block", "latex": "y_2 = \\sqrt{\\dfrac{x}{2} - 4}" },
-        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan grafik fungsi hasil transformasi adalah **y = \\sqrt{(1/2)x - 4}**." }
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan grafik fungsi hasil transformasi adalah **y = akar((1/2)x - 4)**." }
       ],
       "tingkat": "SEDANG"
     }
