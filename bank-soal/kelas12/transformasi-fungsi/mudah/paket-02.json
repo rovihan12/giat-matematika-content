@@ -1,0 +1,250 @@
+{
+  "id": "bs-k12-tf-mudah-02",
+  "nama": "Bank Soal Mudah - Paket 2",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "MUDAH",
+  "deskripsi": "Penerapan translasi dan refleksi pada garis, parabola, dan fungsi eksponen maupun logaritma",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-mudah-02-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $A(4, -3)$ digeser sejauh $5$ satuan ke kiri dan $2$ satuan ke atas. Koordinat bayangan titik $A$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(9, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, -1)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, -5)" } ],
+        [ { "tipe": "paragraph", "text": "(9, -5)" } ],
+        [ { "tipe": "paragraph", "text": "(2, -8)" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan pergeseran dalam komponen translasi $T = (a, b)$**" },
+        { "tipe": "paragraph", "text": "Geser ke kiri $5$ satuan berarti $a = -5$, dan geser ke atas $2$ satuan berarti $b = 2$, sehingga $T = (-5, 2)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung koordinat bayangan titik $A(4, -3)$**" },
+        { "tipe": "formula_block", "latex": "A' = (4 + (-5), -3 + 2) = (-1, -1)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan titik $A$ adalah **(-1, -1)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika bayangan titik $Q$ oleh pencerminan terhadap sumbu-$x$ adalah $Q'(-6, 8)$, maka koordinat titik $Q$ semula adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(6, 8)" } ],
+        [ { "tipe": "paragraph", "text": "(6, -8)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, -8)" } ],
+        [ { "tipe": "paragraph", "text": "(8, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(-8, 6)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat pencerminan terhadap sumbu-$x$**" },
+        { "tipe": "paragraph", "text": "Pencerminan titik $(x, y)$ terhadap sumbu-$x$ menghasilkan bayangan $(x, -y)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan koordinat awal $Q(x, y)$ dari $Q'(-6, 8)$**" },
+        { "tipe": "formula_block", "latex": "x = -6 \\quad \\text{dan} \\quad -y = 8 \\Rightarrow y = -8" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik $Q$ semula adalah **(-6, -8)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan bayangan garis $4x + y - 7 = 0$ oleh translasi $T = (2, -3)$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "4x + y - 2 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y + 4 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y - 18 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y - 12 = 0" } ],
+        [ { "tipe": "paragraph", "text": "4x + y + 12 = 0" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan variabel asal $x$ dan $y$ dalam bentuk bayangan**" },
+        { "tipe": "formula_block", "latex": "x' = x + 2 \\Rightarrow x = x' - 2" },
+        { "tipe": "formula_block", "latex": "y' = y - 3 \\Rightarrow y = y' + 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis $4x + y - 7 = 0$**" },
+        { "tipe": "formula_block", "latex": "4(x' - 2) + (y' + 3) - 7 = 0" },
+        { "tipe": "formula_block", "latex": "4x' - 8 + y' + 3 - 7 = 0" },
+        { "tipe": "formula_block", "latex": "4x' + y' - 12 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garisnya adalah **4x + y - 12 = 0**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan bayangan garis $x - 3y + 5 = 0$ jika dicerminkan terhadap garis $y = x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3x + y - 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 3y - 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x - y + 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "-3x + y - 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x - y - 5 = 0" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan aturan refleksi terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap garis $y = x$ menukar koordinat $(x, y)$ menjadi $(y, x)$, sehingga $x = y'$ dan $y = x'$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis asal**" },
+        { "tipe": "formula_block", "latex": "y' - 3x' + 5 = 0" },
+        { "tipe": "paragraph", "text": "Kalikan kedua ruas dengan $-1$ agar koefisien $x'$ bernilai positif:" },
+        { "tipe": "formula_block", "latex": "3x' - y' - 5 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garisnya adalah **3x - y - 5 = 0**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 4x + 7$ digeser ke kiri sejauh $1$ satuan dan ke bawah sejauh $3$ satuan. Persamaan fungsi hasil pergeserannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = x^2 - 2x + 1" } ],
+        [ { "tipe": "paragraph", "text": "y = x^2 - 6x + 9" } ],
+        [ { "tipe": "paragraph", "text": "y = x^2 - 2x + 7" } ],
+        [ { "tipe": "paragraph", "text": "y = x^2 - 6x + 3" } ],
+        [ { "tipe": "paragraph", "text": "y = x^2 - 2x - 1" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Ubah pergeseran menjadi komponen translasi**" },
+        { "tipe": "paragraph", "text": "Geser ke kiri $1$ satuan dan ke bawah $3$ satuan berarti translasi $T = (-1, -3)$, sehingga:" },
+        { "tipe": "formula_block", "latex": "x = x' + 1 \\quad \\text{dan} \\quad y = y' + 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan parabola $y = x^2 - 4x + 7$**" },
+        { "tipe": "formula_block", "latex": "y' + 3 = (x' + 1)^2 - 4(x' + 1) + 7" },
+        { "tipe": "formula_block", "latex": "y' + 3 = (x'^2 + 2x' + 1) - 4x' - 4 + 7" },
+        { "tipe": "formula_block", "latex": "y' + 3 = x'^2 - 2x' + 4 \\Rightarrow y' = x'^2 - 2x' + 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan fungsi hasil pergeserannya adalah **y = x^2 - 2x + 1**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan bayangan parabola $y = 2x^2 - 5x + 1$ jika dicerminkan terhadap sumbu-$y$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = -2x^2 + 5x - 1" } ],
+        [ { "tipe": "paragraph", "text": "y = 2x^2 + 5x + 1" } ],
+        [ { "tipe": "paragraph", "text": "y = -2x^2 - 5x + 1" } ],
+        [ { "tipe": "paragraph", "text": "y = 2x^2 - 5x - 1" } ],
+        [ { "tipe": "paragraph", "text": "y = -2x^2 + 5x + 1" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan aturan pencerminan terhadap sumbu-$y$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap sumbu-$y$ mengubah $(x, y)$ menjadi $(-x, y)$, sehingga $x = -x'$ dan $y = y'$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan parabola**" },
+        { "tipe": "formula_block", "latex": "y' = 2(-x')^2 - 5(-x') + 1" },
+        { "tipe": "formula_block", "latex": "y' = 2x'^2 + 5x' + 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan parabolanya adalah **y = 2x^2 + 5x + 1**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $D(-1, 6)$ dicerminkan terhadap garis $y = 1$, lalu dilanjutkan dengan translasi $T = (4, -2)$. Koordinat bayangan akhir titik $D$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(3, -4)" } ],
+        [ { "tipe": "paragraph", "text": "(7, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(3, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, -6)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 2)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Refleksikan titik $D(-1, 6)$ terhadap garis $y = 1$**" },
+        { "tipe": "paragraph", "text": "Rumus pencerminan terhadap garis $y = k$ adalah $(x, y) \\rightarrow (x, 2k - y)$:" },
+        { "tipe": "formula_block", "latex": "D' = (-1, 2(1) - 6) = (-1, -4)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Translasikan titik $D'(-1, -4)$ oleh $T = (4, -2)$**" },
+        { "tipe": "formula_block", "latex": "D'' = (-1 + 4, -4 + (-2)) = (3, -6)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $D$ adalah **(3, -6)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $L$ memiliki persamaan $x^2 + y^2 - 4x + 6y - 12 = 0$. Jika lingkaran $L$ dicerminkan terhadap garis $x = 3$, persamaan bayangan lingkarannya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(x - 2)^2 + (y + 3)^2 = 25" } ],
+        [ { "tipe": "paragraph", "text": "(x - 4)^2 + (y - 3)^2 = 25" } ],
+        [ { "tipe": "paragraph", "text": "(x + 4)^2 + (y + 3)^2 = 25" } ],
+        [ { "tipe": "paragraph", "text": "(x - 4)^2 + (y + 3)^2 = 25" } ],
+        [ { "tipe": "paragraph", "text": "(x - 4)^2 + (y + 9)^2 = 25" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan pusat dan jari-jari lingkaran $L$**" },
+        { "tipe": "paragraph", "text": "Dari $x^2 + y^2 - 4x + 6y - 12 = 0$, diperoleh $A = -4$, $B = 6$, dan $C = -12$:" },
+        { "tipe": "formula_block", "latex": "P = \\left(-\\dfrac{A}{2}, -\\dfrac{B}{2}\\right) = (2, -3)" },
+        { "tipe": "formula_block", "latex": "r^2 = 2^2 + (-3)^2 - (-12) = 4 + 9 + 12 = 25" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan titik pusat $P(2, -3)$ terhadap garis $x = 3$**" },
+        { "tipe": "formula_block", "latex": "P' = (2(3) - 2, -3) = (4, -3)" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Susun persamaan lingkaran bayangan**" },
+        { "tipe": "formula_block", "latex": "(x - 4)^2 + (y + 3)^2 = 25" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan lingkarannya adalah **(x - 4)^2 + (y + 3)^2 = 25**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $h(x) = \\log_2(x - 1)$ digeser ke kiri sejauh $3$ satuan, lalu direfleksikan terhadap sumbu-$x$. Persamaan fungsi hasil transformasinya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "y = log_2(x + 2)" } ],
+        [ { "tipe": "paragraph", "text": "y = -log_2(x - 4)" } ],
+        [ { "tipe": "paragraph", "text": "y = log_2(-x - 2)" } ],
+        [ { "tipe": "paragraph", "text": "y = -log_2(x - 2)" } ],
+        [ { "tipe": "paragraph", "text": "y = -log_2(x + 2)" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Geser grafik $y = \\log_2(x - 1)$ ke kiri sejauh $3$ satuan**" },
+        { "tipe": "paragraph", "text": "Pergeseran ke kiri sejauh $3$ satuan mengganti $x$ dengan $x + 3$:" },
+        { "tipe": "formula_block", "latex": "y = \\log_2((x + 3) - 1) = \\log_2(x + 2)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Refleksikan hasil pergeseran terhadap sumbu-$x$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap sumbu-$x$ mengubah $y$ menjadi $-y$:" },
+        { "tipe": "formula_block", "latex": "-y = \\log_2(x + 2) \\Rightarrow y = -\\log_2(x + 2)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan fungsi hasil transformasinya adalah **y = -log_2(x + 2)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-tf-mudah-02-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui garis $3x - y + 4 = 0$ dicerminkan terhadap titik asal $O(0, 0)$. Persamaan bayangan garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3x - y - 4 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x + y - 4 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x + y + 4 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 3y + 4 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x - y + 4 = 0" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan aturan refleksi terhadap titik asal $O(0, 0)$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap titik asal $O(0, 0)$ mengubah $(x, y)$ menjadi $(-x, -y)$, sehingga $x = -x'$ dan $y = -y'$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis asal**" },
+        { "tipe": "formula_block", "latex": "3(-x') - (-y') + 4 = 0" },
+        { "tipe": "formula_block", "latex": "-3x' + y' + 4 = 0" },
+        { "tipe": "paragraph", "text": "Kalikan kedua ruas dengan $-1$:" },
+        { "tipe": "formula_block", "latex": "3x' - y' - 4 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garisnya adalah **3x - y - 4 = 0**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
