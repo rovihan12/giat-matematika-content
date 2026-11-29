@@ -1,0 +1,265 @@
+{
+  "id": "bs-k12-tf-sulit-08",
+  "nama": "Bank Soal Sulit - Paket 8",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SULIT",
+  "deskripsi": "Transformasi lanjutan pada fungsi trigonometri, eksponen, logaritma, dan penentuan parameter pada komposisi transformasi",
+  "versi": "1.0.2",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sulit-08-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2\\cos(3x - \\dfrac{\\pi}{2}) + 1$ digeser ke kanan sejauh $\\dfrac{\\pi}{6}$ satuan dan diregangkan secara vertikal dengan faktor skala $2$ pada amplitudonya. Nilai maksimum dan nilai minimum grafik fungsi hasil transformasi berturut-turut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "5 dan -3" } ],
+        [ { "tipe": "paragraph", "text": "4 dan -4" } ],
+        [ { "tipe": "paragraph", "text": "6 dan -2" } ],
+        [ { "tipe": "paragraph", "text": "5 dan 1" } ],
+        [ { "tipe": "paragraph", "text": "3 dan -5" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Terapkan pergeseran ke kanan sejauh $\\dfrac{\\pi}{6}$ satuan ($x \\rightarrow x - \\dfrac{\\pi}{6}$)**" },
+        { "tipe": "formula_block", "latex": "y_1 = 2\\cos\\left(3\\left(x - \\dfrac{\\pi}{6}\\right) - \\dfrac{\\pi}{2}\\right) + 1 = 2\\cos(3x - \\pi) + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Regangkan amplitudo secara vertikal dengan faktor skala $2$**" },
+        { "tipe": "formula_block", "latex": "y_2 = 4\\cos(3x - \\pi) + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai maksimum dan nilai minimum**" },
+        { "tipe": "paragraph", "text": "Karena nilai $\\cos(3x - \\pi)$ berada pada interval $[-1, 1]$:" },
+        { "tipe": "formula_block", "latex": "y_{\\text{maks}} = 4(1) + 1 = 5" },
+        { "tipe": "formula_block", "latex": "y_{\\text{min}} = 4(-1) + 1 = -3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai maksimum dan minimumnya berturut-turut adalah **5 dan -3**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = 2^{x - 3} + 1$ dicerminkan terhadap garis $y = x$. Jika grafik bayangannya memotong sumbu-$x$ di titik $(p, 0)$, nilai $p$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/8" } ],
+        [ { "tipe": "paragraph", "text": "9/8" } ],
+        [ { "tipe": "paragraph", "text": "7/8" } ],
+        [ { "tipe": "paragraph", "text": "17/8" } ],
+        [ { "tipe": "paragraph", "text": "1/4" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Refleksikan grafik $y = 2^{x - 3} + 1$ terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap garis $y = x$ menukar $x$ dan $y$:" },
+        { "tipe": "formula_block", "latex": "x = 2^{y - 3} + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan titik potong sumbu-$x$, yaitu $(p, 0)$ ($x = p$ dan $y = 0$)**" },
+        { "tipe": "formula_block", "latex": "p = 2^{0 - 3} + 1 = 2^{-3} + 1 = \\dfrac{1}{8} + 1 = \\dfrac{9}{8}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p$ adalah **9/8**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $A(2, -1)$ ditranslasikan oleh $T = (p, q)$, lalu dicerminkan terhadap garis $y = x$ menghasilkan bayangan $A'(5, 5)$. Nilai $p - q$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "-3" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "5" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan koordinat titik setelah translasi $T = (p, q)$**" },
+        { "tipe": "formula_block", "latex": "A_1 = (2 + p, -1 + q)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $A_1$ terhadap garis $y = x$ dan samakan dengan $A'(5, 5)$**" },
+        { "tipe": "paragraph", "text": "Refleksi terhadap $y = x$ menukar koordinat $(x, y) \\rightarrow (y, x)$:" },
+        { "tipe": "formula_block", "latex": "(-1 + q, 2 + p) = (5, 5)" },
+        { "tipe": "formula_block", "latex": "-1 + q = 5 \\Rightarrow q = 6" },
+        { "tipe": "formula_block", "latex": "2 + p = 5 \\Rightarrow p = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $p - q$**" },
+        { "tipe": "formula_block", "latex": "p - q = 3 - 6 = -3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p - q$ adalah **-3**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = a \\cdot 2^{x - 1} + b$ digeser ke kiri sejauh $2$ satuan dan dicerminkan terhadap sumbu-$x$ menghasilkan grafik $g(x) = -2 \\cdot 2^{x + 1} + 3$. Nilai $a + b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "7" } ],
+        [ { "tipe": "paragraph", "text": "-1" } ],
+        [ { "tipe": "paragraph", "text": "3" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Terapkan pergeseran ke kiri $2$ satuan ($x \\rightarrow x + 2$) pada $f(x)$**" },
+        { "tipe": "formula_block", "latex": "f_1(x) = a \\cdot 2^{(x + 2) - 1} + b = a \\cdot 2^{x + 1} + b" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Refleksikan $f_1(x)$ terhadap sumbu-$x$ ($y \\rightarrow -y$)**" },
+        { "tipe": "formula_block", "latex": "-y = a \\cdot 2^{x + 1} + b \\Rightarrow y = -a \\cdot 2^{x + 1} - b" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Bandingkan dengan $g(x) = -2 \\cdot 2^{x + 1} + 3$**" },
+        { "tipe": "formula_block", "latex": "-a = -2 \\Rightarrow a = 2 \\quad \\text{dan} \\quad -b = 3 \\Rightarrow b = -3" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Hitung nilai $a + b$**" },
+        { "tipe": "formula_block", "latex": "a + b = 2 + (-3) = -1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a + b$ adalah **-1**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $3x - 2y = 6$ didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $k$, kemudian digeser oleh $T = (2, -1)$ menghasilkan bayangan garis $3x - 2y = 20$. Nilai $k$ ($k > 0$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "6" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan $(x, y)$ setelah dilatasi $[O, k]$ lalu translasi $T = (2, -1)$**" },
+        { "tipe": "formula_block", "latex": "x'' = kx + 2 \\Rightarrow x = \\dfrac{x'' - 2}{k}" },
+        { "tipe": "formula_block", "latex": "y'' = ky - 1 \\Rightarrow y = \\dfrac{y'' + 1}{k}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis asal $3x - 2y = 6$**" },
+        { "tipe": "formula_block", "latex": "3\\left(\\dfrac{x'' - 2}{k}\\right) - 2\\left(\\dfrac{y'' + 1}{k}\\right) = 6" },
+        { "tipe": "formula_block", "latex": "3x'' - 6 - 2y'' - 2 = 6k \\Rightarrow 3x'' - 2y'' = 6k + 8" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Samakan dengan ruas kanan bayangan $3x - 2y = 20$**" },
+        { "tipe": "formula_block", "latex": "6k + 8 = 20 \\Rightarrow 6k = 12 \\Rightarrow k = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Parabola $y = x^2 - 2x + 3$ dicerminkan terhadap garis $x = 1$, lalu digeser ke atas sejauh $p$ satuan sehingga titik puncaknya berada pada garis $y = 5$. Nilai $p$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "5" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan titik puncak awal parabola $y = x^2 - 2x + 3$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-2}{2(1)} = 1 \\quad \\text{dan} \\quad y_p = (1)^2 - 2(1) + 3 = 2" },
+        { "tipe": "paragraph", "text": "Titik puncak awal adalah $P(1, 2)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $P(1, 2)$ terhadap garis $x = 1$, lalu geser ke atas sejauh $p$**" },
+        { "tipe": "paragraph", "text": "Refleksi terhadap garis $x = 1$ memetakan $P(1, 2) \\rightarrow P'(2(1) - 1, 2) = (1, 2)$." },
+        { "tipe": "paragraph", "text": "Setelah digeser ke atas sejauh $p$ satuan, ordinat puncaknya menjadi $2 + p$:" },
+        { "tipe": "formula_block", "latex": "2 + p = 5 \\Rightarrow p = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p$ adalah **3**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $x^2 + y^2 - 4x + 6y - 3 = 0$ didilatasikan dengan pusat $P(2, -3)$ dan faktor skala $k = 2$. Luas daerah lingkaran hasil dilatasi tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "16 pi satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "32 pi satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "64 pi satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "128 pi satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "256 pi satuan luas" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan jari-jari lingkaran awal**" },
+        { "tipe": "paragraph", "text": "Dari $x^2 + y^2 - 4x + 6y - 3 = 0$, pusatnya adalah $(2, -3)$ dan:" },
+        { "tipe": "formula_block", "latex": "r^2 = 2^2 + (-3)^2 - (-3) = 4 + 9 + 3 = 16 \\Rightarrow r = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jari-jari lingkaran bayangan setelah dilatasi dengan $k = 2$**" },
+        { "tipe": "formula_block", "latex": "r' = k \\cdot r = 2 \\times 4 = 8" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung luas lingkaran hasil dilatasi**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}' = \\pi (r')^2 = \\pi (8)^2 = 64\\pi\\text{ satuan luas}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas daerah lingkaran hasil dilatasi tersebut adalah **64 pi satuan luas**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $y = 3x - 2$ dicerminkan terhadap garis $y = x$, kemudian didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $3$. Persamaan garis bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x - 3y - 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 3y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x - y - 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "3x - y + 6 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x + 3y - 6 = 0" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Refleksikan garis $y = 3x - 2$ terhadap garis $y = x$**" },
+        { "tipe": "paragraph", "text": "Tukarkan variabel $x$ dan $y$:" },
+        { "tipe": "formula_block", "latex": "x_1 = 3y_1 - 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Dilatasikan dengan pusat $O(0, 0)$ dan faktor skala $3$**" },
+        { "tipe": "paragraph", "text": "Substitusikan $x_1 = \\dfrac{x'}{3}$ dan $y_1 = \\dfrac{y'}{3}$:" },
+        { "tipe": "formula_block", "latex": "\\dfrac{x'}{3} = 3\\left(\\dfrac{y'}{3}\\right) - 2 \\Rightarrow \\dfrac{x'}{3} = y' - 2" },
+        { "tipe": "paragraph", "text": "Kalikan kedua ruas dengan $3$:" },
+        { "tipe": "formula_block", "latex": "x' = 3y' - 6 \\Rightarrow x' - 3y' + 6 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan garis bayangan akhirnya adalah **x - 3y + 6 = 0**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui matriks transformasi $M = \\begin{pmatrix} a & -1 \\\\ 2 & b \\end{pmatrix}$ memetakan titik $(1, 2)$ ke $(2, 6)$ dan titik $(-1, 1)$ ke $(-5, 0)$. Nilai $a + b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "7" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan pemetaan titik $(1, 2) \\rightarrow (2, 6)$ untuk mencari $a$ dan $b$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} a & -1 \\\\ 2 & b \\end{pmatrix} \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 6 \\end{pmatrix}" },
+        { "tipe": "formula_block", "latex": "a(1) + (-1)(2) = 2 \\Rightarrow a - 2 = 2 \\Rightarrow a = 4" },
+        { "tipe": "formula_block", "latex": "2(1) + b(2) = 6 \\Rightarrow 2 + 2b = 6 \\Rightarrow 2b = 4 \\Rightarrow b = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Verifikasi dengan titik kedua $(-1, 1) \\rightarrow (-5, 0)$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} 4 & -1 \\\\ 2 & 2 \\end{pmatrix} \\begin{pmatrix} -1 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} -4 - 1 \\\\ -2 + 2 \\end{pmatrix} = \\begin{pmatrix} -5 \\\\ 0 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $a + b$**" },
+        { "tipe": "formula_block", "latex": "a + b = 4 + 2 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a + b$ adalah **6**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-08-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 4x + 7$ digeser ke kanan sejauh $2$ satuan dan direfleksikan terhadap sumbu-$x$, lalu digeser ke atas sejauh $k$ satuan. Jika nilai maksimum grafik hasil transformasi adalah $-1$, nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "5" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan nilai minimum awal parabola $f(x) = x^2 - 4x + 7$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-4}{2(1)} = 2 \\Rightarrow y_{\\text{min}} = (2)^2 - 4(2) + 7 = 4 - 8 + 7 = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Lacak perubahan nilai ekstrem setelah transformasi**" },
+        { "tipe": "paragraph", "text": "Pergeseran horizontal ke kanan $2$ satuan tidak mengubah nilai ekstrem ($3$). Pencerminan terhadap sumbu-$x$ mengubah nilai minimum $3$ menjadi nilai maksimum $-3$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Geser ke atas sejauh $k$ satuan dan samakan dengan nilai maksimum $-1$**" },
+        { "tipe": "formula_block", "latex": "-3 + k = -1 \\Rightarrow k = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **2**." }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
