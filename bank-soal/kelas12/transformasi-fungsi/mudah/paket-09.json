@@ -1,0 +1,247 @@
+{
+  "id": "bs-k12-tf-sulit-09",
+  "nama": "Bank Soal Sulit - Paket 9",
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "tingkat": "SULIT",
+  "deskripsi": "Komposisi transformasi matriks, invers transformasi, perpotongan kurva hasil transformasi, dan analisis parameter lanjutan",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k12-tf-sulit-09-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & -1 \\\\ 0 & 2 \\end{pmatrix}$. Jika titik $P(2, -1)$ ditransformasikan oleh matriks $A$ yang dilanjutkan oleh matriks $B$, koordinat bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(2, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(2, -2)" } ],
+        [ { "tipe": "paragraph", "text": "(-2, -2)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 2)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung bayangan titik $P(2, -1)$ oleh matriks pertama $A$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x_1 \\\\ y_1 \\end{pmatrix} = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 4 - 1 \\\\ 2 - 1 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Terapkan matriks kedua $B$ pada titik $(3, 1)$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x_2 \\\\ y_2 \\end{pmatrix} = \\begin{pmatrix} 1 & -1 \\\\ 0 & 2 \\end{pmatrix} \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 3 - 1 \\\\ 0 + 2 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhirnya adalah **(2, 2)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Bayangan titik $Q(x, y)$ oleh matriks $\\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$ adalah $Q'(11, 15)$. Koordinat titik $Q$ semula adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(2, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 1)" } ],
+        [ { "tipe": "paragraph", "text": "(1, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, 10)" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan dan invers matriks $M = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$**" },
+        { "tipe": "formula_block", "latex": "\\det(M) = (3)(3) - (2)(4) = 9 - 8 = 1" },
+        { "tipe": "formula_block", "latex": "M^{-1} = \\dfrac{1}{1} \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan $M^{-1}$ dengan vektor bayangan $Q'(11, 15)$**" },
+        { "tipe": "formula_block", "latex": "\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix} \\begin{pmatrix} 11 \\\\ 15 \\end{pmatrix} = \\begin{pmatrix} 33 - 30 \\\\ -44 + 45 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik $Q$ semula adalah **(3, 1)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+  {
+      "id": "bs-k12-tf-sulit-09-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $y = 2x$ ditransformasikan oleh matriks $\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$ yang dilanjutkan dengan translasi $T = (1, 2)$. Persamaan bayangan garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "x + 2y - 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 2y + 3 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x + 2y - 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "2x + y - 5 = 0" } ],
+        [ { "tipe": "paragraph", "text": "x - 2y - 5 = 0" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan hubungan $(x', y')$ dengan $(x, y)$ melalui transformasi matriks lalu translasi**" },
+        { "tipe": "paragraph", "text": "Transformasi matriks $\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$ memetakan $(x, y) \\rightarrow (-y, x)$, lalu translasi $T = (1, 2)$ menambahkan $(1, 2)$:" },
+        { "tipe": "formula_block", "latex": "x' = -y + 1 \\Rightarrow y = 1 - x'" },
+        { "tipe": "formula_block", "latex": "y' = x + 2 \\Rightarrow x = y' - 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis $y = 2x$**" },
+        { "tipe": "formula_block", "latex": "1 - x' = 2(y' - 2)" },
+        { "tipe": "formula_block", "latex": "1 - x' = 2y' - 4 \\Rightarrow x' + 2y' - 5 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garisnya adalah **x + 2y - 5 = 0**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Segitiga $KLM$ dengan luas $18\\text{ cm}^2$ ditransformasikan oleh matriks $M_1 = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$ yang dilanjutkan oleh matriks $M_2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 3 \\end{pmatrix}$. Luas segitiga bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "54 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "108 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "162 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "216 cm^2" } ],
+        [ { "tipe": "paragraph", "text": "324 cm^2" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung determinan masing-masing matriks transformasi**" },
+        { "tipe": "formula_block", "latex": "\\det(M_1) = (2)(2) - (1)(1) = 4 - 1 = 3" },
+        { "tipe": "formula_block", "latex": "\\det(M_2) = (1)(3) - (2)(0) = 3 - 0 = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung luas bayangan akhir menggunakan sifat perkalian determinan**" },
+        { "tipe": "formula_block", "latex": "\\text{Luas}'' = |\\det(M_2 \\cdot M_1)| \\times \\text{Luas awal} = |3 \\times 3| \\times 18\\text{ cm}^2 = 9 \\times 18\\text{ cm}^2 = 162\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas segitiga bayangan akhirnya adalah **162 cm^2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $R(a, b)$ dicerminkan terhadap garis $y = x$, kemudian didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $2$ menghasilkan bayangan $R'(8, -4)$. Nilai $a + b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-6" } ],
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "0" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "6" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Telusuri koordinat $R(a, b)$ melalui refleksi terhadap $y = x$ lalu dilatasi $[O, 2]$**" },
+        { "tipe": "paragraph", "text": "Refleksi terhadap $y = x$ menghasilkan $(b, a)$, lalu dilatasi skala $2$ menghasilkan $(2b, 2a)$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Samakan dengan bayangan $R'(8, -4)$**" },
+        { "tipe": "formula_block", "latex": "2b = 8 \\Rightarrow b = 4" },
+        { "tipe": "formula_block", "latex": "2a = -4 \\Rightarrow a = -2" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung nilai $a + b$**" },
+        { "tipe": "formula_block", "latex": "a + b = -2 + 4 = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a + b$ adalah **2**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = x^2 - 4x + 3$ digeser ke kanan sejauh $1$ satuan dan ke atas sejauh $3$ satuan menjadi grafik $g(x)$. Absis titik potong antara grafik $g(x)$ dan garis $y = 6$ yang bernilai positif terbesar adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "6" } ],
+        [ { "tipe": "paragraph", "text": "7" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan grafik $g(x)$ setelah digeser ke kanan $1$ dan ke atas $3$**" },
+        { "tipe": "formula_block", "latex": "g(x) = (x - 1)^2 - 4(x - 1) + 3 + 3" },
+        { "tipe": "formula_block", "latex": "g(x) = (x^2 - 2x + 1) - 4x + 4 + 6 = x^2 - 6x + 11" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari absis titik potong $g(x)$ dengan garis $y = 6$**" },
+        { "tipe": "formula_block", "latex": "x^2 - 6x + 11 = 6 \\Rightarrow x^2 - 6x + 5 = 0" },
+        { "tipe": "formula_block", "latex": "(x - 5)(x - 1) = 0 \\Rightarrow x = 5 \\text{ atau } x = 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, absis titik potong yang bernilai terbesar adalah **5**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik $M(3, 4)$ dirotasikan sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$, lalu dicerminkan terhadap garis $y = -x$. Koordinat bayangan akhir titik $M$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(3, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, -4)" } ],
+        [ { "tipe": "paragraph", "text": "(-4, -3)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(-3, 4)" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Rotasikan $M(3, 4)$ sebesar $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$**" },
+        { "tipe": "formula_block", "latex": "M' = (-4, 3)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $M'(-4, 3)$ terhadap garis $y = -x$**" },
+        { "tipe": "paragraph", "text": "Aturan refleksi terhadap garis $y = -x$ adalah $(x, y) \\rightarrow (-y, -x)$:" },
+        { "tipe": "formula_block", "latex": "M'' = (-3, -(-4)) = (-3, 4)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat bayangan akhir titik $M$ adalah **(-3, 4)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $f(x) = \\log_2(x + 2)$ digeser ke kanan sejauh $2$ satuan dan ke atas sejauh $1$ satuan. Nilai fungsi hasil transformasi tersebut saat $x = 4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "4" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "6" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan persamaan fungsi hasil pergeseran**" },
+        { "tipe": "paragraph", "text": "Geser ke kanan $2$ satuan ($x \\rightarrow x - 2$) dan ke atas $1$ satuan ($+1$):" },
+        { "tipe": "formula_block", "latex": "f_{\\text{baru}}(x) = \\log_2((x - 2) + 2) + 1 = \\log_2(x) + 1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai fungsi saat $x = 4$**" },
+        { "tipe": "formula_block", "latex": "f_{\\text{baru}}(4) = \\log_2(4) + 1 = 2 + 1 = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai fungsinya saat $x = 4$ adalah **3**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Lingkaran $(x - 2)^2 + (y + 1)^2 = 9$ ditranslasikan oleh $T = (-3, 4)$, lalu dicerminkan terhadap sumbu-$y$. Koordinat pusat lingkaran bayangan akhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(1, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(1, -3)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 3)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan pusat lingkaran awal dan translasikan oleh $T = (-3, 4)$**" },
+        { "tipe": "paragraph", "text": "Pusat lingkaran awal adalah $P(2, -1)$, sehingga setelah ditranslasikan oleh $T = (-3, 4)$:" },
+        { "tipe": "formula_block", "latex": "P' = (2 + (-3), -1 + 4) = (-1, 3)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cerminkan $P'(-1, 3)$ terhadap sumbu-$y$**" },
+        { "tipe": "paragraph", "text": "Pencerminan terhadap sumbu-$y$ mengubah $(x, y) \\rightarrow (-x, y)$:" },
+        { "tipe": "formula_block", "latex": "P'' = (-(-1), 3) = (1, 3)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat pusat lingkaran bayangan akhirnya adalah **(1, 3)**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-tf-sulit-09-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Garis $2x + y = 5$ ditransformasikan oleh matriks $\\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$. Persamaan bayangan garis tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2x - y = 5" } ],
+        [ { "tipe": "paragraph", "text": "2x + y = 5" } ],
+        [ { "tipe": "paragraph", "text": "x + 2y = 5" } ],
+        [ { "tipe": "paragraph", "text": "2x - 3y = 5" } ],
+        [ { "tipe": "paragraph", "text": "x - y = 5" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan $(x, y)$ dalam bentuk bayangan $(x', y')$**" },
+        { "tipe": "formula_block", "latex": "x' = x + y \\quad \\text{dan} \\quad y' = y" },
+        { "tipe": "paragraph", "text": "Diperoleh $y = y'$ dan $x = x' - y'$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke persamaan garis $2x + y = 5$**" },
+        { "tipe": "formula_block", "latex": "2(x' - y') + y' = 5" },
+        { "tipe": "formula_block", "latex": "2x' - 2y' + y' = 5 \\Rightarrow 2x' - y' = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan bayangan garis tersebut adalah **2x - y = 5**." }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
