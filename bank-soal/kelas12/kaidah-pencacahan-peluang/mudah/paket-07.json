@@ -1,0 +1,235 @@
+{
+  "id": "bs-k12-kpp-mudah-07",
+  "nama": "Bank Soal Mudah - Paket 7",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "MUDAH",
+  "deskripsi": "Latihan dasar aturan penjumlahan, aturan perkalian, permutasi, kombinasi, peluang kejadian tunggal, dan peluang kejadian majemuk",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-mudah-07-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di sebuah toko perlengkapan olahraga tersedia $4$ jenis raket bulu tangkis dan $6$ jenis raket tenis meja. Jika Anton hanya ingin membeli $1$ buah raket, banyak pilihan raket yang dapat dibeli Anton adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "24 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "10 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "2 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "20 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "16 pilihan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi aturan pencacahan yang digunakan**" },
+        { "tipe": "paragraph", "text": "Anton hanya membeli $1$ raket (raket bulu tangkis atau raket tenis meja), sehingga digunakan aturan penjumlahan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan semua jenis raket yang tersedia**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak pilihan} = 4 + 6 = 10\\text{ pilihan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak pilihan raket yang dapat dibeli Anton adalah **10 pilihan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kode akses terdiri atas $2$ huruf vokal berbeda (dari huruf A, I, U, E, O) yang diikuti oleh $2$ angka ganjil berbeda (dari angka $1, 3, 5, 7$). Banyak kode akses yang dapat disusun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "240 kode" } ],
+        [ { "tipe": "paragraph", "text": "32 kode" } ],
+        [ { "tipe": "paragraph", "text": "180 kode" } ],
+        [ { "tipe": "paragraph", "text": "120 kode" } ],
+        [ { "tipe": "paragraph", "text": "90 kode" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak pilihan untuk tiap posisi tanpa pengulangan**" },
+        { "tipe": "paragraph", "text": "Tersedia $5$ huruf vokal berbeda untuk $2$ posisi huruf dan $4$ angka ganjil berbeda untuk $2$ posisi angka:" },
+        { "tipe": "formula_block", "latex": "\\text{Huruf} = 5 \\times 4 = 20, \\quad \\text{Angka} = 4 \\times 3 = 12" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan semua pilihan tersebut dengan aturan perkalian**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak kode} = 20 \\times 12 = 240\\text{ kode}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak kode akses yang dapat disusun adalah **240 kode**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $2, 3, 5, 6,$ dan $8$ akan disusun bilangan ratusan yang terdiri atas $3$ angka berbeda dan lebih dari $500$. Banyak bilangan yang dapat disusun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "12 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "24 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "36 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "60 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "18 bilangan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan pilihan angka pada posisi ratusan agar bilangan lebih dari $500$**" },
+        { "tipe": "paragraph", "text": "Angka yang dapat menempati posisi ratusan adalah $5, 6,$ dan $8$ ($3$ pilihan)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan pilihan angka pada posisi puluhan dan satuan**" },
+        { "tipe": "paragraph", "text": "Dari $5$ angka berbeda yang tersedia, $1$ angka dipakai di ratusan sehingga tersisa $4$ pilihan untuk puluhan dan $3$ pilihan untuk satuan:" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak bilangan} = 3 \\times 4 \\times 3 = 36\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat disusun adalah **36 bilangan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"KOPI\" adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "12 susunan" } ],
+        [ { "tipe": "paragraph", "text": "6 susunan" } ],
+        [ { "tipe": "paragraph", "text": "8 susunan" } ],
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "16 susunan" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh huruf pada kata \"KOPI\"**" },
+        { "tipe": "paragraph", "text": "Kata \"KOPI\" terdiri atas $4$ huruf berbeda ($n = 4$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung banyak permutasi $4$ unsur berbeda ($4!$)**" },
+        { "tipe": "formula_block", "latex": "4! = 4 \\times 3 \\times 2 \\times 1 = 24\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **24 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Enam orang teman duduk melingkar mengelilingi sebuah meja bundar saat berdiskusi kelompok. Banyak susunan duduk melingkar yang berbeda adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "720 susunan" } ],
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "60 susunan" } ],
+        [ { "tipe": "paragraph", "text": "36 susunan" } ],
+        [ { "tipe": "paragraph", "text": "120 susunan" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus permutasi siklis $P_{\\text{siklis}} = (n - 1)!$**" },
+        { "tipe": "paragraph", "text": "Terdapat $n = 6$ orang yang duduk melingkar." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $(6 - 1)!$**" },
+        { "tipe": "formula_block", "latex": "P_{\\text{siklis}} = (6 - 1)! = 5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan duduk melingkar yang berbeda adalah **120 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $7$ orang relawan kegiatan sosial, akan dipilih $4$ orang untuk bertugas di pos registrasi. Banyak cara memilih keempat relawan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "35 cara" } ],
+        [ { "tipe": "paragraph", "text": "840 cara" } ],
+        [ { "tipe": "paragraph", "text": "28 cara" } ],
+        [ { "tipe": "paragraph", "text": "70 cara" } ],
+        [ { "tipe": "paragraph", "text": "21 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep kombinasi**" },
+        { "tipe": "paragraph", "text": "Memilih $4$ relawan untuk satu kelompok tugas tidak memperhatikan urutan, sehingga digunakan kombinasi $_7C_4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_7C_4$**" },
+        { "tipe": "formula_block", "latex": "_7C_4 = \\dfrac{7!}{4!(7 - 4)!} = \\dfrac{7 \\times 6 \\times 5 \\times 4!}{4! \\times 3 \\times 2 \\times 1} = \\dfrac{210}{6} = 35\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara memilih keempat relawan tersebut adalah **35 cara**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dalam sebuah kompetisi futsal mini, terdapat $6$ tim yang bertanding satu sama lain tepat sekali. Banyak pertandingan yang berlangsung seluruhnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "30 pertandingan" } ],
+        [ { "tipe": "paragraph", "text": "15 pertandingan" } ],
+        [ { "tipe": "paragraph", "text": "12 pertandingan" } ],
+        [ { "tipe": "paragraph", "text": "20 pertandingan" } ],
+        [ { "tipe": "paragraph", "text": "36 pertandingan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep kombinasi**" },
+        { "tipe": "paragraph", "text": "Setiap pertandingan melibatkan $2$ tim tanpa memperhatikan urutan tim tuan rumah atau tamu, sehingga digunakan kombinasi $_6C_2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_6C_2$**" },
+        { "tipe": "formula_block", "latex": "_6C_2 = \\dfrac{6!}{2!(6 - 2)!} = \\dfrac{6 \\times 5 \\times 4!}{2 \\times 1 \\times 4!} = 15\\text{ pertandingan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak pertandingan yang berlangsung seluruhnya adalah **15 pertandingan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $3$ bola merah, $4$ bola hijau, dan $3$ bola biru. Jika diambil satu bola secara acak, peluang terambilnya bola berwarna hijau adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3/10" } ],
+        [ { "tipe": "paragraph", "text": "1/4" } ],
+        [ { "tipe": "paragraph", "text": "2/5" } ],
+        [ { "tipe": "paragraph", "text": "3/5" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh bola dalam kotak**" },
+        { "tipe": "formula_block", "latex": "n(S) = 3 + 4 + 3 = 10\\text{ bola}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang terambilnya bola hijau ($n(H) = 4$)**" },
+        { "tipe": "formula_block", "latex": "P(H) = \\dfrac{4}{10} = \\dfrac{2}{5}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya bola berwarna hijau adalah **2/5**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Peluang seorang atlet panahan mengenai sasaran dalam satu tembakan adalah $0{,}72$. Peluang atlet tersebut tidak mengenai sasaran pada tembakan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "0,72" } ],
+        [ { "tipe": "paragraph", "text": "0,38" } ],
+        [ { "tipe": "paragraph", "text": "0,18" } ],
+        [ { "tipe": "paragraph", "text": "0,28" } ],
+        [ { "tipe": "paragraph", "text": "1,28" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus peluang komplemen kejadian**" },
+        { "tipe": "paragraph", "text": "Jika $P(K) = 0{,}72$ adalah peluang mengenai sasaran, maka peluang komplemennya $P(K^c)$ adalah:" },
+        { "tipe": "formula_block", "latex": "P(K^c) = 1 - P(K)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung hasil pengurangannya**" },
+        { "tipe": "formula_block", "latex": "P(K^c) = 1 - 0{,}72 = 0{,}28" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang atlet tersebut tidak mengenai sasaran adalah **0,28**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-07-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah dadu bersisi enam dilemparkan satu kali. Peluang munculnya mata dadu angka $1$ atau mata dadu angka $6$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/3" } ],
+        [ { "tipe": "paragraph", "text": "1/6" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "2/3" } ],
+        [ { "tipe": "paragraph", "text": "1/36" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi dua kejadian saling lepas**" },
+        { "tipe": "paragraph", "text": "Munculnya angka $1$ ($A$) dan angka $6$ ($B$) pada satu lemparan dadu tidak dapat terjadi bersamaan ($A \\cap B = \\emptyset$):" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{1}{6} \\quad \\text{dan} \\quad P(B) = \\dfrac{1}{6}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan kedua peluang kejadian saling lepas**" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = \\dfrac{1}{6} + \\dfrac{1}{6} = \\dfrac{2}{6} = \\dfrac{1}{3}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang munculnya mata dadu angka $1$ atau angka $6$ adalah **1/3**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
