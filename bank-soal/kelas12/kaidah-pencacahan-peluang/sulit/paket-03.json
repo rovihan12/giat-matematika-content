@@ -1,0 +1,245 @@
+{
+  "id": "bs-k12-kpp-sulit-03",
+  "nama": "Bank Soal Sulit - Paket 3",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "SULIT",
+  "deskripsi": "Soal tingkat sulit mencakup bilangan bersyarat dengan aturan pelengkap, permutasi linear dan siklis bersyarat, kombinasi bersyarat, serta peluang kejadian majemuk dan bersyarat",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-sulit-03-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $0, 2, 3, 4, 5,$ dan $7$ akan dibentuk bilangan ratusan yang terdiri atas $3$ angka berbeda, bernilai genap, dan lebih besar dari $300$. Banyak bilangan yang dapat dibentuk adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "44 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "42 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "34 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "46 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "28 bilangan" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kelompokkan berdasarkan angka satuan genap ($0, 2,$ atau $4$) karena angka ratusan harus lebih dari $300$ ($3, 4, 5,$ atau $7$)**" },
+        { "tipe": "paragraph", "text": "**Kasus 1 (Satuan = $0$):** Ratusan dapat dipilih dari $\\{3, 4, 5, 7\\}$ ($4$ pilihan), dan puluhan dari sisa $4$ angka $\\rightarrow 4 \\times 4 \\times 1 = 16$ bilangan." },
+        { "tipe": "paragraph", "text": "**Kasus 2 (Satuan = $2$):** Ratusan dapat dipilih dari $\\{3, 4, 5, 7\\}$ ($4$ pilihan), dan puluhan dari sisa $4$ angka (termasuk $0$) $\\rightarrow 4 \\times 4 \\times 1 = 16$ bilangan." },
+        { "tipe": "paragraph", "text": "**Kasus 3 (Satuan = $4$):** Ratusan dapat dipilih dari $\\{3, 5, 7\\}$ ($3$ pilihan), dan puluhan dari sisa $4$ angka (termasuk $0$) $\\rightarrow 3 \\times 4 \\times 1 = 12$ bilangan." },
+        { "tipe": "formula_block", "latex": "\\text{Total bilangan} = 16 + 16 + 12 = 44\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat dibentuk adalah **44 bilangan**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Enam orang siswa yang terdiri atas $3$ siswa putra dan $3$ siswa putri duduk berjajar pada satu baris kursi. Banyak susunan duduk sehingga tidak ada $2$ siswa putra yang duduk berdampingan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "72 susunan" } ],
+        [ { "tipe": "paragraph", "text": "144 susunan" } ],
+        [ { "tipe": "paragraph", "text": "216 susunan" } ],
+        [ { "tipe": "paragraph", "text": "48 susunan" } ],
+        [ { "tipe": "paragraph", "text": "120 susunan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Susun $3$ siswa putri terlebih dahulu secara berjajar**" },
+        { "tipe": "paragraph", "text": "Banyak cara menyusun $3$ siswa putri adalah $3! = 6$ cara. Di antara dan di kedua ujung barisan putri terdapat $4$ celah posisi (`_ I _ I _ I _`)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tempatkan $3$ siswa putra pada $3$ celah berbeda agar tidak ada yang berdampingan**" },
+        { "tipe": "formula_block", "latex": "_4P_3 = \\dfrac{4!}{(4 - 3)!} = 24\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Kalikan banyak susunan putri dan penempatan putra**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak susunan} = 3! \\times {_4P_3} = 6 \\times 24 = 144\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan duduk sehingga tidak ada $2$ siswa putra yang duduk berdampingan adalah **144 susunan**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Enam orang pengurus OSIS duduk mengelilingi meja bundar. Jika ketua dan sekretaris tidak boleh duduk berdampingan, banyak susunan duduk melingkar yang berbeda adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "120 susunan" } ],
+        [ { "tipe": "paragraph", "text": "48 susunan" } ],
+        [ { "tipe": "paragraph", "text": "72 susunan" } ],
+        [ { "tipe": "paragraph", "text": "96 susunan" } ],
+        [ { "tipe": "paragraph", "text": "60 susunan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung seluruh susunan duduk melingkar tanpa syarat ($n = 6$)**" },
+        { "tipe": "formula_block", "latex": "\\text{Total siklis} = (6 - 1)! = 5! = 120\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung susunan saat ketua dan sekretaris duduk berdampingan**" },
+        { "tipe": "paragraph", "text": "Anggap ketua dan sekretaris sebagai $1$ blok, sehingga ada $5$ unsur melingkar: $(5 - 1)! \\times 2! = 24 \\times 2 = 48$ susunan." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Kurangkan total susunan dengan kasus berdampingan**" },
+        { "tipe": "formula_block", "latex": "\\text{Tidak berdampingan} = 120 - 48 = 72\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan duduk melingkar yang berbeda adalah **72 susunan**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"MATEMATIKA\" dengan syarat huruf vokal hanya menempati posisi vokal semula (ke-2, ke-5, ke-7, ke-10) dan huruf konsonan menempati posisi konsonan semula adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "360 susunan" } ],
+        [ { "tipe": "paragraph", "text": "720 susunan" } ],
+        [ { "tipe": "paragraph", "text": "1440 susunan" } ],
+        [ { "tipe": "paragraph", "text": "2160 susunan" } ],
+        [ { "tipe": "paragraph", "text": "180 susunan" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Pisahkan huruf vokal dan huruf konsonan pada kata \"MATEMATIKA\" ($10$ huruf)**" },
+        { "tipe": "paragraph", "text": "Huruf vokal terdiri atas A, E, A, I ($4$ huruf pada posisi ke-2, 5, 7, 10 dengan huruf A muncul $2$ kali) sehingga permutasinya $\\dfrac{4!}{2!} = 12$. Huruf konsonan terdiri atas M, T, M, T, K ($5$ huruf pada posisi ke-1, 3, 4, 6, 8, 9 — perhatikan M muncul $2$ kali, T muncul $2$ kali, K muncul $1$ kali)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung permutasi kelompok konsonan dan kalikan dengan kelompok vokal**" },
+        { "tipe": "formula_block", "latex": "\\text{Konsonan} = \\dfrac{5!}{2! \\cdot 2!} = \\dfrac{120}{4} = 30" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak susunan} = 12 \\times 30 = 360\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **360 susunan**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $5$ siswa putra dan $5$ siswa putri akan dibentuk tim beranggotakan $4$ orang dengan syarat paling sedikit terdapat $3$ siswa putri. Banyak cara membentuk tim tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "55 cara" } ],
+        [ { "tipe": "paragraph", "text": "50 cara" } ],
+        [ { "tipe": "paragraph", "text": "60 cara" } ],
+        [ { "tipe": "paragraph", "text": "45 cara" } ],
+        [ { "tipe": "paragraph", "text": "65 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung kasus tim dengan tepat $3$ putri dan tepat $4$ putri**" },
+        { "tipe": "paragraph", "text": "**Kasus 1 ($3$ putri dan $1$ putra):**" },
+        { "tipe": "formula_block", "latex": "_5C_3 \\times {_5C_1} = 10 \\times 5 = 50\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kasus 2 ($4$ putri dan $0$ putra):**" },
+        { "tipe": "formula_block", "latex": "_5C_4 \\times {_5C_0} = 5 \\times 1 = 5\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan kedua kasus saling lepas tersebut**" },
+        { "tipe": "formula_block", "latex": "\\text{Total cara} = 50 + 5 = 55\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara membentuk tim tersebut adalah **55 cara**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada sebuah bidang terdapat $9$ titik dengan tidak ada $3$ titik yang segaris. Banyak segitiga yang dapat dibentuk dari titik-titik tersebut dan memuat dua titik tertentu (titik A dan titik B) sebagai titik sudutnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "21 segitiga" } ],
+        [ { "tipe": "paragraph", "text": "7 segitiga" } ],
+        [ { "tipe": "paragraph", "text": "28 segitiga" } ],
+        [ { "tipe": "paragraph", "text": "14 segitiga" } ],
+        [ { "tipe": "paragraph", "text": "8 segitiga" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tetapkan titik A dan titik B sebagai dua titik sudut segitiga**" },
+        { "tipe": "paragraph", "text": "Karena $2$ titik sudut sudah ditentukan, kita hanya perlu memilih $1$ titik sudut ketiga dari $9 - 2 = 7$ titik tersisa." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung banyak kombinasi $_7C_1$**" },
+        { "tipe": "formula_block", "latex": "_7C_1 = 7\\text{ segitiga}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak segitiga yang memuat titik A dan titik B adalah **7 segitiga**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $6$ bola merah dan $4$ bola putih. Dari kotak tersebut diambil $2$ bola satu per satu tanpa pengembalian. Jika diketahui bola pertama yang terambil berwarna putih, peluang bola kedua yang terambil berwarna merah adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2/5" } ],
+        [ { "tipe": "paragraph", "text": "3/5" } ],
+        [ { "tipe": "paragraph", "text": "2/3" } ],
+        [ { "tipe": "paragraph", "text": "4/15" } ],
+        [ { "tipe": "paragraph", "text": "1/3" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi ruang sampel bersyarat setelah bola pertama putih terambil**" },
+        { "tipe": "paragraph", "text": "Awalnya terdapat $6$ bola merah dan $4$ bola putih ($10$ bola). Setelah $1$ bola putih diambil tanpa dikembalikan, tersisa $6$ bola merah dan $3$ bola putih ($9$ bola)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang bersyarat $P(M_2 | P_1)$**" },
+        { "tipe": "formula_block", "latex": "P(M_2 | P_1) = \\dfrac{6}{9} = \\dfrac{2}{3}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang bola kedua berwarna merah dengan syarat bola pertama putih adalah **2/3**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $3$ bola putih dan $7$ bola biru. Jika diambil $3$ bola sekaligus secara acak, peluang terambilnya paling sedikit $1$ bola putih adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "7/24" } ],
+        [ { "tipe": "paragraph", "text": "3/5" } ],
+        [ { "tipe": "paragraph", "text": "2/3" } ],
+        [ { "tipe": "paragraph", "text": "17/24" } ],
+        [ { "tipe": "paragraph", "text": "11/24" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan konsep komplemen (tidak ada bola putih yang terambil = seluruhnya bola biru)**" },
+        { "tipe": "formula_block", "latex": "n(S) = _{10}C_3 = \\dfrac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120" },
+        { "tipe": "formula_block", "latex": "n(\\text{semua biru}) = _7C_3 = \\dfrac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang komplemen lalu kurangkan dari $1$**" },
+        { "tipe": "formula_block", "latex": "P(\\text{paling sedikit } 1\\text{ putih}) = 1 - \\dfrac{35}{120} = \\dfrac{85}{120} = \\dfrac{17}{24}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya paling sedikit $1$ bola putih adalah **17/24**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dua buah dadu bersisi enam dilemparkan bersama-sama satu kali. Peluang munculnya jumlah mata dadu merupakan bilangan prima atau kurang dari $4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "4/9" } ],
+        [ { "tipe": "paragraph", "text": "5/12" } ],
+        [ { "tipe": "paragraph", "text": "2/3" } ],
+        [ { "tipe": "paragraph", "text": "7/18" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan jumlah mata dadu yang merupakan bilangan prima ($2, 3, 5, 7, 11$) atau kurang dari $4$ ($2, 3$)**" },
+        { "tipe": "paragraph", "text": "Jumlah kurang dari $4$ ($2$ dan $3$) sudah termasuk dalam bilangan prima, sehingga gabungan kejadiannya adalah jumlah $2, 3, 5, 7,$ atau $11$:" },
+        { "tipe": "formula_block", "latex": "n(A \\cup B) = 1 + 2 + 4 + 6 + 2 = 15" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang gabungan dengan $n(S) = 36$**" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = \\dfrac{15}{36} = \\dfrac{5}{12}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang munculnya jumlah mata dadu bilangan prima atau kurang dari $4$ adalah **5/12**." }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k12-kpp-sulit-03-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga orang siswa, yaitu Dedi, Eka, dan Fajar, mengikuti seleksi olimpiade secara terpisah. Peluang lolos Dedi adalah $0{,}6$, Eka adalah $0{,}5$, dan Fajar adalah $0{,}8$. Jika kelolosan ketiganya saling bebas, peluang tepat dua orang di antaranya yang lolos adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "0,46" } ],
+        [ { "tipe": "paragraph", "text": "0,30" } ],
+        [ { "tipe": "paragraph", "text": "0,54" } ],
+        [ { "tipe": "paragraph", "text": "0,24" } ],
+        [ { "tipe": "paragraph", "text": "0,40" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung peluang masing-masing kombinasi tepat $2$ orang lolos dan $1$ orang tidak lolos**" },
+        { "tipe": "paragraph", "text": "Peluang tidak lolos: Dedi $= 0{,}4$, Eka $= 0{,}5$, Fajar $= 0{,}2$." },
+        { "tipe": "formula_block", "latex": "\\text{Dedi, Eka lolos; Fajar tidak} = 0{,}6 \\times 0{,}5 \\times 0{,}2 = 0{,}06" },
+        { "tipe": "formula_block", "latex": "\\text{Dedi, Fajar lolos; Eka tidak} = 0{,}6 \\times 0{,}5 \\times 0{,}8 = 0{,}24" },
+        { "tipe": "formula_block", "latex": "\\text{Eka, Fajar lolos; Dedi tidak} = 0{,}4 \\times 0{,}5 \\times 0{,}8 = 0{,}16" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan ketiga kemungkinan saling lepas tersebut**" },
+        { "tipe": "formula_block", "latex": "P(\\text{tepat } 2\\text{ lolos}) = 0{,}06 + 0{,}24 + 0{,}16 = 0{,}46" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang tepat dua orang di antaranya yang lolos adalah **0,46**." }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
