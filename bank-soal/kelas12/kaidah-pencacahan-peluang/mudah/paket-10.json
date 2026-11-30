@@ -1,0 +1,231 @@
+{
+  "id": "bs-k12-kpp-mudah-10",
+  "nama": "Bank Soal Mudah - Paket 10",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "MUDAH",
+  "deskripsi": "Evaluasi akhir tingkat mudah mencakup aturan penjumlahan, aturan perkalian, permutasi, kombinasi, peluang kejadian tunggal, dan peluang kejadian majemuk",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-mudah-10-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di kantin sekolah tersedia $4$ jenis makanan berat dan $6$ jenis camilan. Jika Gilang hanya ingin membeli $1$ jenis makanan saja, banyak pilihan makanan yang dapat dibeli Gilang adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "24 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "10 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "2 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "20 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "12 pilihan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi aturan pencacahan yang digunakan**" },
+        { "tipe": "paragraph", "text": "Gilang hanya membeli $1$ jenis makanan (makanan berat atau camilan), sehingga digunakan aturan penjumlahan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan semua jenis makanan yang tersedia**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak pilihan} = 4 + 6 = 10\\text{ pilihan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak pilihan makanan yang dapat dibeli Gilang adalah **10 pilihan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah panitia acara menyiapkan $3$ pilihan warna kaus, $2$ pilihan model kerah, dan $5$ pilihan ukuran baju. Banyak variasi kaus berbeda yang tersedia adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "30 variasi" } ],
+        [ { "tipe": "paragraph", "text": "10 variasi" } ],
+        [ { "tipe": "paragraph", "text": "15 variasi" } ],
+        [ { "tipe": "paragraph", "text": "25 variasi" } ],
+        [ { "tipe": "paragraph", "text": "11 variasi" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi aturan pencacahan yang digunakan**" },
+        { "tipe": "paragraph", "text": "Setiap kaus ditentukan oleh warna, model kerah, dan ukuran secara bersamaan, sehingga digunakan aturan perkalian." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan banyak pilihan dari ketiga atribut tersebut**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak variasi} = 3 \\times 2 \\times 5 = 30\\text{ variasi}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak variasi kaus berbeda yang tersedia adalah **30 variasi**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $0, 2, 3, 5, 7,$ dan $9$ akan disusun bilangan ratusan yang terdiri atas $3$ angka berbeda. Banyak bilangan yang dapat disusun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "120 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "216 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "100 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "60 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "80 bilangan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak pilihan angka pada posisi ratusan, puluhan, dan satuan**" },
+        { "tipe": "paragraph", "text": "Angka $0$ tidak dapat menempati posisi ratusan, sehingga posisi ratusan hanya memiliki $5$ pilihan ($2, 3, 5, 7, 9$). Setelah $1$ angka dipakai di ratusan, tersisa $5$ pilihan untuk puluhan (termasuk angka $0$) dan $4$ pilihan untuk satuan:" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak bilangan} = 5 \\times 5 \\times 4 = 100\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat disusun adalah **100 bilangan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai dari $_7P_2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "21" } ],
+        [ { "tipe": "paragraph", "text": "14" } ],
+        [ { "tipe": "paragraph", "text": "49" } ],
+        [ { "tipe": "paragraph", "text": "42" } ],
+        [ { "tipe": "paragraph", "text": "35" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus permutasi $_nP_r = \\dfrac{n!}{(n - r)!}$**" },
+        { "tipe": "formula_block", "latex": "_7P_2 = \\dfrac{7!}{(7 - 2)!} = \\dfrac{7!}{5!}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Sederhanakan perhitungan faktorial**" },
+        { "tipe": "formula_block", "latex": "_7P_2 = \\dfrac{7 \\times 6 \\times 5!}{5!} = 7 \\times 6 = 42" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai dari $_7P_2$ adalah **42**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"DADA\" adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "12 susunan" } ],
+        [ { "tipe": "paragraph", "text": "4 susunan" } ],
+        [ { "tipe": "paragraph", "text": "8 susunan" } ],
+        [ { "tipe": "paragraph", "text": "6 susunan" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh huruf dan huruf yang sama pada kata \"DADA\"**" },
+        { "tipe": "paragraph", "text": "Kata \"DADA\" terdiri atas $4$ huruf ($n = 4$) dengan huruf D muncul $2$ kali ($k_1 = 2$) dan huruf A muncul $2$ kali ($k_2 = 2$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus permutasi dengan unsur yang sama**" },
+        { "tipe": "formula_block", "latex": "P = \\dfrac{4!}{2! \\cdot 2!} = \\dfrac{24}{2 \\times 2} = \\dfrac{24}{4} = 6\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **6 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $8$ orang anggota karang taruna, akan dipilih $5$ orang untuk menjadi tim pelaksana bakti sosial. Banyak cara memilih kelima anggota tim tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "56 cara" } ],
+        [ { "tipe": "paragraph", "text": "40 cara" } ],
+        [ { "tipe": "paragraph", "text": "112 cara" } ],
+        [ { "tipe": "paragraph", "text": "28 cara" } ],
+        [ { "tipe": "paragraph", "text": "6720 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep kombinasi**" },
+        { "tipe": "paragraph", "text": "Memilih $5$ orang dari $8$ orang tanpa membedakan jabatan spesifik menggunakan kombinasi $_8C_5$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_8C_5$**" },
+        { "tipe": "formula_block", "latex": "_8C_5 = \\dfrac{8!}{5!(8 - 5)!} = \\dfrac{8 \\times 7 \\times 6 \\times 5!}{5! \\times 3 \\times 2 \\times 1} = \\dfrac{336}{6} = 56\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara memilih kelima anggota tim tersebut adalah **56 cara**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak diagonal yang dapat ditarik pada sebuah segi lima (pentagon) beraturan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "10 diagonal" } ],
+        [ { "tipe": "paragraph", "text": "5 diagonal" } ],
+        [ { "tipe": "paragraph", "text": "15 diagonal" } ],
+        [ { "tipe": "paragraph", "text": "8 diagonal" } ],
+        [ { "tipe": "paragraph", "text": "4 diagonal" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung semua ruas garis yang menghubungkan $2$ titik sudut dari $5$ titik sudut**" },
+        { "tipe": "formula_block", "latex": "_5C_2 = \\dfrac{5!}{2!(5 - 2)!} = \\dfrac{5 \\times 4}{2 \\times 1} = 10\\text{ ruas garis}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kurangkan dengan banyaknya sisi segi lima ($5$ sisi)**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak diagonal} = 10 - 5 = 5\\text{ diagonal}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak diagonal pada segi lima beraturan adalah **5 diagonal**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Satu set kartu bridge standar terdiri atas $52$ kartu (terdapat $13$ kartu sekop). Jika diambil satu kartu secara acak, peluang terambilnya kartu sekop adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/13" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "1/4" } ],
+        [ { "tipe": "paragraph", "text": "3/4" } ],
+        [ { "tipe": "paragraph", "text": "1/52" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $n(S)$ dan banyak kartu sekop $n(A)$**" },
+        { "tipe": "formula_block", "latex": "n(S) = 52 \\quad \\text{dan} \\quad n(\\text{Sekop}) = 13" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang terambilnya kartu sekop**" },
+        { "tipe": "formula_block", "latex": "P(\\text{Sekop}) = \\dfrac{13}{52} = \\dfrac{1}{4}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya kartu sekop adalah **1/4**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dua buah uang logam dilemparkan bersama-sama sebanyak $100$ kali. Frekuensi harapan munculnya kedua sisi angka adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "50 kali" } ],
+        [ { "tipe": "paragraph", "text": "75 kali" } ],
+        [ { "tipe": "paragraph", "text": "20 kali" } ],
+        [ { "tipe": "paragraph", "text": "25 kali" } ],
+        [ { "tipe": "paragraph", "text": "40 kali" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan peluang munculnya kedua sisi angka pada satu lemparan**" },
+        { "tipe": "paragraph", "text": "Ruang sampel $S = \\{\\text{(A, A)}, \\text{(A, G)}, \\text{(G, A)}, \\text{(G, G)}\\}$ ($n(S) = 4$) dan kejadian kedua sisi angka $A = \\{\\text{(A, A)}\\}$ ($n(A) = 1$):" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{1}{4}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan peluang tersebut dengan banyak percobaan $N = 100$**" },
+        { "tipe": "formula_block", "latex": "F_h = \\dfrac{1}{4} \\times 100 = 25\\text{ kali}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, frekuensi harapan munculnya kedua sisi angka adalah **25 kali**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-10-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Peluang Rendi diterima di perguruan tinggi A adalah $0{,}6$ dan peluang diterima di perguruan tinggi B adalah $0{,}5$. Jika kedua penerimaan tersebut saling bebas, peluang Rendi diterima di kedua perguruan tinggi tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "0,30" } ],
+        [ { "tipe": "paragraph", "text": "0,55" } ],
+        [ { "tipe": "paragraph", "text": "0,80" } ],
+        [ { "tipe": "paragraph", "text": "0,11" } ],
+        [ { "tipe": "paragraph", "text": "0,40" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus peluang dua kejadian saling bebas**" },
+        { "tipe": "formula_block", "latex": "P(A \\cap B) = P(A) \\times P(B)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan kedua nilai peluang**" },
+        { "tipe": "formula_block", "latex": "P(A \\cap B) = 0{,}6 \\times 0{,}5 = 0{,}30" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang Rendi diterima di kedua perguruan tinggi tersebut adalah **0,30**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
