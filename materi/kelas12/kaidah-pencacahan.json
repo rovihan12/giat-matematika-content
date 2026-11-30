@@ -1,0 +1,167 @@
+{
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "emoji": "🎲",
+  "warna": "#9C27B0",
+  "versi": "1.0.0",
+  "bab": [
+    {
+      "id": "12-kpp-bab-01",
+      "nomor": 1,
+      "judul": "Aturan Penjumlahan & Perkalian",
+      "deskripsi": "Dasar-dasar menghitung banyaknya cara",
+      "estimasi_menit": 15,
+      "konten": [
+        { "tipe": "heading", "level": 2, "text": "Kaidah Pencacahan" },
+        { "tipe": "paragraph", "text": "<b>Kaidah pencacahan</b> adalah cabang matematika yang mempelajari cara menghitung banyaknya kemungkinan yang bisa terjadi dalam suatu kejadian, tanpa harus mendaftar semuanya satu per satu." },
+        { "tipe": "heading", "level": 3, "text": "Aturan Penjumlahan" },
+        { "tipe": "paragraph", "text": "Jika suatu kejadian bisa terjadi dalam $m$ cara <b>atau</b> $n$ cara (saling lepas), maka total cara adalah $m + n$." },
+        { "tipe": "example", "judul": "Contoh", "konten": [
+          { "tipe": "paragraph", "text": "Seorang siswa bisa memilih belajar Matematika (3 buku) atau Fisika (2 buku). Berapa pilihan buku?" },
+          { "tipe": "formula_block", "latex": "3 + 2 = 5 \\text{ buku}" }
+        ]},
+        { "tipe": "heading", "level": 3, "text": "Aturan Perkalian" },
+        { "tipe": "paragraph", "text": "Jika suatu kejadian terjadi dalam $m$ cara <b>dan</b> dilanjutkan dengan $n$ cara, maka total cara adalah $m \\times n$." },
+        { "tipe": "example", "judul": "Contoh", "konten": [
+          { "tipe": "paragraph", "text": "Seseorang punya 3 baju dan 2 celana. Berapa kombinasi pakaian?" },
+          { "tipe": "formula_block", "latex": "3 \\times 2 = 6 \\text{ kombinasi}" }
+        ]},
+        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
+        { "tipe": "list", "ordered": false, "items": [
+          "Kata 'atau' → aturan penjumlahan",
+          "Kata 'dan' → aturan perkalian",
+          "Aturan penjumlahan untuk kejadian saling lepas"
+        ]}
+      ]
+    },
+    {
+      "id": "12-kpp-bab-02",
+      "nomor": 2,
+      "judul": "Permutasi",
+      "deskripsi": "Susunan objek dengan memperhatikan urutan",
+      "estimasi_menit": 20,
+      "konten": [
+        { "tipe": "heading", "level": 2, "text": "Apa Itu Permutasi?" },
+        { "tipe": "paragraph", "text": "<b>Permutasi</b> adalah susunan objek dengan <b>memperhatikan urutan</b>. Artinya, susunan AB dianggap berbeda dengan BA." },
+        { "tipe": "heading", "level": 3, "text": "Rumus Permutasi" },
+        { "tipe": "formula_block", "latex": "P(n, n) = n!" },
+        { "tipe": "formula_block", "latex": "P(n, r) = \\dfrac{n!}{(n - r)!}" },
+        { "tipe": "paragraph", "text": "Keterangan: $n! = n \\times (n-1) \\times (n-2) \\times \\dots \\times 1$." },
+        { "tipe": "example", "judul": "Contoh 1: Susunan 3 Buku", "konten": [
+          { "tipe": "paragraph", "text": "Ada 3 buku berbeda. Berapa cara menyusunnya di rak?" },
+          { "tipe": "formula_block", "latex": "3! = 3 \\times 2 \\times 1 = 6 \\text{ cara}" }
+        ]},
+        { "tipe": "example", "judul": "Contoh 2: Juara 1-3 dari 5 Peserta", "konten": [
+          { "tipe": "paragraph", "text": "Dari 5 peserta, tentukan banyak cara memilih juara 1, 2, dan 3." },
+          { "tipe": "formula_block", "latex": "P(5, 3) = \\dfrac{5!}{2!} = 60 \\text{ cara}" }
+        ]},
+        { "tipe": "heading", "level": 3, "text": "Permutasi dengan Unsur Sama" },
+        { "tipe": "paragraph", "text": "Jika ada objek yang sama (misalnya huruf 'A' berulang), rumusnya:" },
+        { "tipe": "formula_block", "latex": "P = \\dfrac{n!}{n_1! \\cdot n_2! \\cdots}" },
+        { "tipe": "example", "judul": "Contoh: Susunan 'MAMA'", "konten": [
+          { "tipe": "paragraph", "text": "Huruf: M (2), A (2), total 4." },
+          { "tipe": "formula_block", "latex": "P = \\dfrac{4!}{2! \\cdot 2!} = 6 \\text{ susunan}" }
+        ]},
+        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
+        { "tipe": "list", "ordered": false, "items": [
+          "Permutasi memperhatikan urutan",
+          "$P(n, n) = n!$",
+          "$P(n, r) = \\dfrac{n!}{(n-r)!}$",
+          "Permutasi unsur sama: bagi dengan faktorial unsur berulang"
+        ]}
+      ]
+    },
+    {
+      "id": "12-kpp-bab-03",
+      "nomor": 3,
+      "judul": "Kombinasi",
+      "deskripsi": "Susunan objek tanpa memperhatikan urutan",
+      "estimasi_menit": 15,
+      "konten": [
+        { "tipe": "heading", "level": 2, "text": "Apa Itu Kombinasi?" },
+        { "tipe": "paragraph", "text": "<b>Kombinasi</b> adalah susunan objek <b>tanpa memperhatikan urutan</b>. Artinya, susunan AB = BA." },
+        { "tipe": "heading", "level": 3, "text": "Rumus Kombinasi" },
+        { "tipe": "formula_block", "latex": "C(n, r) = \\dfrac{n!}{r!(n - r)!}" },
+        { "tipe": "example", "judul": "Contoh 1: Memilih 3 dari 5", "konten": [
+          { "tipe": "paragraph", "text": "Berapa cara memilih 3 siswa dari 5 siswa?" },
+          { "tipe": "formula_block", "latex": "C(5, 3) = \\dfrac{5!}{3! \\cdot 2!} = 10 \\text{ cara}" }
+        ]},
+        { "tipe": "example", "judul": "Contoh 2: Memilih 2 dari 6", "konten": [
+          { "tipe": "paragraph", "text": "Berapa cara memilih 2 buku dari 6 buku berbeda?" },
+          { "tipe": "formula_block", "latex": "C(6, 2) = \\dfrac{6!}{2! \\cdot 4!} = 15 \\text{ cara}" }
+        ]},
+        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
+        { "tipe": "list", "ordered": false, "items": [
+          "Kombinasi tidak memperhatikan urutan (AB = BA)",
+          "$C(n, r) = \\dfrac{n!}{r!(n-r)!}$",
+          "Kombinasi selalu ≤ permutasi untuk n, r sama"
+        ]}
+      ]
+    },
+    {
+      "id": "12-kpp-bab-04",
+      "nomor": 4,
+      "judul": "Peluang Kejadian",
+      "deskripsi": "Menghitung peluang suatu kejadian terjadi",
+      "estimasi_menit": 15,
+      "konten": [
+        { "tipe": "heading", "level": 2, "text": "Apa Itu Peluang?" },
+        { "tipe": "paragraph", "text": "<b>Peluang</b> (probabilitas) adalah ukuran seberapa besar kemungkinan suatu kejadian terjadi. Nilainya antara 0 dan 1." },
+        { "tipe": "list", "ordered": false, "items": [
+          "Peluang 0 → kejadian mustahil terjadi",
+          "Peluang 1 → kejadian pasti terjadi"
+        ]},
+        { "tipe": "heading", "level": 3, "text": "Rumus Peluang" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{n(A)}{n(S)}" },
+        { "tipe": "paragraph", "text": "Keterangan: $n(A)$ = banyak kejadian yang diharapkan, $n(S)$ = banyak seluruh kemungkinan." },
+        { "tipe": "example", "judul": "Contoh 1: Peluang Dadu", "konten": [
+          { "tipe": "paragraph", "text": "Peluang muncul angka 3 pada pelemparan dadu:" },
+          { "tipe": "formula_block", "latex": "P(3) = \\dfrac{1}{6}" }
+        ]},
+        { "tipe": "example", "judul": "Contoh 2: Peluang Bola", "konten": [
+          { "tipe": "paragraph", "text": "Dalam kantong ada 5 bola merah dan 3 bola biru. Peluang terambil bola merah:" },
+          { "tipe": "formula_block", "latex": "P(merah) = \\dfrac{5}{8}" }
+        ]},
+        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
+        { "tipe": "list", "ordered": false, "items": [
+          "Peluang antara 0 dan 1",
+          "$P(A) = \\dfrac{n(A)}{n(S)}$",
+          "P(A) = 0 → mustahil; P(A) = 1 → pasti"
+        ]}
+      ]
+    },
+    {
+      "id": "12-kpp-bab-05",
+      "nomor": 5,
+      "judul": "Peluang Kejadian Majemuk",
+      "deskripsi": "Peluang gabungan, saling lepas, dan saling bebas",
+      "estimasi_menit": 20,
+      "konten": [
+        { "tipe": "heading", "level": 2, "text": "Kejadian Majemuk" },
+        { "tipe": "paragraph", "text": "<b>Kejadian majemuk</b> adalah kejadian yang terbentuk dari dua atau lebih kejadian tunggal." },
+        { "tipe": "heading", "level": 3, "text": "Peluang Gabungan" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)" },
+        { "tipe": "heading", "level": 3, "text": "Kejadian Saling Lepas" },
+        { "tipe": "paragraph", "text": "Jika A dan B tidak bisa terjadi bersamaan:" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = P(A) + P(B)" },
+        { "tipe": "example", "judul": "Contoh Saling Lepas", "konten": [
+          { "tipe": "paragraph", "text": "Peluang muncul angka 2 atau 5 pada dadu:" },
+          { "tipe": "formula_block", "latex": "P(2 \\cup 5) = \\dfrac{1}{6} + \\dfrac{1}{6} = \\dfrac{1}{3}" }
+        ]},
+        { "tipe": "heading", "level": 3, "text": "Kejadian Saling Bebas" },
+        { "tipe": "paragraph", "text": "Dua kejadian saling bebas jika terjadinya A tidak mempengaruhi peluang B:" },
+        { "tipe": "formula_block", "latex": "P(A \\cap B) = P(A) \\cdot P(B)" },
+        { "tipe": "example", "judul": "Contoh", "konten": [
+          { "tipe": "paragraph", "text": "Peluang muncul Angka pada koin dan angka 4 pada dadu:" },
+          { "tipe": "formula_block", "latex": "P = \\dfrac{1}{2} \\cdot \\dfrac{1}{6} = \\dfrac{1}{12}" }
+        ]},
+        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
+        { "tipe": "list", "ordered": false, "items": [
+          "Gabungan: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+          "Saling lepas: $P(A \\cup B) = P(A) + P(B)$",
+          "Saling bebas: $P(A \\cap B) = P(A) \\cdot P(B)$"
+        ]}
+      ]
+    }
+  ]
+}
