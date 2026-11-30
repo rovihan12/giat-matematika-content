@@ -1,0 +1,234 @@
+{
+  "id": "bs-k12-kpp-mudah-08",
+  "nama": "Bank Soal Mudah - Paket 8",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "MUDAH",
+  "deskripsi": "Latihan dasar aturan penjumlahan, aturan perkalian, permutasi, kombinasi, peluang kejadian tunggal, dan peluang kejadian majemuk",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-mudah-08-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di sebuah toko bunga terdapat $5$ jenis bunga mawar dan $7$ jenis bunga anggrek. Jika Sari hanya ingin membeli $1$ tangkai bunga saja, banyak pilihan tangkai bunga yang dapat dibeli Sari adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "35 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "12 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "2 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "24 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "14 pilihan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi aturan pencacahan yang digunakan**" },
+        { "tipe": "paragraph", "text": "Sari hanya membeli $1$ tangkai bunga (mawar atau anggrek), sehingga digunakan aturan penjumlahan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan semua jenis bunga yang tersedia**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak pilihan} = 5 + 7 = 12\\text{ pilihan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak pilihan tangkai bunga yang dapat dibeli Sari adalah **12 pilihan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak makan memiliki $2$ sekat tempat lauk dan $3$ sekat tempat sayur. Jika tersedia $4$ jenis lauk dan $2$ jenis sayur yang berbeda, dan setiap sekat diisi $1$ jenis yang berbeda, banyak cara menyusun isi kotak makan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "8 cara" } ],
+        [ { "tipe": "paragraph", "text": "6 cara" } ],
+        [ { "tipe": "paragraph", "text": "24 cara" } ],
+        [ { "tipe": "paragraph", "text": "12 cara" } ],
+        [ { "tipe": "paragraph", "text": "16 cara" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung banyak cara mengisi sekat lauk dan sekat sayur**" },
+        { "tipe": "paragraph", "text": "Untuk $2$ sekat lauk dari $4$ jenis lauk berbeda (urutan sekat berbeda): $4 \\times 3 = 12$ cara. Untuk $2$ sekat sayur dari $2$ jenis sayur berbeda: $2 \\times 1 = 2$ cara." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan banyak cara keduanya dengan aturan perkalian**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak cara} = 12 \\times 2 = 24\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara menyusun isi kotak makan tersebut adalah **24 cara**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $1, 2, 4, 6,$ dan $8$ akan dibentuk bilangan ratusan yang terdiri atas $3$ angka berbeda dan merupakan bilangan genap. Banyak bilangan yang dapat dibentuk adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "48 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "60 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "24 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "36 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "16 bilangan" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Isi posisi satuan terlebih dahulu agar bilangan genap**" },
+        { "tipe": "paragraph", "text": "Angka genap yang tersedia adalah $2, 4, 6,$ dan $8$, sehingga ada $4$ pilihan untuk posisi satuan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan pilihan angka untuk posisi ratusan dan puluhan**" },
+        { "tipe": "paragraph", "text": "Dari $5$ angka berbeda, $1$ angka dipakai di satuan sehingga tersisa $4$ pilihan untuk ratusan dan $3$ pilihan untuk puluhan:" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak bilangan} = 4 \\times 3 \\times 4 = 48\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat dibentuk adalah **48 bilangan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"TITI\" adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "12 susunan" } ],
+        [ { "tipe": "paragraph", "text": "4 susunan" } ],
+        [ { "tipe": "paragraph", "text": "6 susunan" } ],
+        [ { "tipe": "paragraph", "text": "8 susunan" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh huruf dan huruf yang sama pada kata \"TITI\"**" },
+        { "tipe": "paragraph", "text": "Kata \"TITI\" terdiri atas $4$ huruf ($n = 4$) dengan huruf T muncul $2$ kali ($k_1 = 2$) dan huruf I muncul $2$ kali ($k_2 = 2$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus permutasi dengan unsur yang sama**" },
+        { "tipe": "formula_block", "latex": "P = \\dfrac{4!}{2! \\cdot 2!} = \\dfrac{24}{2 \\times 2} = \\dfrac{24}{4} = 6\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **6 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tujuh orang peserta lomba catur duduk melingkar mengelilingi meja bundar sebelum pertandingan dimulai. Banyak susunan duduk melingkar yang berbeda adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "5040 susunan" } ],
+        [ { "tipe": "paragraph", "text": "120 susunan" } ],
+        [ { "tipe": "paragraph", "text": "42 susunan" } ],
+        [ { "tipe": "paragraph", "text": "210 susunan" } ],
+        [ { "tipe": "paragraph", "text": "720 susunan" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus permutasi siklis $P_{\\text{siklis}} = (n - 1)!$**" },
+        { "tipe": "paragraph", "text": "Terdapat $n = 7$ orang yang duduk melingkar." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $(7 - 1)!$**" },
+        { "tipe": "formula_block", "latex": "P_{\\text{siklis}} = (7 - 1)! = 6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan duduk melingkar yang berbeda adalah **720 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $10$ calon anggota panitia bazar sekolah, akan dipilih $3$ orang untuk menjadi tim logistik. Banyak cara memilih ketiga anggota tim logistik tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "120 cara" } ],
+        [ { "tipe": "paragraph", "text": "720 cara" } ],
+        [ { "tipe": "paragraph", "text": "30 cara" } ],
+        [ { "tipe": "paragraph", "text": "240 cara" } ],
+        [ { "tipe": "paragraph", "text": "60 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep kombinasi**" },
+        { "tipe": "paragraph", "text": "Memilih $3$ orang untuk satu tim logistik tidak memperhatikan urutan, sehingga digunakan kombinasi $_{10}C_3$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_{10}C_3$**" },
+        { "tipe": "formula_block", "latex": "_{10}C_3 = \\dfrac{10!}{3!(10 - 3)!} = \\dfrac{10 \\times 9 \\times 8 \\times 7!}{(3 \\times 2 \\times 1) \\times 7!} = \\dfrac{720}{6} = 120\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara memilih ketiga anggota tim logistik tersebut adalah **120 cara**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai dari $_8C_2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "56" } ],
+        [ { "tipe": "paragraph", "text": "28" } ],
+        [ { "tipe": "paragraph", "text": "16" } ],
+        [ { "tipe": "paragraph", "text": "64" } ],
+        [ { "tipe": "paragraph", "text": "10" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus kombinasi $_nC_r = \\dfrac{n!}{r!(n - r)!}$**" },
+        { "tipe": "formula_block", "latex": "_8C_2 = \\dfrac{8!}{2!(8 - 2)!} = \\dfrac{8!}{2! \\cdot 6!}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Sederhanakan perhitungan faktorial**" },
+        { "tipe": "formula_block", "latex": "_8C_2 = \\dfrac{8 \\times 7 \\times 6!}{2 \\times 1 \\times 6!} = \\dfrac{56}{2} = 28" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai dari $_8C_2$ adalah **28**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $15$ kupon undian berhadiah dan $3$ di antaranya berisi hadiah utama. Jika diambil satu kupon secara acak, peluang terambilnya kupon hadiah utama adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/3" } ],
+        [ { "tipe": "paragraph", "text": "1/15" } ],
+        [ { "tipe": "paragraph", "text": "1/5" } ],
+        [ { "tipe": "paragraph", "text": "4/5" } ],
+        [ { "tipe": "paragraph", "text": "2/5" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $n(S)$ dan banyak kupon hadiah utama**" },
+        { "tipe": "formula_block", "latex": "n(S) = 15 \\quad \\text{dan} \\quad n(\\text{Hadiah Utama}) = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang terambilnya kupon hadiah utama**" },
+        { "tipe": "formula_block", "latex": "P(\\text{Hadiah Utama}) = \\dfrac{3}{15} = \\dfrac{1}{5}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya kupon hadiah utama adalah **1/5**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah dadu bersisi enam dilemparkan sebanyak $90$ kali. Frekuensi harapan munculnya mata dadu bilangan prima adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "15 kali" } ],
+        [ { "tipe": "paragraph", "text": "30 kali" } ],
+        [ { "tipe": "paragraph", "text": "60 kali" } ],
+        [ { "tipe": "paragraph", "text": "45 kali" } ],
+        [ { "tipe": "paragraph", "text": "20 kali" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung peluang munculnya mata dadu bilangan prima**" },
+        { "tipe": "paragraph", "text": "Bilangan prima pada dadu bersisi enam adalah $\\{2, 3, 5\\}$ ($n(A) = 3$) dari $n(S) = 6$:" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{3}{6} = \\dfrac{1}{2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung frekuensi harapan untuk $N = 90$ lemparan**" },
+        { "tipe": "formula_block", "latex": "F_h = \\dfrac{1}{2} \\times 90 = 45\\text{ kali}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, frekuensi harapan munculnya mata dadu bilangan prima adalah **45 kali**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-08-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah dadu bersisi enam dilemparkan satu kali. Peluang munculnya mata dadu bilangan genap atau mata dadu lebih dari $4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "2/3" } ],
+        [ { "tipe": "paragraph", "text": "5/6" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "1/3" } ],
+        [ { "tipe": "paragraph", "text": "1/6" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan peluang masing-masing kejadian dan irisannya**" },
+        { "tipe": "paragraph", "text": "Misalkan $A = \\{2, 4, 6\\}$ (genap) dan $B = \\{5, 6\\}$ (lebih dari $4$) pada $S = \\{1, 2, 3, 4, 5, 6\\}$:" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{3}{6}, \\quad P(B) = \\dfrac{2}{6}, \\quad P(A \\cap B) = \\dfrac{1}{6}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus peluang gabungan dua kejadian tidak saling lepas**" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = \\dfrac{3}{6} + \\dfrac{2}{6} - \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang munculnya mata dadu bilangan genap atau lebih dari $4$ adalah **2/3**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
