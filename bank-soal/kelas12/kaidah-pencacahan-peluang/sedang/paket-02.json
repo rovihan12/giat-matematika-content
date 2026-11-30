@@ -1,0 +1,244 @@
+{
+  "id": "bs-k12-kpp-sedang-02",
+  "nama": "Bank Soal Sedang - Paket 2",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal tingkat sedang mencakup bilangan bersyarat, rute pulang-pergi bersyarat, permutasi berkelompok & siklis, kombinasi tim bersyarat, serta peluang pengambilan sekaligus dan peluang bersyarat",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-sedang-02-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $0, 1, 2, 3, 4,$ dan $6$ akan dibentuk bilangan ratusan yang terdiri atas $3$ angka berbeda dan merupakan bilangan genap. Banyak bilangan yang dapat dibentuk adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "68 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "80 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "64 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "72 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "60 bilangan" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Bagi menjadi dua kasus berdasarkan angka satuan (genap berarti satuan $0, 2, 4,$ atau $6$)**" },
+        { "tipe": "paragraph", "text": "**Kasus 1 (Satuan = $0$):** Tersisa $5$ angka bukan nol untuk ratusan ($1, 2, 3, 4, 6$) dan $4$ angka untuk puluhan:" },
+        { "tipe": "formula_block", "latex": "\\text{Kasus 1} = 5 \\times 4 \\times 1 = 20\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kasus 2 (Satuan = $2, 4,$ atau $6$ — $3$ pilihan):** Angka $0$ tidak dapat menempati posisi ratusan, sehingga ratusan memiliki $4$ pilihan dan puluhan memiliki $4$ pilihan (termasuk $0$):" },
+        { "tipe": "formula_block", "latex": "\\text{Kasus 2} = 4 \\times 4 \\times 3 = 48\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan hasil kedua kasus**" },
+        { "tipe": "formula_block", "latex": "\\text{Total bilangan} = 20 + 48 = 68\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat dibentuk adalah **68 bilangan**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari kota P ke kota Q terdapat $4$ jalan berbeda, dan dari kota Q ke kota R terdapat $5$ jalan berbeda. Jika Ardi bepergian pulang-pergi dari kota P ke kota R melalui kota Q dengan syarat tidak boleh melewati jalan yang sama saat pulang, banyak rute perjalanan pulang-pergi yang dapat dipilih Ardi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "400 rute" } ],
+        [ { "tipe": "paragraph", "text": "240 rute" } ],
+        [ { "tipe": "paragraph", "text": "320 rute" } ],
+        [ { "tipe": "paragraph", "text": "180 rute" } ],
+        [ { "tipe": "paragraph", "text": "120 rute" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung banyak rute berangkat dari P ke R melalui Q**" },
+        { "tipe": "formula_block", "latex": "\\text{Rute berangkat} = 4 \\times 5 = 20\\text{ rute}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung banyak rute pulang dari R ke P melalui Q tanpa melewati jalan yang sama**" },
+        { "tipe": "paragraph", "text": "Dari R ke Q tersisa $5 - 1 = 4$ jalan, dan dari Q ke P tersisa $4 - 1 = 3$ jalan:" },
+        { "tipe": "formula_block", "latex": "\\text{Rute pulang} = 4 \\times 3 = 12\\text{ rute}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Kalikan rute berangkat dan rute pulang**" },
+        { "tipe": "formula_block", "latex": "\\text{Total rute} = 20 \\times 12 = 240\\text{ rute}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak rute perjalanan pulang-pergi yang dapat dipilih Ardi adalah **240 rute**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Terdapat $3$ buku Matematika berbeda dan $2$ buku Fisika berbeda yang akan disusun berjajar pada sebuah rak buku. Jika buku-buku dengan mata pelajaran yang sama harus selalu berkelompok berdampingan, banyak susunan buku yang mungkin adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "120 susunan" } ],
+        [ { "tipe": "paragraph", "text": "12 susunan" } ],
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "48 susunan" } ],
+        [ { "tipe": "paragraph", "text": "36 susunan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kelompokkan buku berdasarkan mata pelajarannya menjadi $2$ kelompok**" },
+        { "tipe": "paragraph", "text": "Susunan antarkelompok (Matematika dulu atau Fisika dulu) memiliki $2!$ cara." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung susunan di dalam masing-masing kelompok buku**" },
+        { "tipe": "paragraph", "text": "Kelompok Matematika memiliki $3!$ susunan dan kelompok Fisika memiliki $2!$ susunan:" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak susunan} = 2! \\times 3! \\times 2! = 2 \\times 6 \\times 2 = 24\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan buku yang mungkin adalah **24 susunan**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"MATEMATIKA\" adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "302400 susunan" } ],
+        [ { "tipe": "paragraph", "text": "75600 susunan" } ],
+        [ { "tipe": "paragraph", "text": "453600 susunan" } ],
+        [ { "tipe": "paragraph", "text": "151200 susunan" } ],
+        [ { "tipe": "paragraph", "text": "50400 susunan" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh huruf dan huruf yang sama pada kata \"MATEMATIKA\"**" },
+        { "tipe": "paragraph", "text": "Total huruf $n = 10$, dengan M $= 2$, A $= 3$, T $= 2$, E $= 1$, I $= 1$, dan K $= 1$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus permutasi dengan unsur yang sama**" },
+        { "tipe": "formula_block", "latex": "P = \\dfrac{10!}{2! \\cdot 3! \\cdot 2!} = \\dfrac{3.628.800}{2 \\times 6 \\times 2} = \\dfrac{3.628.800}{24} = 151.200\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **151200 susunan**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tujuh orang anggota keluarga yang terdiri atas ayah, ibu, dan $5$ orang anak duduk mengelilingi meja makan bundar. Jika ayah dan ibu harus selalu duduk berdampingan, banyak susunan duduk melingkar yang berbeda adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "720 susunan" } ],
+        [ { "tipe": "paragraph", "text": "120 susunan" } ],
+        [ { "tipe": "paragraph", "text": "480 susunan" } ],
+        [ { "tipe": "paragraph", "text": "1440 susunan" } ],
+        [ { "tipe": "paragraph", "text": "240 susunan" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gabungkan ayah dan ibu menjadi $1$ kesatuan**" },
+        { "tipe": "paragraph", "text": "Jumlah unsur yang disusun melingkar menjadi $7 - 2 + 1 = 6$ unsur, sehingga banyak susunan siklisnya adalah $(6 - 1)! = 5!$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan dengan pertukaran posisi antara ayah dan ibu ($2!$)**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak susunan} = (6 - 1)! \\times 2! = 120 \\times 2 = 240\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan duduk melingkar yang berbeda adalah **240 susunan**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $5$ pemain tunggal putra dan $4$ pemain tunggal putri akan dipilih $2$ pemain putra dan $2$ pemain putri untuk mengikuti pemusatan latihan. Banyak cara memilih keempat pemain tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "60 cara" } ],
+        [ { "tipe": "paragraph", "text": "16 cara" } ],
+        [ { "tipe": "paragraph", "text": "120 cara" } ],
+        [ { "tipe": "paragraph", "text": "30 cara" } ],
+        [ { "tipe": "paragraph", "text": "240 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung banyak cara memilih $2$ putra dari $5$ putra dan $2$ putri dari $4$ putri**" },
+        { "tipe": "formula_block", "latex": "_5C_2 = \\dfrac{5!}{2! \\cdot 3!} = 10 \\quad \\text{dan} \\quad _4C_2 = \\dfrac{4!}{2! \\cdot 2!} = 6" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan kedua hasil kombinasi tersebut**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak cara} = 10 \\times 6 = 60\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara memilih keempat pemain tersebut adalah **60 cara**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $9$ calon pengurus OSIS, akan dipilih $4$ orang untuk menjadi tim inti dengan syarat $1$ orang tertentu (ketua terpilih) harus selalu diikutsertakan. Banyak cara membentuk tim inti tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "126 cara" } ],
+        [ { "tipe": "paragraph", "text": "56 cara" } ],
+        [ { "tipe": "paragraph", "text": "70 cara" } ],
+        [ { "tipe": "paragraph", "text": "28 cara" } ],
+        [ { "tipe": "paragraph", "text": "84 cara" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan sisa anggota yang perlu dipilih dan sisa calon yang tersedia**" },
+        { "tipe": "paragraph", "text": "Karena $1$ orang sudah pasti masuk tim, tersisa $4 - 1 = 3$ posisi yang dipilih dari $9 - 1 = 8$ calon lainnya." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_8C_3$**" },
+        { "tipe": "formula_block", "latex": "_8C_3 = \\dfrac{8!}{3! \\cdot 5!} = \\dfrac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara membentuk tim inti tersebut adalah **56 cara**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dalam sebuah kantong terdapat $6$ kelereng merah dan $4$ kelereng kuning. Jika diambil $3$ kelereng sekaligus secara acak, peluang terambilnya $2$ kelereng merah dan $1$ kelereng kuning adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "3/10" } ],
+        [ { "tipe": "paragraph", "text": "2/5" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "3/5" } ],
+        [ { "tipe": "paragraph", "text": "1/3" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung banyak titik sampel $n(S)$ pengambilan $3$ kelereng dari $10$ kelereng**" },
+        { "tipe": "formula_block", "latex": "n(S) = _{10}C_3 = \\dfrac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung banyak kejadian $n(A)$ terambil $2$ merah dan $1$ kuning**" },
+        { "tipe": "formula_block", "latex": "n(A) = _6C_2 \\times _4C_1 = 15 \\times 4 = 60" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung peluang kejadian $A$**" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{60}{120} = \\dfrac{1}{2}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya $2$ kelereng merah dan $1$ kelereng kuning adalah **1/2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dua buah dadu bersisi enam dilemparkan bersama-sama satu kali. Peluang munculnya kedua mata dadu berjumlah $5$ atau berjumlah $9$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/9" } ],
+        [ { "tipe": "paragraph", "text": "1/6" } ],
+        [ { "tipe": "paragraph", "text": "5/18" } ],
+        [ { "tipe": "paragraph", "text": "2/9" } ],
+        [ { "tipe": "paragraph", "text": "1/4" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan anggota kejadian berjumlah $5$ ($A$) dan berjumlah $9$ ($B$) dengan $n(S) = 36$**" },
+        { "tipe": "formula_block", "latex": "A = \\{(1,4), (2,3), (3,2), (4,1)\\} \\Rightarrow n(A) = 4" },
+        { "tipe": "formula_block", "latex": "B = \\{(3,6), (4,5), (5,4), (6,3)\\} \\Rightarrow n(B) = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan peluang kedua kejadian saling lepas tersebut**" },
+        { "tipe": "formula_block", "latex": "P(A \\cup B) = \\dfrac{4}{36} + \\dfrac{4}{36} = \\dfrac{8}{36} = \\dfrac{2}{9}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang munculnya kedua mata dadu berjumlah $5$ atau $9$ adalah **2/9**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k12-kpp-sedang-02-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $5$ bola merah dan $4$ bola putih. Jika diambil dua bola satu per satu tanpa pengembalian, peluang terambilnya kedua bola berwarna putih adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/6" } ],
+        [ { "tipe": "paragraph", "text": "16/81" } ],
+        [ { "tipe": "paragraph", "text": "5/18" } ],
+        [ { "tipe": "paragraph", "text": "2/9" } ],
+        [ { "tipe": "paragraph", "text": "1/9" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung peluang terambilnya bola pertama putih ($P_1$)**" },
+        { "tipe": "formula_block", "latex": "P(P_1) = \\dfrac{4}{9}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang bersyarat terambilnya bola kedua putih setelah bola putih pertama terambil ($P_2 | P_1$)**" },
+        { "tipe": "paragraph", "text": "Sisa bola dalam kotak adalah $8$ bola dan bola putih tersisa $3$ bola:" },
+        { "tipe": "formula_block", "latex": "P(P_2 | P_1) = \\dfrac{3}{8}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Kalikan kedua peluang tersebut**" },
+        { "tipe": "formula_block", "latex": "P(P_1 \\cap P_2) = \\dfrac{4}{9} \\times \\dfrac{3}{8} = \\dfrac{12}{72} = \\dfrac{1}{6}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya kedua bola berwarna putih adalah **1/6**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
