@@ -1,0 +1,307 @@
+{
+  "kelas": 12,
+  "kategori": "Transformasi Fungsi",
+  "emoji": "🔄",
+  "warna": "#4CAF50",
+  "versi": "1.0.0",
+  "bab": [
+    {
+      "id": "12-trf-bab-01",
+      "nomor": 1,
+      "judul": "Translasi (Pergeseran)",
+      "deskripsi": "Menggeser grafik fungsi ke atas, bawah, kiri, atau kanan",
+      "total_step": 3,
+      "langkah": [
+        {
+          "step": 1,
+          "tipe": "intro",
+          "judul": "Apa Itu Translasi?",
+          "konten": [
+            {
+              "tipe": "paragraph",
+              "text": "<b>Translasi</b> adalah transformasi yang memindahkan setiap titik pada bidang dengan jarak dan arah tertentu. Pada grafik fungsi, translasi berarti <b>menggeser</b> grafik tanpa mengubah bentuk atau ukurannya."
+            },
+            {
+              "tipe": "paragraph",
+              "text": "Bayangkan kamu punya grafik fungsi, lalu kamu geser ke kanan, ke kiri, ke atas, atau ke bawah. Itulah translasi."
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b01-s1-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Translasi pada grafik fungsi berarti...",
+              "pilihan": ["Memutar grafik", "Menggeser grafik", "Memperbesar grafik", "Mencerminkan grafik"],
+              "jawaban": 1,
+              "pembahasan": "Translasi = <b>menggeser</b> grafik tanpa mengubah bentuk."
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "tipe": "konsep",
+          "judul": "Rumus Translasi",
+          "konten": [
+            {
+              "tipe": "paragraph",
+              "text": "Jika fungsi awal $y = f(x)$, maka rumus translasi adalah:"
+            },
+            {
+              "tipe": "formula_block",
+              "latex": "y - b = f(x - a) \\Rightarrow y = f(x - a) + b"
+            },
+            {
+              "tipe": "list",
+              "ordered": false,
+              "items": [
+                "$a$ = pergeseran horizontal (ke kanan jika $a > 0$, ke kiri jika $a < 0$)",
+                "$b$ = pergeseran vertikal (ke atas jika $b > 0$, ke bawah jika $b < 0$)"
+              ]
+            },
+            {
+              "tipe": "example",
+              "judul": "Contoh 1: Geser ke Kanan",
+              "konten": [
+                { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 2 satuan ke kanan. Tentukan fungsi barunya." },
+                { "tipe": "formula_block", "latex": "y = (x - 2)^2" }
+              ]
+            },
+            {
+              "tipe": "example",
+              "judul": "Contoh 2: Geser ke Atas",
+              "konten": [
+                { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 3 satuan ke atas. Tentukan fungsi barunya." },
+                { "tipe": "formula_block", "latex": "y = x^2 + 3" }
+              ]
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b01-s2-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Fungsi $y = x^2$ digeser 4 satuan ke kiri. Fungsi barunya adalah...",
+              "pilihan": ["$y = (x - 4)^2$", "$y = (x + 4)^2$", "$y = x^2 + 4$", "$y = x^2 - 4$"],
+              "jawaban": 1,
+              "pembahasan": "Ke kiri berarti $a < 0$, jadi $x - (-4) = x + 4$. Hasil: $y = (x + 4)^2$."
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "tipe": "ujian_bab",
+          "judul": "Uji Pemahaman Bab 1",
+          "konten": [],
+          "latihan": [
+            {
+              "id": "12-trf-b01-s3-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Fungsi $y = 2x$ digeser 5 satuan ke bawah. Fungsi barunya adalah...",
+              "pilihan": ["$y = 2x + 5$", "$y = 2x - 5$", "$y = 2(x - 5)$", "$y = 2(x + 5)$"],
+              "jawaban": 1,
+              "pembahasan": "Ke bawah berarti $b < 0$, jadi $y = 2x - 5$."
+            },
+            {
+              "id": "12-trf-b01-s3-q2",
+              "tipe": "benar_salah",
+              "pertanyaan": "Pergeseran ke kanan berarti $a > 0$ dalam rumus $y = f(x - a)$.",
+              "jawaban": true,
+              "pembahasan": "Benar. $a > 0$ → grafik bergeser ke kanan."
+            },
+            {
+              "id": "12-trf-b01-s3-q3",
+              "tipe": "isi_kosong",
+              "pertanyaan": "Fungsi $y = x^3$ digeser 1 satuan ke kanan dan 2 satuan ke atas. Fungsi barunya adalah $y = (x-1)^3 + ...$ (tulis angka).",
+              "jawaban": "2",
+              "pembahasan": "$a = 1$ dan $b = 2$, sehingga $y = (x-1)^3 + 2$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-trf-bab-02",
+      "nomor": 2,
+      "judul": "Refleksi (Pencerminan)",
+      "deskripsi": "Mencerminkan grafik terhadap sumbu X, sumbu Y, atau garis tertentu",
+      "total_step": 3,
+      "langkah": [
+        {
+          "step": 1,
+          "tipe": "intro",
+          "judul": "Apa Itu Refleksi?",
+          "konten": [
+            {
+              "tipe": "paragraph",
+              "text": "<b>Refleksi</b> adalah transformasi yang mencerminkan setiap titik pada grafik terhadap suatu garis. Hasilnya adalah bayangan cermin dari grafik asli."
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b02-s1-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Refleksi pada grafik fungsi berarti...",
+              "pilihan": ["Memutar grafik", "Mencerminkan grafik", "Memperbesar grafik", "Menggeser grafik"],
+              "jawaban": 1,
+              "pembahasan": "Refleksi = <b>mencerminkan</b> grafik terhadap suatu garis."
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "tipe": "konsep",
+          "judul": "Rumus Refleksi",
+          "konten": [
+            {
+              "tipe": "formula_block",
+              "latex": "\\text{Terhadap sumbu X: } y = -f(x)"
+            },
+            {
+              "tipe": "formula_block",
+              "latex": "\\text{Terhadap sumbu Y: } y = f(-x)"
+            },
+            {
+              "tipe": "formula_block",
+              "latex": "\\text{Terhadap garis } y = x: x = f(y)"
+            },
+            {
+              "tipe": "example",
+              "judul": "Contoh",
+              "konten": [
+                { "tipe": "paragraph", "text": "Fungsi $y = x^2 + 1$ dicerminkan terhadap sumbu X." },
+                { "tipe": "formula_block", "latex": "y = -(x^2 + 1) = -x^2 - 1" }
+              ]
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b02-s2-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Fungsi $y = x + 3$ dicerminkan terhadap sumbu Y. Fungsi barunya adalah...",
+              "pilihan": ["$y = -x + 3$", "$y = x - 3$", "$y = -x - 3$", "$y = x + 3$"],
+              "jawaban": 0,
+              "pembahasan": "Terhadap sumbu Y: ganti $x$ dengan $-x$. Hasil: $y = -x + 3$."
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "tipe": "ujian_bab",
+          "judul": "Uji Pemahaman Bab 2",
+          "konten": [],
+          "latihan": [
+            {
+              "id": "12-trf-b02-s3-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Fungsi $y = 2x + 1$ dicerminkan terhadap sumbu X. Fungsi barunya adalah...",
+              "pilihan": ["$y = 2x - 1$", "$y = -2x + 1$", "$y = -2x - 1$", "$y = -2x + 2$"],
+              "jawaban": 2,
+              "pembahasan": "Terhadap sumbu X: $y = -f(x) = -(2x + 1) = -2x - 1$."
+            },
+            {
+              "id": "12-trf-b02-s3-q2",
+              "tipe": "benar_salah",
+              "pertanyaan": "Refleksi terhadap sumbu Y mengubah $x$ menjadi $-x$.",
+              "jawaban": true,
+              "pembahasan": "Benar. $y = f(-x)$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-trf-bab-03",
+      "nomor": 3,
+      "judul": "Dilatasi (Perkalian)",
+      "deskripsi": "Memperbesar atau memperkecil grafik fungsi",
+      "total_step": 3,
+      "langkah": [
+        {
+          "step": 1,
+          "tipe": "intro",
+          "judul": "Apa Itu Dilatasi?",
+          "konten": [
+            {
+              "tipe": "paragraph",
+              "text": "<b>Dilatasi</b> adalah transformasi yang mengubah ukuran (memperbesar atau memperkecil) grafik fungsi terhadap suatu titik pusat dan faktor skala tertentu."
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b03-s1-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Dilatasi pada grafik fungsi berarti...",
+              "pilihan": ["Memutar grafik", "Menggeser grafik", "Mengubah ukuran grafik", "Mencerminkan grafik"],
+              "jawaban": 2,
+              "pembahasan": "Dilatasi = <b>mengubah ukuran</b> grafik."
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "tipe": "konsep",
+          "judul": "Rumus Dilatasi",
+          "konten": [
+            {
+              "tipe": "paragraph",
+              "text": "Dilatasi dengan faktor skala $k$ dan pusat $(0,0)$:"
+            },
+            {
+              "tipe": "formula_block",
+              "latex": "y = k \\cdot f(x)"
+            },
+            {
+              "tipe": "list",
+              "ordered": false,
+              "items": [
+                "Jika $k > 1$, grafik <b>meregang</b> (memperbesar) secara vertikal.",
+                "Jika $0 < k < 1$, grafik <b>menyusut</b> (memperkecil) secara vertikal.",
+                "Jika $k < 0$, terjadi dilatasi sekaligus refleksi terhadap sumbu X."
+              ]
+            },
+            {
+              "tipe": "example",
+              "judul": "Contoh",
+              "konten": [
+                { "tipe": "paragraph", "text": "Fungsi $y = x^2$ didilatasi dengan faktor skala 3." },
+                { "tipe": "formula_block", "latex": "y = 3x^2" }
+              ]
+            }
+          ],
+          "latihan": [
+            {
+              "id": "12-trf-b03-s2-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Fungsi $y = x^2$ didilatasi dengan faktor skala $\\dfrac{1}{2}$. Fungsi barunya adalah...",
+              "pilihan": ["$y = 2x^2$", "$y = \\dfrac{1}{2}x^2$", "$y = x^2 + 2$", "$y = -\\dfrac{1}{2}x^2$"],
+              "jawaban": 1,
+              "pembahasan": "$y = k \\cdot f(x) = \\dfrac{1}{2}x^2$."
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "tipe": "ujian_bab",
+          "judul": "Uji Pemahaman Bab 3",
+          "konten": [],
+          "latihan": [
+            {
+              "id": "12-trf-b03-s3-q1",
+              "tipe": "pilihan",
+              "pertanyaan": "Jika $k = -2$, maka dilatasi menghasilkan...",
+              "pilihan": ["Perbesaran saja", "Penyusutan saja", "Perbesaran dan refleksi sumbu X", "Refleksi sumbu Y saja"],
+              "jawaban": 2,
+              "pembahasan": "$k < 0$ → dilatasi sekaligus refleksi terhadap sumbu X."
+            },
+            {
+              "id": "12-trf-b03-s3-q2",
+              "tipe": "isi_kosong",
+              "pertanyaan": "Fungsi $y = x^3$ didilatasi dengan $k = 4$. Fungsi barunya adalah $y = ...x^3$ (tulis angka).",
+              "jawaban": "4",
+              "pembahasan": "$y = 4x^3$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
