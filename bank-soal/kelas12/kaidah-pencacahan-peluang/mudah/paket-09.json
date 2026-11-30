@@ -1,0 +1,235 @@
+{
+  "id": "bs-k12-kpp-mudah-09",
+  "nama": "Bank Soal Mudah - Paket 9",
+  "kelas": 12,
+  "kategori": "Kaidah Pencacahan & Peluang",
+  "tingkat": "MUDAH",
+  "deskripsi": "Latihan dasar aturan penjumlahan, aturan perkalian, permutasi, kombinasi, peluang kejadian tunggal, dan peluang kejadian majemuk",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k12-kpp-mudah-09-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di sebuah toko sepatu terdapat $6$ model sepatu lari dan $5$ model sepatu kasual. Jika Farhan hanya ingin membeli $1$ pasang sepatu, banyak pilihan sepatu yang dapat dibeli Farhan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "30 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "11 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "1 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "22 pilihan" } ],
+        [ { "tipe": "paragraph", "text": "15 pilihan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi aturan pencacahan yang digunakan**" },
+        { "tipe": "paragraph", "text": "Farhan hanya membeli $1$ pasang sepatu (sepatu lari atau sepatu kasual), sehingga digunakan aturan penjumlahan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan semua model sepatu yang tersedia**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak pilihan} = 6 + 5 = 11\\text{ pilihan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak pilihan sepatu yang dapat dibeli Farhan adalah **11 pilihan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah lemari penyimpanan memiliki kunci sandi $2$ huruf berbeda dari huruf P, Q, R, S, dan T yang diikuti oleh $1$ angka genap dari angka $2, 4,$ dan $6$. Banyak sandi yang dapat dibuat adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "60 sandi" } ],
+        [ { "tipe": "paragraph", "text": "75 sandi" } ],
+        [ { "tipe": "paragraph", "text": "30 sandi" } ],
+        [ { "tipe": "paragraph", "text": "45 sandi" } ],
+        [ { "tipe": "paragraph", "text": "23 sandi" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak pilihan untuk tiap posisi sandi**" },
+        { "tipe": "paragraph", "text": "Tersedia $5$ huruf berbeda untuk $2$ posisi huruf ($5 \\times 4 = 20$) dan $3$ pilihan angka genap untuk $1$ posisi angka ($3$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan semua pilihan tersebut dengan aturan perkalian**" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak sandi} = 5 \\times 4 \\times 3 = 60\\text{ sandi}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak sandi yang dapat dibuat adalah **60 sandi**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari angka-angka $1, 2, 3, 4, 6,$ dan $7$ akan disusun bilangan ratusan yang terdiri atas $3$ angka berbeda dan kurang dari $400$. Banyak bilangan yang dapat disusun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "120 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "36 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "60 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "48 bilangan" } ],
+        [ { "tipe": "paragraph", "text": "72 bilangan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan pilihan angka pada posisi ratusan agar bilangan kurang dari $400$**" },
+        { "tipe": "paragraph", "text": "Angka yang dapat menempati posisi ratusan adalah $1, 2,$ dan $3$ ($3$ pilihan)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan pilihan angka untuk posisi puluhan dan satuan**" },
+        { "tipe": "paragraph", "text": "Dari $6$ angka berbeda yang tersedia, $1$ angka dipakai di ratusan sehingga tersisa $5$ pilihan untuk puluhan dan $4$ pilihan untuk satuan:" },
+        { "tipe": "formula_block", "latex": "\\text{Banyak bilangan} = 3 \\times 5 \\times 4 = 60\\text{ bilangan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bilangan yang dapat disusun adalah **60 bilangan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata \"SUSU\" adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "24 susunan" } ],
+        [ { "tipe": "paragraph", "text": "12 susunan" } ],
+        [ { "tipe": "paragraph", "text": "4 susunan" } ],
+        [ { "tipe": "paragraph", "text": "6 susunan" } ],
+        [ { "tipe": "paragraph", "text": "8 susunan" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah seluruh huruf dan huruf yang sama pada kata \"SUSU\"**" },
+        { "tipe": "paragraph", "text": "Kata \"SUSU\" terdiri atas $4$ huruf ($n = 4$) dengan huruf S muncul $2$ kali ($k_1 = 2$) dan huruf U muncul $2$ kali ($k_2 = 2$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus permutasi dengan unsur yang sama**" },
+        { "tipe": "formula_block", "latex": "P = \\dfrac{4!}{2! \\cdot 2!} = \\dfrac{24}{2 \\times 2} = \\dfrac{24}{4} = 6\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan huruf berbeda yang dapat dibentuk adalah **6 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $7$ siswa yang mengikuti seleksi lomba pidato bahasa Inggris, akan dipilih juara $1$ dan juara $2$. Banyak susunan pemenang yang mungkin terjadi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "21 susunan" } ],
+        [ { "tipe": "paragraph", "text": "14 susunan" } ],
+        [ { "tipe": "paragraph", "text": "49 susunan" } ],
+        [ { "tipe": "paragraph", "text": "35 susunan" } ],
+        [ { "tipe": "paragraph", "text": "42 susunan" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep permutasi**" },
+        { "tipe": "paragraph", "text": "Status juara $1$ dan juara $2$ berbeda sehingga urutan diperhatikan (permutasi $_7P_2$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_7P_2$**" },
+        { "tipe": "formula_block", "latex": "_7P_2 = \\dfrac{7!}{(7 - 2)!} = \\dfrac{7 \\times 6 \\times 5!}{5!} = 7 \\times 6 = 42\\text{ susunan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak susunan pemenang yang mungkin terjadi adalah **42 susunan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dari $9$ buku referensi di perpustakaan, Rina ingin memilih $3$ buku untuk dibawa pulang. Banyak cara Rina memilih ketiga buku tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "84 cara" } ],
+        [ { "tipe": "paragraph", "text": "504 cara" } ],
+        [ { "tipe": "paragraph", "text": "27 cara" } ],
+        [ { "tipe": "paragraph", "text": "168 cara" } ],
+        [ { "tipe": "paragraph", "text": "42 cara" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi konsep kombinasi**" },
+        { "tipe": "paragraph", "text": "Memilih $3$ buku dari $9$ buku tidak memperhatikan urutan pengambilan, sehingga digunakan kombinasi $_9C_3$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $_9C_3$**" },
+        { "tipe": "formula_block", "latex": "_9C_3 = \\dfrac{9!}{3!(9 - 3)!} = \\dfrac{9 \\times 8 \\times 7 \\times 6!}{(3 \\times 2 \\times 1) \\times 6!} = \\dfrac{504}{6} = 84\\text{ cara}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak cara Rina memilih ketiga buku tersebut adalah **84 cara**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai dari $_{10}C_3$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "720" } ],
+        [ { "tipe": "paragraph", "text": "120" } ],
+        [ { "tipe": "paragraph", "text": "30" } ],
+        [ { "tipe": "paragraph", "text": "240" } ],
+        [ { "tipe": "paragraph", "text": "60" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus kombinasi $_nC_r = \\dfrac{n!}{r!(n - r)!}$**" },
+        { "tipe": "formula_block", "latex": "_{10}C_3 = \\dfrac{10!}{3!(10 - 3)!} = \\dfrac{10!}{3! \\cdot 7!}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Sederhanakan perhitungan faktorial**" },
+        { "tipe": "formula_block", "latex": "_{10}C_3 = \\dfrac{10 \\times 9 \\times 8 \\times 7!}{(3 \\times 2 \\times 1) \\times 7!} = \\dfrac{720}{6} = 120" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai dari $_{10}C_3$ adalah **120**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $8$ bola bernomor $1$ sampai $8$. Jika diambil satu bola secara acak, peluang terambilnya bola bernomor faktor dari $8$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/4" } ],
+        [ { "tipe": "paragraph", "text": "3/8" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "5/8" } ],
+        [ { "tipe": "paragraph", "text": "3/4" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan anggota ruang sampel $S$ dan kejadian $A$ (faktor dari $8$)**" },
+        { "tipe": "formula_block", "latex": "S = \\{1, 2, 3, 4, 5, 6, 7, 8\\} \\Rightarrow n(S) = 8" },
+        { "tipe": "formula_block", "latex": "A = \\{1, 2, 4, 8\\} \\Rightarrow n(A) = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang kejadian $A$**" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{n(A)}{n(S)} = \\dfrac{4}{8} = \\dfrac{1}{2}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya bola bernomor faktor dari $8$ adalah **1/2**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga buah uang logam dilemparkan bersama-sama satu kali. Peluang munculnya tepat $2$ sisi angka adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "1/8" } ],
+        [ { "tipe": "paragraph", "text": "1/4" } ],
+        [ { "tipe": "paragraph", "text": "1/2" } ],
+        [ { "tipe": "paragraph", "text": "3/8" } ],
+        [ { "tipe": "paragraph", "text": "5/8" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak anggota ruang sampel $n(S)$ dan kejadian $A$ (tepat $2$ angka)**" },
+        { "tipe": "formula_block", "latex": "n(S) = 2^3 = 8" },
+        { "tipe": "formula_block", "latex": "A = \\{\\text{(A, A, G)}, \\text{(A, G, A)}, \\text{(G, A, A)}\\} \\Rightarrow n(A) = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung peluang kejadian $A$**" },
+        { "tipe": "formula_block", "latex": "P(A) = \\dfrac{n(A)}{n(S)} = \\dfrac{3}{8}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang munculnya tepat $2$ sisi angka adalah **3/8**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k12-kpp-mudah-09-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kotak berisi $3$ kelereng merah dan $5$ kelereng biru. Jika diambil dua kelereng satu per satu dengan pengembalian, peluang terambilnya kedua kelereng berwarna merah adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "9/64" } ],
+        [ { "tipe": "paragraph", "text": "3/32" } ],
+        [ { "tipe": "paragraph", "text": "3/28" } ],
+        [ { "tipe": "paragraph", "text": "6/64" } ],
+        [ { "tipe": "paragraph", "text": "25/64" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung peluang terambilnya kelereng merah pada setiap pengambilan**" },
+        { "tipe": "paragraph", "text": "Total kelereng adalah $3 + 5 = 8$ kelereng. Karena kelereng dikembalikan, peluang pada pengambilan pertama dan kedua tetap sama:" },
+        { "tipe": "formula_block", "latex": "P(M_1) = \\dfrac{3}{8} \\quad \\text{dan} \\quad P(M_2) = \\dfrac{3}{8}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan kedua peluang kejadian saling bebas tersebut**" },
+        { "tipe": "formula_block", "latex": "P(M_1 \\cap M_2) = \\dfrac{3}{8} \\times \\dfrac{3}{8} = \\dfrac{9}{64}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, peluang terambilnya kedua kelereng berwarna merah adalah **9/64**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
