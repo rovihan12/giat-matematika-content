@@ -10,32 +10,108 @@
       "nomor": 1,
       "judul": "Translasi (Pergeseran)",
       "deskripsi": "Menggeser grafik fungsi ke atas, bawah, kiri, atau kanan",
-      "estimasi_menit": 15,
+      "estimasi_menit": 20,
       "konten": [
-        { "tipe": "heading", "level": 2, "text": "Apa Itu Translasi?" },
-        { "tipe": "paragraph", "text": "<b>Translasi</b> adalah transformasi yang memindahkan setiap titik pada bidang dengan jarak dan arah tertentu. Pada grafik fungsi, translasi berarti <b>menggeser</b> grafik tanpa mengubah bentuk atau ukurannya." },
-        { "tipe": "paragraph", "text": "Bayangkan kamu punya grafik fungsi, lalu kamu geser ke kanan, ke kiri, ke atas, atau ke bawah. Itulah translasi." },
-        { "tipe": "heading", "level": 3, "text": "Rumus Translasi" },
-        { "tipe": "paragraph", "text": "Jika fungsi awal $y = f(x)$, maka rumus translasi adalah:" },
-        { "tipe": "formula_block", "latex": "y - b = f(x - a) \\Rightarrow y = f(x - a) + b" },
-        { "tipe": "list", "ordered": false, "items": [
-          "$a$ = pergeseran horizontal (ke kanan jika $a > 0$, ke kiri jika $a < 0$)",
-          "$b$ = pergeseran vertikal (ke atas jika $b > 0$, ke bawah jika $b < 0$)"
-        ]},
-        { "tipe": "example", "judul": "Contoh 1: Geser ke Kanan", "konten": [
-          { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 2 satuan ke kanan. Tentukan fungsi barunya." },
-          { "tipe": "formula_block", "latex": "y = (x - 2)^2" }
-        ]},
-        { "tipe": "example", "judul": "Contoh 2: Geser ke Atas", "konten": [
-          { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 3 satuan ke atas. Tentukan fungsi barunya." },
-          { "tipe": "formula_block", "latex": "y = x^2 + 3" }
-        ]},
-        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
-        { "tipe": "list", "ordered": false, "items": [
-          "Translasi horizontal: $y = f(x - a)$",
-          "Translasi vertikal: $y = f(x) + b$",
-          "Kombinasi: $y = f(x - a) + b$"
-        ]}
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Apa Itu Translasi?"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "<b>Translasi</b> adalah transformasi yang memindahkan setiap titik pada bidang dengan jarak dan arah tertentu. Pada grafik fungsi, translasi berarti <b>menggeser</b> grafik tanpa mengubah bentuk atau ukurannya."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Bayangkan kamu punya grafik fungsi, lalu kamu geser ke kanan, ke kiri, ke atas, atau ke bawah. Itulah translasi. Jika kamu menggeser grafik $y = x^2$ ke kanan sejauh 2 satuan, semua titik pada grafik asli ikut bergeser sejauh 2 satuan ke kanan."
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Rumus Translasi"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Misalkan fungsi awal adalah $y = f(x)$. Jika kita ingin menggeser grafik sejauh $a$ satuan ke kanan dan $b$ satuan ke atas, maka rumus fungsi barunya adalah:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "y - b = f(x - a) \\Rightarrow y = f(x - a) + b"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Dari rumus di atas, kita bisa menarik aturan praktis:"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "<b>Geser ke kanan</b> sejauh $a$: ganti $x$ dengan $(x - a)$",
+            "<b>Geser ke kiri</b> sejauh $a$: ganti $x$ dengan $(x + a)$",
+            "<b>Geser ke atas</b> sejauh $b$: tambahkan $b$ di akhir fungsi, menjadi $f(x) + b$",
+            "<b>Geser ke bawah</b> sejauh $b$: kurangkan $b$ di akhir fungsi, menjadi $f(x) - b$"
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Contoh-Contoh Translasi"
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 1: Geser ke Kanan",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 3 satuan ke kanan. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Geser ke kanan berarti ganti $x$ dengan $(x - 3)$." },
+            { "tipe": "formula_block", "latex": "y = (x - 3)^2" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 2: Geser ke Kiri",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 2 satuan ke kiri. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Geser ke kiri berarti ganti $x$ dengan $(x + 2)$." },
+            { "tipe": "formula_block", "latex": "y = (x + 2)^2" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 3: Geser ke Atas",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2 + 2x$ digeser 4 satuan ke atas. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Geser ke atas berarti tambahkan 4 di akhir fungsi." },
+            { "tipe": "formula_block", "latex": "y = (x^2 + 2x) + 4 = x^2 + 2x + 4" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 4: Kombinasi Geser Kanan & Bawah",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^3$ digeser 1 satuan ke kanan dan 2 satuan ke bawah. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Geser ke kanan 1: $x \\to (x - 1)$. Geser ke bawah 2: kurangi 2." },
+            { "tipe": "formula_block", "latex": "y = (x - 1)^3 - 2" }
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Rangkuman Translasi"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Translasi horizontal: $y = f(x - a)$ (kanan jika $a > 0$, kiri jika $a < 0$)",
+            "Translasi vertikal: $y = f(x) + b$ (atas jika $b > 0$, bawah jika $b < 0$)",
+            "Kombinasi: $y = f(x - a) + b$",
+            "Translasi tidak mengubah bentuk dan ukuran grafik, hanya posisinya"
+          ]
+        }
       ]
     },
     {
@@ -43,24 +119,86 @@
       "nomor": 2,
       "judul": "Refleksi (Pencerminan)",
       "deskripsi": "Mencerminkan grafik terhadap sumbu X, sumbu Y, atau garis tertentu",
-      "estimasi_menit": 15,
+      "estimasi_menit": 20,
       "konten": [
-        { "tipe": "heading", "level": 2, "text": "Apa Itu Refleksi?" },
-        { "tipe": "paragraph", "text": "<b>Refleksi</b> adalah transformasi yang mencerminkan setiap titik pada grafik terhadap suatu garis. Hasilnya adalah bayangan cermin dari grafik asli." },
-        { "tipe": "heading", "level": 3, "text": "Rumus Refleksi" },
-        { "tipe": "formula_block", "latex": "\\text{Terhadap sumbu X: } y = -f(x)" },
-        { "tipe": "formula_block", "latex": "\\text{Terhadap sumbu Y: } y = f(-x)" },
-        { "tipe": "formula_block", "latex": "\\text{Terhadap garis } y = x: x = f(y)" },
-        { "tipe": "example", "judul": "Contoh", "konten": [
-          { "tipe": "paragraph", "text": "Fungsi $y = x^2 + 1$ dicerminkan terhadap sumbu X." },
-          { "tipe": "formula_block", "latex": "y = -(x^2 + 1) = -x^2 - 1" }
-        ]},
-        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
-        { "tipe": "list", "ordered": false, "items": [
-          "Terhadap sumbu X: $y = -f(x)$",
-          "Terhadap sumbu Y: $y = f(-x)$",
-          "Terhadap garis $y = x$: tukar $x$ dan $y$"
-        ]}
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Apa Itu Refleksi?"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "<b>Refleksi</b> adalah transformasi yang mencerminkan setiap titik pada grafik terhadap suatu garis. Hasilnya adalah bayangan cermin dari grafik asli. Jika kamu berdiri di depan cermin, bayanganmu adalah refleksi dari dirimu."
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Rumus Refleksi"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Ada beberapa jenis refleksi yang perlu kamu ketahui:"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "<b>Terhadap sumbu X</b>: $y = -f(x)$ (nilai $y$ dibalik tandanya)",
+            "<b>Terhadap sumbu Y</b>: $y = f(-x)$ (nilai $x$ dibalik tandanya)",
+            "<b>Terhadap garis $y = x$</b>: $x = f(y)$ (tukar posisi $x$ dan $y$)",
+            "<b>Terhadap garis $y = -x$</b>: $y = -f(-x)$ (balik kedua tanda lalu tukar)"
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Contoh-Contoh Refleksi"
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 1: Refleksi terhadap Sumbu X",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2 + 1$ dicerminkan terhadap sumbu X. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Terhadap sumbu X: $y \\to -y$. Jadi:" },
+            { "tipe": "formula_block", "latex": "y = -(x^2 + 1) = -x^2 - 1" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 2: Refleksi terhadap Sumbu Y",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^3 - 2x$ dicerminkan terhadap sumbu Y. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Terhadap sumbu Y: ganti $x$ dengan $-x$." },
+            { "tipe": "formula_block", "latex": "y = (-x)^3 - 2(-x) = -x^3 + 2x" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 3: Refleksi terhadap Garis y = x",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = 2x + 3$ dicerminkan terhadap garis $y = x$. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Terhadap garis $y = x$: tukar $x$ dan $y$." },
+            { "tipe": "formula_block", "latex": "x = 2y + 3 \\Rightarrow 2y = x - 3 \\Rightarrow y = \\dfrac{x - 3}{2}" }
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Rangkuman Refleksi"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Terhadap sumbu X: $y = -f(x)$",
+            "Terhadap sumbu Y: $y = f(-x)$",
+            "Terhadap garis $y = x$: tukar $x$ dan $y$",
+            "Refleksi menghasilkan bayangan cermin, bentuk asli tetap sama"
+          ]
+        }
       ]
     },
     {
@@ -68,29 +206,159 @@
       "nomor": 3,
       "judul": "Dilatasi (Perkalian)",
       "deskripsi": "Memperbesar atau memperkecil grafik fungsi",
-      "estimasi_menit": 15,
+      "estimasi_menit": 20,
       "konten": [
-        { "tipe": "heading", "level": 2, "text": "Apa Itu Dilatasi?" },
-        { "tipe": "paragraph", "text": "<b>Dilatasi</b> adalah transformasi yang mengubah ukuran (memperbesar atau memperkecil) grafik fungsi terhadap suatu titik pusat dan faktor skala tertentu." },
-        { "tipe": "heading", "level": 3, "text": "Rumus Dilatasi" },
-        { "tipe": "paragraph", "text": "Dilatasi dengan faktor skala $k$ dan pusat $(0,0)$:" },
-        { "tipe": "formula_block", "latex": "y = k \\cdot f(x)" },
-        { "tipe": "list", "ordered": false, "items": [
-          "Jika $k > 1$, grafik <b>meregang</b> (memperbesar) secara vertikal.",
-          "Jika $0 < k < 1$, grafik <b>menyusut</b> (memperkecil) secara vertikal.",
-          "Jika $k < 0$, terjadi dilatasi sekaligus refleksi terhadap sumbu X."
-        ]},
-        { "tipe": "example", "judul": "Contoh", "konten": [
-          { "tipe": "paragraph", "text": "Fungsi $y = x^2$ didilatasi dengan faktor skala 3." },
-          { "tipe": "formula_block", "latex": "y = 3x^2" }
-        ]},
-        { "tipe": "heading", "level": 2, "text": "Rangkuman" },
-        { "tipe": "list", "ordered": false, "items": [
-          "Dilatasi: $y = k \\cdot f(x)$",
-          "$k > 1$ → memperbesar",
-          "$0 < k < 1$ → memperkecil",
-          "$k < 0$ → memperbesar/memperkecil + refleksi sumbu X"
-        ]}
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Apa Itu Dilatasi?"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "<b>Dilatasi</b> adalah transformasi yang mengubah ukuran (memperbesar atau memperkecil) grafik fungsi terhadap suatu titik pusat dan faktor skala tertentu. Dilatasi bisa membayangkan seperti zoom in atau zoom out pada sebuah gambar."
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Rumus Dilatasi"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Dilatasi dengan faktor skala $k$ dan pusat $(0,0)$ memiliki rumus:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "y = k \\cdot f(x)"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Pengaruh nilai $k$:"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Jika $k > 1$, grafik <b>meregang</b> (memperbesar) secara vertikal.",
+            "Jika $0 < k < 1$, grafik <b>menyusut</b> (memperkecil) secara vertikal.",
+            "Jika $k < 0$, terjadi dilatasi sekaligus refleksi terhadap sumbu X.",
+            "Jika $k = 1$, grafik tidak berubah."
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Contoh-Contoh Dilatasi"
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 1: Dilatasi dengan k > 1",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ didilatasi dengan faktor skala 3. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "formula_block", "latex": "y = 3 \\cdot x^2 = 3x^2" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 2: Dilatasi dengan 0 < k < 1",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ didilatasi dengan faktor skala $\\dfrac{1}{2}$. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "formula_block", "latex": "y = \\dfrac{1}{2} \\cdot x^2 = \\dfrac{1}{2}x^2" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 3: Dilatasi dengan k < 0",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ didilatasi dengan faktor skala $-2$. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "$k = -2$ berarti memperbesar 2 kali lipat dan mencerminkan terhadap sumbu X." },
+            { "tipe": "formula_block", "latex": "y = -2 \\cdot x^2 = -2x^2" }
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Rangkuman Dilatasi"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Dilatasi: $y = k \\cdot f(x)$",
+            "$k > 1$ → memperbesar secara vertikal",
+            "$0 < k < 1$ → memperkecil secara vertikal",
+            "$k < 0$ → memperbesar/memperkecil + refleksi sumbu X"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-trf-bab-04",
+      "nomor": 4,
+      "judul": "Kombinasi Transformasi",
+      "deskripsi": "Menggabungkan translasi, refleksi, dan dilatasi",
+      "estimasi_menit": 20,
+      "konten": [
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Transformasi Berganda"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Dalam soal nyata, sebuah grafik bisa mengalami lebih dari satu transformasi sekaligus. Urutan transformasi sangat penting dan mempengaruhi hasil akhir."
+        },
+        {
+          "tipe": "heading",
+          "level": 3,
+          "text": "Aturan Urutan"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Transformasi dikerjakan dari dalam ke luar (mengikuti urutan operasi pada $f$).",
+            "Contoh: $y = 2f(x - 1) + 3$ berarti: (1) geser kanan 1, (2) dilatasi vertikal dengan skala 2, (3) geser atas 3."
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 1: Kombinasi Translasi & Dilatasi",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2$ digeser 2 satuan ke kanan lalu didilatasi dengan skala 3. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Langkah 1: Geser kanan 2 → $y = (x - 2)^2$." },
+            { "tipe": "paragraph", "text": "Langkah 2: Dilatasi skala 3 → $y = 3(x - 2)^2$." },
+            { "tipe": "formula_block", "latex": "y = 3(x - 2)^2" }
+          ]
+        },
+        {
+          "tipe": "example",
+          "judul": "Contoh 2: Kombinasi Refleksi & Translasi",
+          "konten": [
+            { "tipe": "paragraph", "text": "Fungsi $y = x^2 + 1$ dicerminkan terhadap sumbu X lalu digeser 2 satuan ke atas. Tentukan fungsi barunya." },
+            { "tipe": "paragraph", "text": "<b>Penyelesaian:</b>" },
+            { "tipe": "paragraph", "text": "Langkah 1: Refleksi sumbu X → $y = -(x^2 + 1) = -x^2 - 1$." },
+            { "tipe": "paragraph", "text": "Langkah 2: Geser atas 2 → $y = -x^2 - 1 + 2$." },
+            { "tipe": "formula_block", "latex": "y = -x^2 + 1" }
+          ]
+        },
+        {
+          "tipe": "heading",
+          "level": 2,
+          "text": "Rangkuman Kombinasi"
+        },
+        {
+          "tipe": "list",
+          "ordered": false,
+          "items": [
+            "Kerjakan transformasi dari dalam ke luar",
+            "Setiap langkah mengubah fungsi secara berurutan",
+            "Urutan berpengaruh pada hasil akhir"
+          ]
+        }
       ]
     }
   ]
