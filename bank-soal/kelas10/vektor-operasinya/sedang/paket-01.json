@@ -1,0 +1,233 @@
+{
+  "id": "bs-k10-vek-sedang-01",
+  "nama": "Bank Soal Sedang - Paket 1",
+  "kelas": 10,
+  "kategori": "Vektor dan Operasinya",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal tingkat sedang mencakup perkalian titik (dot product), besar sudut antarvektor, syarat tegak lurus, perbandingan ruas garis, proyeksi ortogonal, dan resultan vektor bersudut",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-vek-sedang-01-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{a} = \\begin{pmatrix} 3 \\\\ -4 \\end{pmatrix}$ dan $\\vec{b} = \\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}$. Nilai perkalian titik $\\vec{a} \\cdot \\vec{b}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-14" } ],
+        [ { "tipe": "paragraph", "text": "26" } ],
+        [ { "tipe": "paragraph", "text": "14" } ],
+        [ { "tipe": "paragraph", "text": "-26" } ],
+        [ { "tipe": "paragraph", "text": "6" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus perkalian titik (dot product) dua vektor di bidang**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = x_1 x_2 + y_1 y_2 = (3)(2) + (-4)(5)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung hasil penjumlahannya**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = 6 - 20 = -14" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $\\vec{a} \\cdot \\vec{b}$ adalah **-14**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{u} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ dan $\\vec{v} = 4\\hat{i} - \\hat{j} + 5\\hat{k}$. Nilai dari $\\vec{u} \\cdot \\vec{v}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "28" } ],
+        [ { "tipe": "paragraph", "text": "0" } ],
+        [ { "tipe": "paragraph", "text": "18" } ],
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "10" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kalikan komponen-komponen yang bersesuaian pada sumbu-$x$, $y$, dan $z$**" },
+        { "tipe": "formula_block", "latex": "\\vec{u} \\cdot \\vec{v} = (2)(4) + (3)(-1) + (-1)(5)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan hasil kalinya**" },
+        { "tipe": "formula_block", "latex": "\\vec{u} \\cdot \\vec{v} = 8 - 3 - 5 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai dari $\\vec{u} \\cdot \\vec{v}$ adalah **0**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{a} = \\begin{pmatrix} 1 \\\\ \\sqrt{3} \\end{pmatrix}$ dan $\\vec{b} = \\begin{pmatrix} \\sqrt{3} \\\\ 1 \\end{pmatrix}$. Besar sudut lancip antara vektor $\\vec{a}$ dan $\\vec{b}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "60 derajat" } ],
+        [ { "tipe": "paragraph", "text": "45 derajat" } ],
+        [ { "tipe": "paragraph", "text": "30 derajat" } ],
+        [ { "tipe": "paragraph", "text": "90 derajat" } ],
+        [ { "tipe": "paragraph", "text": "120 derajat" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $\\vec{a} \\cdot \\vec{b}$ serta panjang $|\\vec{a}|$ dan $|\\vec{b}|$**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = (1)(\\sqrt{3}) + (\\sqrt{3})(1) = 2\\sqrt{3}" },
+        { "tipe": "formula_block", "latex": "|\\vec{a}| = \\sqrt{1^2 + (\\sqrt{3})^2} = \\sqrt{4} = 2, \\quad |\\vec{b}| = \\sqrt{(\\sqrt{3})^2 + 1^2} = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan besar sudut $\\theta$ menggunakan rumus kosinus**" },
+        { "tipe": "formula_block", "latex": "\\cos\\theta = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|\\,|\\vec{b}|} = \\dfrac{2\\sqrt{3}}{2 \\times 2} = \\dfrac{\\sqrt{3}}{2} \\Rightarrow \\theta = 30^\\circ" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, besar sudut antara vektor $\\vec{a}$ dan $\\vec{b}$ adalah **30 derajat**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{p} = \\begin{pmatrix} x \\\\ 3 \\end{pmatrix}$ dan $\\vec{q} = \\begin{pmatrix} 6 \\\\ -4 \\end{pmatrix}$. Jika vektor $\\vec{p}$ tegak lurus terhadap vektor $\\vec{q}$, nilai $x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-2" } ],
+        [ { "tipe": "paragraph", "text": "3" } ],
+        [ { "tipe": "paragraph", "text": "-3" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "4" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat dua vektor saling tegak lurus ($\\vec{p} \\cdot \\vec{q} = 0$)**" },
+        { "tipe": "formula_block", "latex": "\\vec{p} \\cdot \\vec{q} = (x)(6) + (3)(-4) = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan persamaan untuk $x$**" },
+        { "tipe": "formula_block", "latex": "6x - 12 = 0 \\Rightarrow 6x = 12 \\Rightarrow x = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x$ adalah **2**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui koordinat titik $A(1, 2)$ dan $B(7, 8)$. Titik $P$ terletak pada ruas garis $AB$ sehingga $AP : PB = 2 : 1$. Koordinat titik $P$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(5, 6)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(4, 5)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 7)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 4)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus perbandingan pembagian ruas garis ($m = 2$, $n = 1$)**" },
+        { "tipe": "formula_block", "latex": "\\vec{p} = \\dfrac{n\\vec{a} + m\\vec{b}}{m + n} = \\dfrac{1 \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + 2 \\begin{pmatrix} 7 \\\\ 8 \\end{pmatrix}}{2 + 1}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung koordinat titik $P$**" },
+        { "tipe": "formula_block", "latex": "\\vec{p} = \\dfrac{1}{3} \\begin{pmatrix} 1 + 14 \\\\ 2 + 16 \\end{pmatrix} = \\dfrac{1}{3} \\begin{pmatrix} 15 \\\\ 18 \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 6 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik $P$ adalah **(5, 6)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{a} = \\begin{pmatrix} 3 \\\\ 4 \\end{pmatrix}$ dan $\\vec{b} = \\begin{pmatrix} 6 \\\\ 8 \\end{pmatrix}$. Panjang proyeksi skalar vektor $\\vec{a}$ pada vektor $\\vec{b}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "5" } ],
+        [ { "tipe": "paragraph", "text": "25" } ],
+        [ { "tipe": "paragraph", "text": "2" } ],
+        [ { "tipe": "paragraph", "text": "8" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $\\vec{a} \\cdot \\vec{b}$ dan panjang vektor $\\vec{b}$**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = (3)(6) + (4)(8) = 18 + 32 = 50" },
+        { "tipe": "formula_block", "latex": "|\\vec{b}| = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung proyeksi skalar $\\vec{a}$ pada $\\vec{b}$**" },
+        { "tipe": "formula_block", "latex": "p = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|} = \\dfrac{50}{10} = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, panjang proyeksi skalar vektor $\\vec{a}$ pada $\\vec{b}$ adalah **5**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{u} = \\begin{pmatrix} 6 \\\\ 8 \\end{pmatrix}$ dan $\\vec{v} = \\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix}$. Proyeksi vektor ortogonal $\\vec{u}$ pada $\\vec{v}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(3, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(0, 8)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 0)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 8)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 0)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $\\vec{u} \\cdot \\vec{v}$ dan $|\\vec{v}|^2$**" },
+        { "tipe": "formula_block", "latex": "\\vec{u} \\cdot \\vec{v} = (6)(3) + (8)(0) = 18, \\quad |\\vec{v}|^2 = 3^2 + 0^2 = 9" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan ke rumus proyeksi vektor ortogonal**" },
+        { "tipe": "formula_block", "latex": "\\vec{w} = \\left(\\dfrac{\\vec{u} \\cdot \\vec{v}}{|\\vec{v}|^2}\\right)\\vec{v} = \\dfrac{18}{9} \\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix} = 2 \\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ 0 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, proyeksi vektor ortogonal $\\vec{u}$ pada $\\vec{v}$ adalah **(6, 0)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dua buah gaya masing-masing besarnya $6\\text{ N}$ dan $8\\text{ N}$ bertitik tangkap sama dan membentuk sudut $60^\\circ$. Besar resultan kedua gaya tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "14 N" } ],
+        [ { "tipe": "paragraph", "text": "2 N" } ],
+        [ { "tipe": "paragraph", "text": "10 N" } ],
+        [ { "tipe": "paragraph", "text": "2 akar 37 N" } ],
+        [ { "tipe": "paragraph", "text": "4 akar 37 N" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus besar resultan dua vektor yang mengapit sudut $\\theta = 60^\\circ$**" },
+        { "tipe": "formula_block", "latex": "|\\vec{R}| = \\sqrt{F_1^2 + F_2^2 + 2 F_1 F_2 \\cos 60^\\circ}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan nilai yang diketahui ($\\cos 60^\\circ = \\dfrac{1}{2}$)**" },
+        { "tipe": "formula_block", "latex": "|\\vec{R}| = \\sqrt{6^2 + 8^2 + 2(6)(8)\\left(\\dfrac{1}{2}\\right)} = \\sqrt{36 + 64 + 48} = \\sqrt{148} = 2\\sqrt{37}\\text{ N}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, besar resultan kedua gaya tersebut adalah **2 akar 37 N**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui titik $K(-2, 5)$ dan titik $L(8, -1)$. Koordinat titik tengah ruas garis $KL$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(5, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(6, 4)" } ],
+        [ { "tipe": "paragraph", "text": "(2, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(3, 2)" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus rata-rata koordinat titik tengah ruas garis**" },
+        { "tipe": "formula_block", "latex": "M\\left(\\dfrac{x_1 + x_2}{2},\\, \\dfrac{y_1 + y_2}{2}\\right) = M\\left(\\dfrac{-2 + 8}{2},\\, \\dfrac{5 + (-1)}{2}\\right)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Sederhanakan masing-masing komponen**" },
+        { "tipe": "formula_block", "latex": "M\\left(\\dfrac{6}{2},\\, \\dfrac{4}{2}\\right) = M(3, 2)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, koordinat titik tengah ruas garis $KL$ adalah **(3, 2)**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-vek-sedang-01-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui $|\\vec{a}| = 4$, $|\\vec{b}| = 5$, dan sudut antara $\\vec{a}$ dan $\\vec{b}$ adalah $120^\\circ$. Nilai perkalian titik $\\vec{a} \\cdot \\vec{b}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "-10" } ],
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "-20" } ],
+        [ { "tipe": "paragraph", "text": "20" } ],
+        [ { "tipe": "paragraph", "text": "0" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus perkalian titik melalui panjang dan sudut antarvektor**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = |\\vec{a}|\\,|\\vec{b}|\\cos 120^\\circ" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilainya ($\\cos 120^\\circ = -\\dfrac{1}{2}$)**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} \\cdot \\vec{b} = 4 \\times 5 \\times \\left(-\\dfrac{1}{2}\\right) = -10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $\\vec{a} \\cdot \\vec{b}$ adalah **-10**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
