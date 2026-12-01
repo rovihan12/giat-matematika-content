@@ -1,0 +1,227 @@
+{
+  "id": "bs-k10-vek-mudah-02",
+  "nama": "Bank Soal Mudah - Paket 2",
+  "kelas": 10,
+  "kategori": "Vektor dan Operasinya",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal tingkat mudah mencakup vektor posisi, komponen vektor 2D dan 3D, panjang vektor, penjumlahan dan pengurangan vektor, serta perkalian skalar",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-vek-mudah-02-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui titik $P(-3, 4)$ dan titik $Q(2, -8)$. Komponen vektor $\\vec{PQ}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(5, -12)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, 12)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, -4)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 12)" } ],
+        [ { "tipe": "paragraph", "text": "(-1, 12)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus vektor posisi dari titik pangkal $P$ ke titik ujung $Q$**" },
+        { "tipe": "formula_block", "latex": "\\vec{PQ} = \\vec{q} - \\vec{p} = \\begin{pmatrix} 2 \\\\ -8 \\end{pmatrix} - \\begin{pmatrix} -3 \\\\ 4 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kurangkan masing-masing komponen yang bersesuaian**" },
+        { "tipe": "formula_block", "latex": "\\vec{PQ} = \\begin{pmatrix} 2 - (-3) \\\\ -8 - 4 \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ -12 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, komponen vektor $\\vec{PQ}$ adalah **(5, -12)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Panjang atau modulus dari vektor $\\vec{a} = -5\\hat{i} + 12\\hat{j}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "7 satuan" } ],
+        [ { "tipe": "paragraph", "text": "13 satuan" } ],
+        [ { "tipe": "paragraph", "text": "17 satuan" } ],
+        [ { "tipe": "paragraph", "text": "169 satuan" } ],
+        [ { "tipe": "paragraph", "text": "11 satuan" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus panjang vektor di bidang ($\\mathbb{R}^2$)**" },
+        { "tipe": "formula_block", "latex": "|\\vec{a}| = \\sqrt{x^2 + y^2} = \\sqrt{(-5)^2 + 12^2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai akarnya**" },
+        { "tipe": "formula_block", "latex": "|\\vec{a}| = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ satuan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, panjang vektor $\\vec{a}$ adalah **13 satuan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{u} = \\begin{pmatrix} -3 \\\\ 6 \\end{pmatrix}$ dan $\\vec{v} = \\begin{pmatrix} 8 \\\\ -4 \\end{pmatrix}$. Hasil dari $\\vec{u} + \\vec{v}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(-11, 10)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 10)" } ],
+        [ { "tipe": "paragraph", "text": "(5, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(11, 2)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, -2)" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Jumlahkan komponen-komponen yang seletak pada kedua vektor**" },
+        { "tipe": "formula_block", "latex": "\\vec{u} + \\vec{v} = \\begin{pmatrix} -3 + 8 \\\\ 6 + (-4) \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 2 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil penjumlahan $\\vec{u} + \\vec{v}$ adalah **(5, 2)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{p} = 4\\hat{i} - 3\\hat{j} + 2\\hat{k}$ dan $\\vec{q} = \\hat{i} + 2\\hat{j} - 5\\hat{k}$. Hasil dari $\\vec{p} - \\vec{q}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "5i - j - 3k" } ],
+        [ { "tipe": "paragraph", "text": "3i - j + 7k" } ],
+        [ { "tipe": "paragraph", "text": "3i - 5j - 3k" } ],
+        [ { "tipe": "paragraph", "text": "3i - 5j + 7k" } ],
+        [ { "tipe": "paragraph", "text": "-3i + 5j - 7k" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kurangkan setiap koefisien vektor satuan $\\hat{i}$, $\\hat{j}$, dan $\\hat{k}$ yang bersesuaian**" },
+        { "tipe": "formula_block", "latex": "\\vec{p} - \\vec{q} = (4 - 1)\\hat{i} + (-3 - 2)\\hat{j} + (2 - (-5))\\hat{k}" },
+        { "tipe": "formula_block", "latex": "\\vec{p} - \\vec{q} = 3\\hat{i} - 5\\hat{j} + 7\\hat{k}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil dari $\\vec{p} - \\vec{q}$ adalah **3i - 5j + 7k**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika vektor $\\vec{w} = \\begin{pmatrix} 3 \\\\ -1 \\\\ 5 \\end{pmatrix}$, maka hasil perkalian skalar $-2\\vec{w}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(-6, 2, -10)" } ],
+        [ { "tipe": "paragraph", "text": "(-6, -2, -10)" } ],
+        [ { "tipe": "paragraph", "text": "(1, -3, 3)" } ],
+        [ { "tipe": "paragraph", "text": "(6, -2, 10)" } ],
+        [ { "tipe": "paragraph", "text": "(-5, 1, -7)" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kalikan skalar $-2$ dengan setiap komponen vektor $\\vec{w}$**" },
+        { "tipe": "formula_block", "latex": "-2\\vec{w} = -2 \\begin{pmatrix} 3 \\\\ -1 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} -2 \\times 3 \\\\ -2 \\times (-1) \\\\ -2 \\times 5 \\end{pmatrix} = \\begin{pmatrix} -6 \\\\ 2 \\\\ -10 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil dari $-2\\vec{w}$ adalah **(-6, 2, -10)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{r} = \\begin{pmatrix} 9 \\\\ 3y - 2 \\end{pmatrix}$ dan $\\vec{s} = \\begin{pmatrix} x + 4 \\\\ 10 \\end{pmatrix}$. Jika $\\vec{r} = \\vec{s}$, nilai $x + y$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "8" } ],
+        [ { "tipe": "paragraph", "text": "9" } ],
+        [ { "tipe": "paragraph", "text": "10" } ],
+        [ { "tipe": "paragraph", "text": "11" } ],
+        [ { "tipe": "paragraph", "text": "7" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Samakan komponen-komponen yang seletak dari kedua vektor**" },
+        { "tipe": "formula_block", "latex": "x + 4 = 9 \\Rightarrow x = 5" },
+        { "tipe": "formula_block", "latex": "3y - 2 = 10 \\Rightarrow 3y = 12 \\Rightarrow y = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai $x + y$**" },
+        { "tipe": "formula_block", "latex": "x + y = 5 + 4 = 9" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x + y$ adalah **9**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Panjang vektor $\\vec{b} = 3\\hat{i} + 4\\hat{j} - 12\\hat{k}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "11 satuan" } ],
+        [ { "tipe": "paragraph", "text": "19 satuan" } ],
+        [ { "tipe": "paragraph", "text": "13 satuan" } ],
+        [ { "tipe": "paragraph", "text": "15 satuan" } ],
+        [ { "tipe": "paragraph", "text": "17 satuan" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus panjang vektor di ruang ($\\mathbb{R}^3$)**" },
+        { "tipe": "formula_block", "latex": "|\\vec{b}| = \\sqrt{x^2 + y^2 + z^2} = \\sqrt{3^2 + 4^2 + (-12)^2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai akarnya**" },
+        { "tipe": "formula_block", "latex": "|\\vec{b}| = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13\\text{ satuan}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, panjang vektor $\\vec{b}$ adalah **13 satuan**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Vektor satuan yang searah dengan vektor $\\vec{v} = \\begin{pmatrix} 5 \\\\ -12 \\end{pmatrix}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(5/17, -12/17)" } ],
+        [ { "tipe": "paragraph", "text": "(5/7, -12/7)" } ],
+        [ { "tipe": "paragraph", "text": "(12/13, -5/13)" } ],
+        [ { "tipe": "paragraph", "text": "(5/13, -12/13)" } ],
+        [ { "tipe": "paragraph", "text": "(-5/13, 12/13)" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung panjang vektor $\\vec{v}$**" },
+        { "tipe": "formula_block", "latex": "|\\vec{v}| = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Bagi setiap komponen vektor $\\vec{v}$ dengan panjangnya**" },
+        { "tipe": "formula_block", "latex": "\\hat{e}_v = \\dfrac{\\vec{v}}{|\\vec{v}|} = \\dfrac{1}{13} \\begin{pmatrix} 5 \\\\ -12 \\end{pmatrix} = \\begin{pmatrix} 5/13 \\\\ -12/13 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, vektor satuan yang searah dengan $\\vec{v}$ adalah **(5/13, -12/13)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui vektor $\\vec{a} = \\begin{pmatrix} 4 \\\\ -1 \\end{pmatrix}$ dan $\\vec{b} = \\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$. Hasil dari $\\vec{a} - 2\\vec{b}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "(0, 5)" } ],
+        [ { "tipe": "paragraph", "text": "(8, 5)" } ],
+        [ { "tipe": "paragraph", "text": "(6, -4)" } ],
+        [ { "tipe": "paragraph", "text": "(0, -7)" } ],
+        [ { "tipe": "paragraph", "text": "(8, -7)" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung terlebih dahulu $2\\vec{b}$**" },
+        { "tipe": "formula_block", "latex": "2\\vec{b} = 2 \\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} -4 \\\\ 6 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kurangkan $\\vec{a}$ dengan $2\\vec{b}$**" },
+        { "tipe": "formula_block", "latex": "\\vec{a} - 2\\vec{b} = \\begin{pmatrix} 4 \\\\ -1 \\end{pmatrix} - \\begin{pmatrix} -4 \\\\ 6 \\end{pmatrix} = \\begin{pmatrix} 4 - (-4) \\\\ -1 - 6 \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -7 \\end{pmatrix}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil dari $\\vec{a} - 2\\vec{b}$ adalah **(8, -7)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-vek-mudah-02-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah kapal berlayar lurus ke arah barat sejauh $9\\text{ km}$, kemudian berbelok tegak lurus ke arah selatan sejauh $12\\text{ km}$. Besar perpindahan total kapal tersebut dari titik awal adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "15 km" } ],
+        [ { "tipe": "paragraph", "text": "21 km" } ],
+        [ { "tipe": "paragraph", "text": "3 km" } ],
+        [ { "tipe": "paragraph", "text": "14 km" } ],
+        [ { "tipe": "paragraph", "text": "18 km" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan perpindahan dalam komponen vektor $\\vec{s} = \\begin{pmatrix} -9 \\\\ -12 \\end{pmatrix}$**" },
+        { "tipe": "paragraph", "text": "Arah barat sejajar sumbu-X negatif ($-9$) dan arah selatan sejajar sumbu-Y negatif ($-12$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung panjang resultan perpindahan**" },
+        { "tipe": "formula_block", "latex": "|\\vec{s}| = \\sqrt{(-9)^2 + (-12)^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15\\text{ km}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, besar perpindahan total kapal tersebut adalah **15 km**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
