@@ -1,0 +1,809 @@
+{
+  "id": "bs-k10-eks-sulit-16",
+  "nama": "Bank Soal Sulit - Paket 16",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Soal sulit tentang eksponen, logaritma, dan pemodelan matematika",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-16-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\dfrac{10^{2015} + 10^{2013}}{101} = a^b$, maka nilai $a + b$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2013$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2023$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2015$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2025$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2024$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Faktorkan $10^{2013}$ pada pembilang dengan menjabarkan $10^{2015} = 10^{2013} \\cdot 10^2$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{10^{2013}(10^2 + 1)}{101} = a^b"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Hitung nilai dalam kurung dan sederhanakan dengan penyebut $101$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{10^{2013}(100 + 1)}{101} = \\dfrac{10^{2013} \\cdot 101}{101} = 10^{2013}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Tentukan nilai $a$ dan $b$, lalu hitung $a + b$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^b = 10^{2013} \\Rightarrow a = 10 \\quad \\text{dan} \\quad b = 2013"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a + b = 10 + 2013 = 2023"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai $a + b$ adalah **$2023$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai bilangan bulat $x$ yang memenuhi persamaan $3^x = x^9$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$243$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Pangkatkan kedua ruas dengan $\\dfrac{1}{9x}$ (untuk $x > 0$) agar konstanta dan variabel terpisah**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3^x)^{\\frac{1}{9x}} = (x^9)^{\\frac{1}{9x}} \\Rightarrow 3^{\\frac{1}{9}} = x^{\\frac{1}{x}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Ubah bentuk $3^{\\frac{1}{9}}$ menjadi bentuk $k^{\\frac{1}{k}}$ dengan mengalikan pembilang dan penyebut pangkat dengan $3$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{\\frac{1}{9}} = 3^{\\frac{3}{27}} = (3^3)^{\\frac{1}{27}} = 27^{\\frac{1}{27}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Bandingkan kedua ruas untuk memperoleh nilai $x$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^{\\frac{1}{x}} = 27^{\\frac{1}{27}} \\Rightarrow x = 27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai bilangan bulat $x$ yang memenuhi adalah **$27$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diketahui $x, y, z$ adalah bilangan bulat yang memenuhi $3^x + 3^y + 3^z = 837$. Nilai dari $x + y + z$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$15$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Misalkan $x \\leq y \\leq z$ dan faktorkan $837$ ke dalam faktor perpangkatan $3$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "837 = 27 \\times 31 = 3^3 \\times 31"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^x(1 + 3^{y-x} + 3^{z-x}) = 3^3 \\times 31"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Tentukan nilai $x$ dengan menyamakan faktor perpangkatan $3$**"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Karena $31$ tidak habis dibagi $3$ dan suku $(1 + 3^{y-x} + 3^{z-x})$ tidak berkelipatan $3$, diperoleh:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^x = 3^3 \\Rightarrow x = 3"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "1 + 3^{y-3} + 3^{z-3} = 31 \\Rightarrow 3^{y-3} + 3^{z-3} = 30"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Faktorkan kembali $3^{y-3}$ dari $3^{y-3} + 3^{z-3} = 30$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{y-3}(1 + 3^{z-y}) = 3^1 \\times 10"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{y-3} = 3^1 \\Rightarrow y - 3 = 1 \\Rightarrow y = 4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4: Tentukan nilai $z$ dan hitung $x + y + z$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "1 + 3^{z-4} = 10 \\Rightarrow 3^{z-4} = 9 = 3^2 \\Rightarrow z - 4 = 2 \\Rightarrow z = 6"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x + y + z = 3 + 4 + 6 = 13"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai $x + y + z$ adalah **$13$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai bilangan bulat $t$ yang memenuhi persamaan $2^t = t^{32}$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$128$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$256$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$512$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1024$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Pangkatkan kedua ruas dengan $\\dfrac{1}{32t}$ (untuk $t > 0$)**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(2^t)^{\\frac{1}{32t}} = (t^{32})^{\\frac{1}{32t}} \\Rightarrow 2^{\\frac{1}{32}} = t^{\\frac{1}{t}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Ubah $2^{\\frac{1}{32}}$ menjadi bentuk $(2^n)^{\\frac{1}{2^n}} = 2^{\\frac{n}{2^n}}$**"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Kita cari bilangan $n$ sehingga $\\dfrac{n}{2^n} = \\dfrac{1}{32}$ atau $\\dfrac{2^n}{n} = 32$. Untuk $n = 8$, diperoleh $\\dfrac{2^8}{8} = \\dfrac{256}{8} = 32$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{\\frac{1}{32}} = 2^{\\frac{8}{256}} = (2^8)^{\\frac{1}{256}} = 256^{\\frac{1}{256}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Bandingkan kedua ruas untuk menentukan nilai $t$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t^{\\frac{1}{t}} = 256^{\\frac{1}{256}} \\Rightarrow t = 256"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai bilangan bulat $t$ yang memenuhi adalah **$256$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai bilangan real $k$ yang memenuhi persamaan $k^{k^3} = 36$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\sqrt[3]{6}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\sqrt{6}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3\\sqrt{6}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\sqrt[6]{6}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Pangkatkan kedua ruas dengan $3$ agar bentuk pangkatnya simetris**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\left(k^{k^3}\\right)^3 = 36^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Gunakan sifat $(a^m)^n = a^{m \\cdot n}$ dan ubah $36 = 6^2$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "k^{3 \\cdot k^3} = (6^2)^3 \\Rightarrow (k^3)^{k^3} = 6^6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Samakan bentuk kedua ruas untuk menentukan nilai $k$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "k^3 = 6 \\Rightarrow k = \\sqrt[3]{6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai $k$ yang memenuhi adalah **$\\sqrt[3]{6}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika ${}^3\\log 5 = x$ dan ${}^2\\log 3 = y$, maka nilai ${}^6\\log 15$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{y(x + 1)}{y + 1}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{x + 1}{y + 1}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{x + y}{y + 1}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{x}{y}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$xy$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Ubah basis ${}^6\\log 15$ ke basis $3$ (angka yang muncul di kedua informasi)**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^6\\log 15 = \\dfrac{{}^3\\log 15}{{}^3\\log 6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Uraikan pembilang dan penyebut menjadi faktor prima serta gunakan ${}^3\\log 2 = \\dfrac{1}{{}^2\\log 3} = \\dfrac{1}{y}$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^3\\log 15 = {}^3\\log(3 \\cdot 5) = {}^3\\log 3 + {}^3\\log 5 = 1 + x"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^3\\log 6 = {}^3\\log(2 \\cdot 3) = {}^3\\log 2 + {}^3\\log 3 = \\dfrac{1}{y} + 1 = \\dfrac{1 + y}{y}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Substitusikan hasil uraian ke bentuk pecahan dan sederhanakan**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^6\\log 15 = \\dfrac{x + 1}{\\frac{y + 1}{y}} = \\dfrac{y(x + 1)}{y + 1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai ${}^6\\log 15$ adalah **$\\dfrac{y(x + 1)}{y + 1}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika ${}^a\\log c = 3$ dan ${}^b\\log c = 6$, maka nilai ${}^{ab}\\log c$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Ubah ke basis $c$ menggunakan sifat kebalikan ${}^p\\log q = \\dfrac{1}{{}^q\\log p}$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^a\\log c = 3 \\Rightarrow {}^c\\log a = \\dfrac{1}{3}"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^b\\log c = 6 \\Rightarrow {}^c\\log b = \\dfrac{1}{6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Ubah ${}^{ab}\\log c$ ke basis $c$ dan uraikan dengan sifat penjumlahan logaritma**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{ab}\\log c = \\dfrac{1}{{}^c\\log(ab)} = \\dfrac{1}{{}^c\\log a + {}^c\\log b}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Substitusikan nilai yang diketahui dan hitung hasilnya**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{ab}\\log c = \\dfrac{1}{\\frac{1}{3} + \\frac{1}{6}} = \\dfrac{1}{\\frac{2 + 1}{6}} = \\dfrac{1}{\\frac{3}{6}} = \\dfrac{1}{\\frac{1}{2}} = 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai ${}^{ab}\\log c$ adalah **$2$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^{y+3x} = 32$ dan ${}^x\\log(x+2) - 3 \\cdot {}^x\\log 2 = -1$, maka nilai $2x + y$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Sederhanakan persamaan eksponen $2^{y+3x} = 32$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{y+3x} = 2^5 \\Rightarrow y + 3x = 5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Sederhanakan persamaan logaritma dengan syarat basis $x > 0$ dan $x \\neq 1$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^x\\log(x+2) - {}^x\\log 2^3 = -1 \\Rightarrow {}^x\\log\\left(\\dfrac{x+2}{8}\\right) = -1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Ubah ke bentuk eksponen untuk mencari nilai $x$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{x+2}{8} = x^{-1} = \\dfrac{1}{x} \\Rightarrow x(x+2) = 8"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^2 + 2x - 8 = 0 \\Rightarrow (x + 4)(x - 2) = 0 \\Rightarrow x = -4 \\quad \\text{atau} \\quad x = 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Karena basis logaritma harus memenuhi $x > 0$ dan $x \\neq 1$, maka nilai yang memenuhi adalah $x = 2$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4: Substitusikan $x = 2$ ke $y + 3x = 5$ dan hitung $2x + y$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "y + 3(2) = 5 \\Rightarrow y = 5 - 6 = -1"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2x + y = 2(2) + (-1) = 4 - 1 = 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai $2x + y$ adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai dari $\\left(\\dfrac{{}^4\\log 3 \\cdot {}^3\\log 16 - {}^2\\log 16}{{}^3\\log \\frac{1}{9} + {}^3\\log 243}\\right)^2$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{9}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{4}{9}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Sederhanakan pembilang menggunakan sifat perkalian rantai ${}^a\\log b \\cdot {}^b\\log c = {}^a\\log c$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^4\\log 3 \\cdot {}^3\\log 16 - {}^2\\log 16 = {}^4\\log 16 - {}^2\\log 2^4 = {}^4\\log 4^2 - 4 = 2 - 4 = -2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Sederhanakan penyebut dengan mengubah $\\dfrac{1}{9}$ dan $243$ menjadi perpangkatan $3$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^3\\log \\dfrac{1}{9} + {}^3\\log 243 = {}^3\\log 3^{-2} + {}^3\\log 3^5 = -2 + 5 = 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Substitusikan hasil pembilang dan penyebut, lalu kuadratkan**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\left(\\dfrac{-2}{3}\\right)^2 = \\dfrac{4}{9}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai dari bentuk logaritma tersebut adalah **$\\dfrac{4}{9}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-16-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\sqrt{1 + {}^2\\log x + \\sqrt{1 + {}^2\\log x + \\sqrt{1 + {}^2\\log x + \\cdots}}} = 3$, maka nilai ${}^{2x}\\log 8$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Kuadratkan kedua ruas persamaan akar tak hingga tersebut**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "1 + {}^2\\log x + \\sqrt{1 + {}^2\\log x + \\sqrt{1 + {}^2\\log x + \\cdots}} = 3^2 = 9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Substitusikan kembali nilai akar tak hingga yang sama dengan $3$ untuk menentukan $x$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "1 + {}^2\\log x + 3 = 9 \\Rightarrow 4 + {}^2\\log x = 9"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^2\\log x = 5 \\Rightarrow x = 2^5 = 32"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Hitung nilai ${}^{2x}\\log 8$ dengan menyubstitusikan $x = 32$**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2x}\\log 8 = {}^{2(32)}\\log 8 = {}^{64}\\log 8 = {}^{2^6}\\log 2^3 = \\dfrac{3}{6} = \\dfrac{1}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, nilai ${}^{2x}\\log 8$ adalah **$\\dfrac{1}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
