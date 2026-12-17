@@ -4,7 +4,7 @@
   "kelas": 10,
   "kategori": "Fungsi Kuadrat",
   "tingkat": "SULIT",
-  "deskripsi": "Soal sulit variasi OSN, UTBK/SNBT, dan ujian masuk perguruan tinggi (lokasi akar, persamaan persekutuan, akar bulat, parameter garis singgung, dan komposisi kuadrat)",
+  "deskripsi": "Soal sulit HOTS tentang sifat fungsi kuadrat, geometri parabola, komposisi, dan penalaran aljabar",
   "versi": "1.0.1",
   "soal": [
     {
@@ -12,86 +12,74 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Dua persamaan kuadrat $x^2 + ax + 1 = 0$ dan $x^2 + x + a = 0$ memiliki tepat satu akar persekutuan (akar yang sama) yang bernilai real. Jumlah semua nilai $a$ yang memenuhi adalah..."
+          "text": "Diketahui $f$ adalah fungsi kuadrat dengan $f(1)=f(7)$ dan $f(2)-f(4)=12$. Nilai $f(0)-f(3)$ adalah..."
         }
       ],
       "pilihan": [
         [
           {
             "tipe": "paragraph",
-            "text": "$-2$"
+            "text": "$36$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$-1$"
+            "text": "$42$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$0$"
+            "text": "$45$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$1$"
+            "text": "$48$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$2$"
+            "text": "$60$"
           }
         ]
       ],
-      "jawaban_benar": 0,
+      "jawaban_benar": 2,
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Misalkan $r$ sebagai akar persekutuan kedua persamaan**"
+          "text": "**Langkah 1: Tentukan sumbu simetri**"
         },
         {
           "tipe": "paragraph",
-          "text": "Substitusikan $x = r$ ke kedua persamaan, lalu eliminasi suku $r^2$ dengan mengurangkan persamaan kedua dari persamaan pertama:"
+          "text": "Karena $f(1)=f(7)$, sumbu simetrinya adalah $x=4$."
         },
         {
           "tipe": "formula_block",
-          "latex": "(r^2 + ar + 1) - (r^2 + r + a) = 0"
+          "latex": "f(x)=a(x-4)^2+k"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Tentukan koefisien kuadrat**"
         },
         {
           "tipe": "formula_block",
-          "latex": "(a - 1)r + (1 - a) = 0 \\Rightarrow (a - 1)(r - 1) = 0"
+          "latex": "f(2)-f(4)=4a=12\\Rightarrow a=3"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 2: Uji kedua kasus yang mungkin**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Jika $a = 1$, kedua persamaan menjadi identik ($x^2 + x + 1 = 0$) yang memiliki diskriminan $D = 1^2 - 4(1)(1) = -3 < 0$, sehingga tidak memiliki akar real (tidak memenuhi)."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Jika $r = 1$, substitusikan $r = 1$ ke persamaan pertama:"
+          "text": "**Langkah 3: Hitung selisih yang diminta**"
         },
         {
           "tipe": "formula_block",
-          "latex": "1^2 + a(1) + 1 = 0 \\Rightarrow a = -2"
+          "latex": "f(0)-f(3)=3(16-1)=45"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 3: Verifikasi nilai $a = -2$**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Untuk $a = -2$, persamaan menjadi $x^2 - 2x + 1 = 0 \\Rightarrow (x - 1)^2 = 0$ (akar $1$) dan $x^2 + x - 2 = 0 \\Rightarrow (x + 2)(x - 1) = 0$ (akar $-2$ dan $1$). Keduanya memiliki tepat satu akar persekutuan real yaitu $x = 1$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, jumlah semua nilai $a$ yang memenuhi adalah **$-2$**."
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$45$**."
         }
       ],
       "tingkat": "SULIT"
@@ -101,78 +89,74 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Jika $\\alpha$ dan $\\beta$ adalah akar-akar persamaan $x^2 - 3x + 1 = 0$, maka nilai dari $\\alpha^3 + 8\\beta$ adalah..."
+          "text": "Garis $y=2x+1$ memotong parabola $y=x^2-4x+6$ di titik $A$ dan $B$. Titik tengah ruas garis $AB$ adalah..."
         }
       ],
       "pilihan": [
         [
           {
             "tipe": "paragraph",
-            "text": "$15$"
+            "text": "$(3,7)$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$18$"
+            "text": "$(2,5)$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$19$"
+            "text": "$(3,6)$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$21$"
+            "text": "$(6,13)$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$24$"
+            "text": "$(4,9)$"
           }
         ]
       ],
-      "jawaban_benar": 3,
+      "jawaban_benar": 0,
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Tentukan jumlah akar menggunakan Teorema Vieta**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Dari $x^2 - 3x + 1 = 0$ ($a = 1$, $b = -3$, $c = 1$), diperoleh:"
+          "text": "**Langkah 1: Samakan kedua persamaan**"
         },
         {
           "tipe": "formula_block",
-          "latex": "\\alpha + \\beta = -\\dfrac{b}{a} = -\\dfrac{-3}{1} = 3"
+          "latex": "x^2-4x+6=2x+1\\Rightarrow x^2-6x+5=0"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 2: Gunakan sifat akar untuk menurunkan derajat pangkat $\\alpha^3$**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Karena $\\alpha$ merupakan akar persamaan, berlaku $\\alpha^2 - 3\\alpha + 1 = 0 \\Rightarrow \\alpha^2 = 3\\alpha - 1$. Kalikan kedua ruas dengan $\\alpha$:"
+          "text": "**Langkah 2: Tentukan koordinat titik potong**"
         },
         {
           "tipe": "formula_block",
-          "latex": "\\alpha^3 = 3\\alpha^2 - \\alpha = 3(3\\alpha - 1) - \\alpha = 9\\alpha - 3 - \\alpha = 8\\alpha - 3"
+          "latex": "(x-1)(x-5)=0"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 3: Substitusikan $\\alpha^3$ ke ekspresi yang ditanyakan**"
+          "text": "Diperoleh $A=(1,3)$ dan $B=(5,11)$. "
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Gunakan rumus titik tengah**"
         },
         {
           "tipe": "formula_block",
-          "latex": "\\alpha^3 + 8\\beta = (8\\alpha - 3) + 8\\beta = 8(\\alpha + \\beta) - 3 = 8(3) - 3 = 24 - 3 = 21"
+          "latex": "\\left(\\dfrac{1+5}{2},\\dfrac{3+11}{2}\\right)=(3,7)"
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, nilai dari $\\alpha^3 + 8\\beta$ adalah **$21$**."
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$(3,7)$**."
         }
       ],
       "tingkat": "SULIT"
@@ -182,7 +166,7 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Banyaknya bilangan bulat $m$ sehingga persamaan kuadrat $x^2 - (m + 2)x + 2m = 0$ memiliki dua akar real berbeda yang keduanya lebih besar dari $1$ adalah..."
+          "text": "Diketahui $f(x)=x^2-4x+3$. Banyaknya bilangan real berbeda $x$ yang memenuhi $f(f(x))=0$ adalah..."
         }
       ],
       "pilihan": [
@@ -213,7 +197,7 @@
         [
           {
             "tipe": "paragraph",
-            "text": "Tak hingga"
+            "text": "$4$"
           }
         ]
       ],
@@ -221,43 +205,39 @@
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Terapkan syarat lokasi akar (keduanya di kanan $k = 1$)**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Untuk $f(x) = x^2 - (m+2)x + 2m$ dengan $a = 1 > 0$, ketiga syarat berikut harus terpenuhi sekaligus:"
+          "text": "**Langkah 1: Tentukan kemungkinan nilai fungsi bagian dalam**"
         },
         {
           "tipe": "formula_block",
-          "latex": "\\text{1) } D > 0, \\quad \\text{2) } x_p > 1, \\quad \\text{3) } f(1) > 0"
+          "latex": "f(u)=(u-1)(u-3)=0"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 2: Hitung masing-masing pertidaksamaan**"
+          "text": "Dengan $u=f(x)$, diperoleh $f(x)=1$ atau $f(x)=3$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Selesaikan kedua persamaan**"
         },
         {
           "tipe": "formula_block",
-          "latex": "D = (m + 2)^2 - 4(1)(2m) = m^2 - 4m + 4 = (m - 2)^2 > 0 \\Rightarrow m \\neq 2"
+          "latex": "f(x)=1\\Rightarrow (x-2)^2=2\\Rightarrow x=2\\pm\\sqrt{2}"
         },
         {
           "tipe": "formula_block",
-          "latex": "x_p = \\dfrac{m + 2}{2} > 1 \\Rightarrow m + 2 > 2 \\Rightarrow m > 0"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "f(1) = 1 - (m + 2) + 2m = m - 1 > 0 \\Rightarrow m > 1"
+          "latex": "f(x)=3\\Rightarrow (x-2)^2=4\\Rightarrow x=0\\text{ atau }4"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 3: Iriskan ketiga syarat**"
+          "text": "**Langkah 3: Hitung solusi berbeda**"
         },
         {
           "tipe": "paragraph",
-          "text": "Irisan dari $m \\neq 2$, $m > 0$, dan $m > 1$ adalah $m > 1$ dengan $m \\neq 2$. Karena bilangan bulat $m$ dapat bernilai $3, 4, 5, \\dots$, maka banyaknya nilai $m$ yang memenuhi ada **tak hingga**."
+          "text": "Kedua pasangan solusi tidak beririsan. Total terdapat empat solusi real berbeda."
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, banyaknya bilangan bulat $m$ yang memenuhi adalah **tak hingga**."
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$4$**."
         }
       ],
       "tingkat": "SULIT"
@@ -267,86 +247,82 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Diketahui fungsi kuadrat $f(x) = ax^2 + bx + c$ memenuhi $f(x + 2) - f(x) = 8x + 8$ untuk semua bilangan real $x$, dan memiliki nilai minimum $-5$. Nilai $f(4)$ adalah..."
+          "text": "Sebuah terowongan memiliki penampang berbentuk parabola dengan lebar dasar 12 m dan tinggi maksimum 9 m. Sebuah kendaraan berbentuk persegi panjang dengan lebar 4 m melintas tepat di tengah terowongan. Tinggi maksimum kendaraan agar tidak melewati batas penampang adalah..."
         }
       ],
       "pilihan": [
         [
           {
             "tipe": "paragraph",
-            "text": "$15$"
+            "text": "$6$ m"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$21$"
+            "text": "$8$ m"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$27$"
+            "text": "$7$ m"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$31$"
+            "text": "$8{,}5$ m"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$37$"
+            "text": "$9$ m"
           }
         ]
       ],
-      "jawaban_benar": 2,
+      "jawaban_benar": 1,
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Cari nilai $a$ dan $b$ dengan menjabarkan $f(x + 2) - f(x)$**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "f(x+2) - f(x) = a[(x+2)^2 - x^2] + b[(x+2) - x] = a(4x + 4) + 2b = 4ax + (4a + 2b)"
+          "text": "**Langkah 1: Bentuk model parabola**"
         },
         {
           "tipe": "paragraph",
-          "text": "Samakan koefisiennya dengan $8x + 8$:"
+          "text": "Ambil titik tengah dasar sebagai $(0,0)$. Puncak parabola adalah $(0,9)$ dan titik ujung dasar adalah $(6,0)$ dan $(-6,0)$."
         },
         {
           "tipe": "formula_block",
-          "latex": "4a = 8 \\Rightarrow a = 2"
+          "latex": "y=ax^2+9"
         },
         {
           "tipe": "formula_block",
-          "latex": "4(2) + 2b = 8 \\Rightarrow 2b = 0 \\Rightarrow b = 0"
+          "latex": "0=36a+9\\Rightarrow a=-\\dfrac14"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 2: Cari nilai $c$ dari informasi nilai minimum $-5$**"
+          "text": "**Langkah 2: Tentukan posisi sudut atas kendaraan**"
         },
         {
           "tipe": "paragraph",
-          "text": "Sumbu simetri berada di $x_p = -\\dfrac{b}{2a} = -\\dfrac{0}{2(2)} = 0$, sehingga nilai minimumnya adalah $f(0) = -5$:"
+          "text": "Karena lebarnya 4 m dan berada di tengah, kedua sudut atas terletak pada $x=-2$ dan $x=2$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Hitung tinggi batas**"
         },
         {
           "tipe": "formula_block",
-          "latex": "f(0) = 2(0)^2 + 0(0) + c = -5 \\Rightarrow c = -5"
+          "latex": "y(2)=9-\\dfrac14(2)^2=8"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 3: Hitung nilai $f(4)$**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "f(4) = 2(4)^2 - 5 = 32 - 5 = 27"
+          "text": "Parabola lebih tinggi di bagian tengah, sehingga kedua sudut atas menentukan batas tinggi kendaraan."
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, nilai $f(4)$ adalah **$27$**."
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$8$ m**."
         }
       ],
       "tingkat": "SULIT"
@@ -356,26 +332,14 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Garis $y = mx - 4$ menyinggung parabola $y = x^2 - 2x + 5$. Jika $m > 0$, maka nilai $m$ adalah..."
+          "text": "Untuk $f(x)=x^2-6x+5$, garis horizontal $y=k$ memotong grafik di dua titik yang jarak satu sama lainnya 8 satuan. Nilai $k$ adalah..."
         }
       ],
       "pilihan": [
         [
           {
             "tipe": "paragraph",
-            "text": "$2$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
             "text": "$4$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$6$"
           }
         ],
         [
@@ -389,41 +353,53 @@
             "tipe": "paragraph",
             "text": "$10$"
           }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
         ]
       ],
-      "jawaban_benar": 1,
+      "jawaban_benar": 3,
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Bentuk persamaan kuadrat gabungan dari garis dan parabola**"
+          "text": "**Langkah 1: Ubah ke bentuk puncak**"
         },
         {
           "tipe": "formula_block",
-          "latex": "x^2 - 2x + 5 = mx - 4 \\Rightarrow x^2 - (m + 2)x + 9 = 0"
+          "latex": "f(x)=(x-3)^2-4"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 2: Terapkan syarat bersinggungan ($D = 0$)**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "D = (-(m + 2))^2 - 4(1)(9) = 0"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "(m + 2)^2 = 36 \\Rightarrow m + 2 = \\pm 6"
+          "text": "**Langkah 2: Gunakan simetri titik potong**"
         },
         {
           "tipe": "paragraph",
-          "text": "**Langkah 3: Pilih nilai $m > 0$**"
+          "text": "Jarak kedua titik adalah 8 dan sumbu simetri $x=3$, sehingga masing-masing titik berjarak 4 dari sumbu simetri."
         },
         {
           "tipe": "formula_block",
-          "latex": "m + 2 = 6 \\Rightarrow m = 4 \\quad \\text{atau} \\quad m + 2 = -6 \\Rightarrow m = -8"
+          "latex": "x=3\\pm4"
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, nilai $m > 0$ yang memenuhi adalah **$4$**."
+          "text": "**Langkah 3: Hitung ordinat titik potong**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "k=4^2-4=12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$12$**."
         }
       ],
       "tingkat": "SULIT"
@@ -433,254 +409,7 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Banyaknya pasangan bilangan bulat $(x, y)$ yang memenuhi sistem $y = x^2 - 4x + 3$ dan $y = 2x - 2$ adalah..."
-        }
-      ],
-      "pilihan": [
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$0$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$1$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$2$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$3$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$4$"
-          }
-        ]
-      ],
-      "jawaban_benar": 2,
-      "pembahasan": [
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 1: Substitusikan $y$ dari persamaan kedua ke persamaan pertama**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "x^2 - 4x + 3 = 2x - 2 \\Rightarrow x^2 - 6x + 5 = 0"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 2: Faktorkan persamaan kuadrat**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "(x - 1)(x - 5) = 0 \\Rightarrow x = 1 \\quad \\text{atau} \\quad x = 5"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 3: Tentukan nilai $y$ yang bersesuaian**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Untuk $x = 1$, diperoleh $y = 2(1) - 2 = 0$, sehingga pasangannya $(1, 0)$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Untuk $x = 5$, diperoleh $y = 2(5) - 2 = 8$, sehingga pasangannya $(5, 8)$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, terdapat **$2$** pasangan bilangan bulat yang memenuhi."
-        }
-      ],
-      "tingkat": "SULIT"
-    },
-    {
-      "id": "bs-k10-fk-sulit-11-q07",
-      "pertanyaan": [
-        {
-          "tipe": "paragraph",
-          "text": "Diketahui $f(x) = x^2 - 4x + 5$. Jumlah semua nilai $x$ real yang memenuhi persamaan $f(f(x)) = 2$ adalah..."
-        }
-      ],
-      "pilihan": [
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$2$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$4$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$6$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$8$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$0$"
-          }
-        ]
-      ],
-      "jawaban_benar": 2,
-      "pembahasan": [
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 1: Ubah $f(x)$ ke bentuk kuadrat sempurna dan misalkan $u = f(x)$**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "f(x) = (x - 2)^2 + 1"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Persamaan $f(u) = 2$ menjadi:"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "(u - 2)^2 + 1 = 2 \\Rightarrow (u - 2)^2 = 1 \\Rightarrow u = 3 \\quad \\text{atau} \\quad u = 1"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 2: Selesaikan kedua kasus untuk mencari $x$**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Kasus 1 ($u = 3$): $(x - 2)^2 + 1 = 3 \\Rightarrow (x - 2)^2 = 2 \\Rightarrow x = 2 \\pm \\sqrt{2}$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Kasus 2 ($u = 1$): $(x - 2)^2 + 1 = 1 \\Rightarrow (x - 2)^2 = 0 \\Rightarrow x = 2$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 3: Hitung jumlah seluruh nilai $x$ real yang berbeda**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "(2 + \\sqrt{2}) + (2 - \\sqrt{2}) + 2 = 6"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, jumlah semua nilai $x$ real yang memenuhi adalah **$6$**."
-        }
-      ],
-      "tingkat": "SULIT"
-    },
-    {
-      "id": "bs-k10-fk-sulit-11-q08",
-      "pertanyaan": [
-        {
-          "tipe": "paragraph",
-          "text": "Persamaan kuadrat $x^2 + bx + c = 0$ memiliki akar-akar bilangan bulat $r$ dan $s$. Jika $b + c = 2024$ dan $b$ bernilai genap, maka salah satu nilai $b - c$ yang mungkin adalah..."
-        }
-      ],
-      "pilihan": [
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$-2026$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$-2024$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$2024$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$2026$"
-          }
-        ],
-        [
-          {
-            "tipe": "paragraph",
-            "text": "$-2028$"
-          }
-        ]
-      ],
-      "jawaban_benar": 2,
-      "pembahasan": [
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 1: Gunakan Teorema Vieta untuk menyatakan $b + c$**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Diketahui $b = -(r + s)$ dan $c = rs$, sehingga:"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "rs - r - s = 2024 \\Rightarrow (r - 1)(s - 1) = 2025"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 2: Pilih faktor dari $2025$ yang sesuai dengan syarat paritas**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Karena $2025$ ganjil, maka kedua faktor $(r - 1)$ dan $(s - 1)$ sama-sama ganjil, sehingga $r$ dan $s$ keduanya genap (menjamin $b = -(r+s)$ genap)."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Ambil salah satu pasangan faktor negatif, yaitu $r - 1 = -1$ dan $s - 1 = -2025$, sehingga diperoleh $r = 0$ dan $s = -2024$:"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "b = -(0 - 2024) = 2024, \\quad c = 0(-2024) = 0"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 3: Hitung nilai $b - c$**"
-        },
-        {
-          "tipe": "formula_block",
-          "latex": "b - c = 2024 - 0 = 2024"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, salah satu nilai $b - c$ yang mungkin adalah **$2024$**."
-        }
-      ],
-      "tingkat": "SULIT"
-    },
-    {
-      "id": "bs-k10-fk-sulit-11-q09",
-      "pertanyaan": [
-        {
-          "tipe": "paragraph",
-          "text": "Nilai maksimum dari fungsi $f(x) = -x^2 + 6x - 5$ pada interval $0 \\leq x \\leq 2$ adalah..."
+          "text": "Diketahui $f(x)=x^2-2x+4$. Jika grafik $g(x)=f(x-h)+k$ melalui titik $(0,9)$ dan $(4,9)$, nilai $h+k$ adalah..."
         }
       ],
       "pilihan": [
@@ -719,35 +448,282 @@
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Cari sumbu simetri ($x_p$) parabola**"
+          "text": "**Langkah 1: Tentukan sumbu simetri grafik baru**"
         },
         {
           "tipe": "paragraph",
-          "text": "Dari $f(x) = -x^2 + 6x - 5$ ($a = -1 < 0$), diperoleh:"
+          "text": "Karena $g(0)=g(4)$, sumbu simetrinya adalah $x=2$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Gunakan aturan translasi**"
         },
         {
           "tipe": "formula_block",
-          "latex": "x_p = -\\dfrac{6}{2(-1)} = 3"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 2: Perhatikan posisi $x_p$ terhadap interval $0 \\leq x \\leq 2$**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Karena $x_p = 3$ berada di sebelah kanan interval $0 \\leq x \\leq 2$, fungsi selalu **naik** pada interval tersebut. Dengan demikian, nilai maksimum tercapai di ujung kanan interval, yaitu $x = 2$."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 3: Hitung $f(2)$**"
+          "latex": "f(x)=(x-1)^2+3"
         },
         {
           "tipe": "formula_block",
-          "latex": "f(2) = -(2)^2 + 6(2) - 5 = -4 + 12 - 5 = 3"
+          "latex": "g(x)=(x-h-1)^2+3+k"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "h+1=2\\Rightarrow h=1"
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, nilai maksimum fungsi pada interval tersebut adalah **$3$**."
+          "text": "**Langkah 3: Substitusikan titik yang diketahui**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "9=(0-2)^2+3+k\\Rightarrow k=2"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "h+k=1+2=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-11-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diketahui $f(x)=x^2-5x+7$. Jika $n$ bilangan bulat, nilai terkecil yang mungkin dari $f(n)+f(n+1)$ adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Susun fungsi jumlah**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(n+1)=n^2-3n+3"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(n)+f(n+1)=2n^2-8n+10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Lengkapi kuadrat sempurna**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2n^2-8n+10=2(n-2)^2+2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Periksa syarat bilangan bulat**"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $n=2$ merupakan bilangan bulat dan membuat suku kuadrat bernilai nol. Nilai terkecil adalah 2."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$2$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-11-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Grafik $y=x^2-4x+7$ dan garis $y=mx+3$ memiliki tepat satu titik persekutuan. Jumlah semua nilai $m$ yang memenuhi adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Bentuk persamaan titik persekutuan**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^2-(m+4)x+4=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Gunakan syarat satu titik persekutuan**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "D=(m+4)^2-16=0"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "m+4=\\pm4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Jumlahkan nilai parameter**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "m=0\\text{ atau }m=-8"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "0+(-8)=-8"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-8$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-11-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $f(x)=x^2-4x+1$ dengan domain $[0,5]$, banyaknya bilangan bulat $k$ sehingga persamaan $f(x)=k$ memiliki tepat dua solusi berbeda dalam domain tersebut adalah..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1: Tentukan puncak dan nilai ujung domain**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=(x-2)^2-3"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(0)=1,\\quad f(5)=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2: Tentukan daerah dengan dua solusi**"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Cabang kiri mencakup nilai dari $-3$ sampai 1, sedangkan cabang kanan mencakup nilai dari $-3$ sampai 6. Pada nilai minimum hanya ada satu solusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "-3<k\\leq1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3: Daftarkan nilai bulat**"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Nilai yang memenuhi adalah $-2,-1,0,1$, sehingga terdapat empat nilai."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$4$**."
         }
       ],
       "tingkat": "SULIT"
@@ -757,82 +733,78 @@
       "pertanyaan": [
         {
           "tipe": "paragraph",
-          "text": "Himpunan penyelesaian dari pertidaksamaan $(x^2 - 4x + 5)(x^2 - 2x - 8) \\leq 0$ adalah..."
+          "text": "Dua fungsi kuadrat $f(x)=x^2+ax+b$ dan $g(x)=x^2+bx+a$ memiliki sumbu simetri yang berjarak 3 satuan. Jika $f(2)+g(2)=20$, nilai $ab$ adalah..."
         }
       ],
       "pilihan": [
         [
           {
             "tipe": "paragraph",
-            "text": "$-2 \\leq x \\leq 4$"
+            "text": "$-12$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$x \\leq -2$ atau $x \\geq 4$"
+            "text": "$-9$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$-4 \\leq x \\leq 2$"
+            "text": "$-5$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "$1 \\leq x \\leq 4$"
+            "text": "$-4$"
           }
         ],
         [
           {
             "tipe": "paragraph",
-            "text": "Tidak ada solusi"
+            "text": "$5$"
           }
         ]
       ],
-      "jawaban_benar": 0,
+      "jawaban_benar": 2,
       "pembahasan": [
         {
           "tipe": "paragraph",
-          "text": "**Langkah 1: Cek sifat definit pada faktor pertama**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Pada faktor $x^2 - 4x + 5$, diperoleh $a = 1 > 0$ dan diskriminan:"
+          "text": "**Langkah 1: Gunakan jarak sumbu simetri**"
         },
         {
           "tipe": "formula_block",
-          "latex": "D = (-4)^2 - 4(1)(5) = 16 - 20 = -4 < 0"
+          "latex": "\\left| -\\dfrac a2+\\dfrac b2\\right|=3\\Rightarrow |a-b|=6"
         },
         {
           "tipe": "paragraph",
-          "text": "Karena $a > 0$ dan $D < 0$, bentuk $x^2 - 4x + 5$ bersifat **definit positif** (selalu $> 0$ untuk setiap $x \\in \\mathbb{R}$)."
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 2: Sederhanakan pertidaksamaan**"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "Karena faktor pertama selalu positif, kedua ruas dapat dibagi dengannya tanpa mengubah arah tanda pertidaksamaan:"
+          "text": "**Langkah 2: Gunakan jumlah nilai fungsi**"
         },
         {
           "tipe": "formula_block",
-          "latex": "x^2 - 2x - 8 \\leq 0 \\Rightarrow (x - 4)(x + 2) \\leq 0"
-        },
-        {
-          "tipe": "paragraph",
-          "text": "**Langkah 3: Tentukan interval penyelesaian**"
+          "latex": "f(2)+g(2)=8+3(a+b)=20"
         },
         {
           "tipe": "formula_block",
-          "latex": "-2 \\leq x \\leq 4"
+          "latex": "a+b=4"
         },
         {
           "tipe": "paragraph",
-          "text": "**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$-2 \\leq x \\leq 4$**."
+          "text": "**Langkah 3: Gunakan identitas kuadrat**"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4ab=(a+b)^2-(a-b)^2=16-36=-20"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "ab=-5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-5$**."
         }
       ],
       "tingkat": "SULIT"
