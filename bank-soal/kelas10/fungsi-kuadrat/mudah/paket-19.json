@@ -1,0 +1,222 @@
+{
+  "id": "bs-k10-fk-m-19",
+  "nama": "Bank Soal Mudah - Paket 19",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah lanjutan tentang perhitungan diskriminan, penentuan jenis akar, dan syarat parameter k",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-m-19-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diskriminan dari persamaan $x^2 - 7x + 6 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$25$" } ],
+        [ { "tipe": "paragraph", "text": "$30$" } ],
+        [ { "tipe": "paragraph", "text": "$49$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi koefisien $a = 1$, $b = -7$, dan $c = 6$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-7)^2 - 4(1)(6) = 49 - 24 = 25" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, diskriminan persamaan tersebut adalah **$25$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan kuadrat $x^2 + 8x + 16 = 0$ memiliki akar..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Real berbeda" } ],
+        [ { "tipe": "paragraph", "text": "Real kembar" } ],
+        [ { "tipe": "paragraph", "text": "Imajiner" } ],
+        [ { "tipe": "paragraph", "text": "Tidak ada akar" } ],
+        [ { "tipe": "paragraph", "text": "Tak hingga akar" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung nilai diskriminan $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = 8^2 - 4(1)(16) = 64 - 64 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Karena $D = 0$, persamaan tersebut memiliki akar **real kembar**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan kuadrat $x^2 - 4x + 7 = 0$ memiliki akar..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Imajiner (tidak real)" } ],
+        [ { "tipe": "paragraph", "text": "Real berbeda" } ],
+        [ { "tipe": "paragraph", "text": "Real kembar" } ],
+        [ { "tipe": "paragraph", "text": "Rasional" } ],
+        [ { "tipe": "paragraph", "text": "Bulat" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung nilai diskriminan $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-4)^2 - 4(1)(7) = 16 - 28 = -12" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Karena $D < 0$, persamaan tersebut memiliki akar **imajiner (tidak real)**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai $k$ agar persamaan $x^2 - 12x + k = 0$ memiliki akar kembar adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ],
+        [ { "tipe": "paragraph", "text": "$30$" } ],
+        [ { "tipe": "paragraph", "text": "$36$" } ],
+        [ { "tipe": "paragraph", "text": "$48$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat akar kembar yaitu $D = 0$**" },
+        { "tipe": "formula_block", "latex": "D = (-12)^2 - 4(1)(k) = 0 \\Rightarrow 144 - 4k = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $k$**" },
+        { "tipe": "formula_block", "latex": "4k = 144 \\Rightarrow k = 36" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **$36$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai $m$ agar persamaan $x^2 + 6x + m = 0$ memiliki dua akar real berbeda adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$m > 9$" } ],
+        [ { "tipe": "paragraph", "text": "$m < 9$" } ],
+        [ { "tipe": "paragraph", "text": "$m = 9$" } ],
+        [ { "tipe": "paragraph", "text": "$m \\leq 9$" } ],
+        [ { "tipe": "paragraph", "text": "$m \\geq 9$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat dua akar real berbeda ($D > 0$)**" },
+        { "tipe": "formula_block", "latex": "D = 6^2 - 4(1)(m) > 0 \\Rightarrow 36 - 4m > 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "-4m > -36 \\Rightarrow m < 9" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $m$ yang memenuhi adalah **$m < 9$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diskriminan dari persamaan $3x^2 - 4x + 1 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $a = 3$, $b = -4$, dan $c = 1$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-4)^2 - 4(3)(1) = 16 - 12 = 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, diskriminan persamaan tersebut adalah **$4$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan $x^2 - 5x - 6 = 0$ memiliki akar..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Real berbeda" } ],
+        [ { "tipe": "paragraph", "text": "Real kembar" } ],
+        [ { "tipe": "paragraph", "text": "Imajiner" } ],
+        [ { "tipe": "paragraph", "text": "Tidak ada akar" } ],
+        [ { "tipe": "paragraph", "text": "Tak hingga akar" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung nilai diskriminan $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-5)^2 - 4(1)(-6) = 25 + 24 = 49" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Karena $D = 49 > 0$, persamaan tersebut memiliki akar **real berbeda**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diskriminan persamaan $x^2 + 2x + 1 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$0$" } ],
+        [ { "tipe": "paragraph", "text": "$-4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $a = 1$, $b = 2$, dan $c = 1$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = 2^2 - 4(1)(1) = 4 - 4 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, diskriminan persamaan tersebut adalah **$0$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $x^2 - (k+2)x + 16 = 0$ memiliki akar kembar, nilai $k$ positif adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat akar kembar ($D = 0$)**" },
+        { "tipe": "formula_block", "latex": "(k + 2)^2 - 4(1)(16) = 0 \\Rightarrow (k + 2)^2 = 64" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $k$ positif**" },
+        { "tipe": "formula_block", "latex": "k + 2 = \\pm 8 \\Rightarrow k = 6 \\text{ atau } k = -10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ positif yang memenuhi adalah **$6$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-fk-m-19-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar $x^2 + kx + 25 = 0$ TIDAK memiliki akar real, batas nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$k < -10$ atau $k > 10$" } ],
+        [ { "tipe": "paragraph", "text": "$k > 10$" } ],
+        [ { "tipe": "paragraph", "text": "$k < -10$" } ],
+        [ { "tipe": "paragraph", "text": "$k = 10$" } ],
+        [ { "tipe": "paragraph", "text": "$-10 < k < 10$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat tidak memiliki akar real ($D < 0$)**" },
+        { "tipe": "formula_block", "latex": "k^2 - 4(1)(25) < 0 \\Rightarrow k^2 - 100 < 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Faktorkan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "(k - 10)(k + 10) < 0 \\Rightarrow -10 < k < 10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, batas nilai $k$ adalah **$-10 < k < 10$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
