@@ -1,0 +1,264 @@
+{
+  "id": "bs-k10-bd-m-14",
+  "nama": "Bank Soal Mudah - Paket 14",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah deret geometri berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-14-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $5$ suku pertama dari deret geometri $3 + 6 + 12 + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$87$" } ],
+        [ { "tipe": "paragraph", "text": "$90$" } ],
+        [ { "tipe": "paragraph", "text": "$93$" } ],
+        [ { "tipe": "paragraph", "text": "$96$" } ],
+        [ { "tipe": "paragraph", "text": "$99$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 3$, rasio $r = \\dfrac{6}{3} = 2$, dan $n = 5$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Karena $r > 1$, gunakan rumus jumlah $n$ suku pertama deret geometri:" },
+        { "tipe": "formula_block", "latex": "S_n = \\dfrac{a(r^n - 1)}{r - 1}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_5 = \\dfrac{3(2^5 - 1)}{2 - 1} = 3(32 - 1)" },
+        { "tipe": "formula_block", "latex": "S_5 = 3 \\cdot 31 = 93" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah $5$ suku pertama deret geometri tersebut adalah **$93$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah pesan berantai dikirim oleh $1$ orang ke $2$ temannya pada tahap pertama. Pada tahap berikutnya, setiap penerima meneruskan pesan ke $2$ teman baru lainnya. Total orang yang telah menerima pesan dari tahap ke-$1$ sampai tahap ke-$4$ (tidak termasuk pengirim awal) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$28$ orang" } ],
+        [ { "tipe": "paragraph", "text": "$30$ orang" } ],
+        [ { "tipe": "paragraph", "text": "$32$ orang" } ],
+        [ { "tipe": "paragraph", "text": "$34$ orang" } ],
+        [ { "tipe": "paragraph", "text": "$36$ orang" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Jumlah penerima tiap tahap membentuk deret geometri $2 + 4 + 8 + 16$ dengan $a = 2$, $r = 2$, dan $n = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{a(r^n - 1)}{r - 1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = \\dfrac{2(2^4 - 1)}{2 - 1} = 2(16 - 1) = 2 \\cdot 15 = 30" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total penerima pesan sampai tahap ke-$4$ adalah **$30$ orang**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Seutas tali dipotong menjadi $4$ bagian yang panjangnya membentuk barisan geometri. Jika potongan terpendek $4\\text{ cm}$ dan rasio panjang antar potongan adalah $2$, maka panjang tali semula adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$48\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$52\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$56\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$60\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$64\\text{ cm}$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 4$, $r = 2$, dan $n = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Panjang tali semula adalah jumlah seluruh potongan tali ($S_4$)." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = \\dfrac{4(2^4 - 1)}{2 - 1} = 4(16 - 1) = 4 \\cdot 15 = 60" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, panjang tali semula adalah **$60\\text{ cm}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $4$ suku pertama deret geometri dengan suku pertama $a = 2$ dan rasio $r = 3$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$80$" } ],
+        [ { "tipe": "paragraph", "text": "$82$" } ],
+        [ { "tipe": "paragraph", "text": "$84$" } ],
+        [ { "tipe": "paragraph", "text": "$86$" } ],
+        [ { "tipe": "paragraph", "text": "$88$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 2$, $r = 3$, dan $n = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{a(r^n - 1)}{r - 1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = \\dfrac{2(3^4 - 1)}{3 - 1} = \\dfrac{2(81 - 1)}{2} = 80" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah $4$ suku pertama deret geometri tersebut adalah **$80$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui jumlah $3$ suku pertama suatu deret geometri dengan rasio $r = 2$ adalah $35$. Nilai suku pertamanya ($a$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $S_3 = 35$, $r = 2$, dan $n = 3$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan ke rumus $S_3 = \\dfrac{a(r^3 - 1)}{r - 1}$ untuk mencari $a$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "35 = \\dfrac{a(2^3 - 1)}{2 - 1} = 7a" },
+        { "tipe": "formula_block", "latex": "a = \\dfrac{35}{7} = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku pertama deret geometri tersebut adalah **$5$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Hasil dari deret geometri $16 + 8 + 4 + 2 + 1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$29$" } ],
+        [ { "tipe": "paragraph", "text": "$30$" } ],
+        [ { "tipe": "paragraph", "text": "$31$" } ],
+        [ { "tipe": "paragraph", "text": "$32$" } ],
+        [ { "tipe": "paragraph", "text": "$33$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Deret ini terdiri dari $5$ suku dengan $a = 16$ dan $r = \\dfrac{1}{2}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Karena sukunya sedikit dan mudah dijumlahkan, kita dapat menjumlahkan secara langsung." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_5 = 16 + 8 + 4 + 2 + 1 = 31" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, hasil deret geometri tersebut adalah **$31$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Raka menabung dengan aturan yang unik: pada bulan pertama ia menabung Rp$10.000,00$ dan setiap bulan berikutnya ia menabung dua kali lipat dari bulan sebelumnya. Total tabungan Raka selama $4$ bulan pertama adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$150.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$140.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$130.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$120.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$160.000,00$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 10.000$, $r = 2$, dan $n = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{a(r^n - 1)}{r - 1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = \\dfrac{10.000(2^4 - 1)}{2 - 1} = 10.000 \\cdot 15 = 150.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total tabungan Raka selama $4$ bulan pertama adalah **Rp$150.000,00$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $3$ suku pertama deret geometri $4 + 12 + 36 + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$48$" } ],
+        [ { "tipe": "paragraph", "text": "$52$" } ],
+        [ { "tipe": "paragraph", "text": "$56$" } ],
+        [ { "tipe": "paragraph", "text": "$60$" } ],
+        [ { "tipe": "paragraph", "text": "$64$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui tiga suku pertama: $4$, $12$, dan $36$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Jumlahkan ketiga suku tersebut secara langsung." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_3 = 4 + 12 + 36 = 52" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah $3$ suku pertama deret tersebut adalah **$52$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui suatu deret geometri memiliki jumlah $4$ suku pertama $S_4 = 30$ dan jumlah $3$ suku pertama $S_3 = 14$. Nilai suku ke-$4$ ($U_4$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Berlaku sifat umum deret: $U_n = S_n - S_{n-1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Kurangkan $S_3$ dari $S_4$ untuk mendapatkan $U_4$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "U_4 = S_4 - S_3 = 30 - 14 = 16" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai suku ke-$4$ deret geometri tersebut adalah **$16$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-14-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $4$ suku pertama deret geometri $1 + 4 + 16 + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$75$" } ],
+        [ { "tipe": "paragraph", "text": "$80$" } ],
+        [ { "tipe": "paragraph", "text": "$85$" } ],
+        [ { "tipe": "paragraph", "text": "$90$" } ],
+        [ { "tipe": "paragraph", "text": "$95$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 1$, $r = 4$, dan $n = 4$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{a(r^n - 1)}{r - 1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = \\dfrac{1(4^4 - 1)}{4 - 1} = \\dfrac{256 - 1}{3} = \\dfrac{255}{3} = 85" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah $4$ suku pertama deret geometri tersebut adalah **$85$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
