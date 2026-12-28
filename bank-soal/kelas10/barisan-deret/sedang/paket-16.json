@@ -1,0 +1,229 @@
+{
+  "id": "bs-k10-bd-s-16",
+  "nama": "Bank Soal Sedang - Paket 16",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang tentang pertumbuhan populasi, bakteri, waktu paruh zat radioaktif, dan penyusutan nilai aset",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-16-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu koloni bakteri berkembang biak dengan membelah diri menjadi $2$ setiap $20$ menit. Jika mula-mula terdapat $50$ bakteri, maka jumlah bakteri setelah $2$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1.600$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$2.400$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$3.200$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$4.800$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$6.400$ bakteri" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak periode pembelahan ($k$) dalam $2$ jam ($120$ menit)**" },
+        { "tipe": "formula_block", "latex": "k = \\dfrac{120}{20} = 6" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jumlah bakteri akhir dengan $N_k = N_0 \\cdot r^k$**" },
+        { "tipe": "formula_block", "latex": "N_6 = 50 \\cdot 2^6 = 50 \\cdot 64 = 3.200" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah bakteri setelah $2$ jam adalah **$3.200$ bakteri**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Harga beli sebuah mobil adalah Rp$250.000.000,00$. Jika nilainya menyusut $20\\%$ setiap tahun dari nilai tahun sebelumnya, maka nilai jual mobil tersebut setelah $3$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$120.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$128.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$132.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$144.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$160.000.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $V_0 = 250.000.000$, $r = 20\\% = 0{,}2$, dan $t = 3$ tahun**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai jual akhir dengan rumus $V_t = V_0(1 - r)^t$**" },
+        { "tipe": "formula_block", "latex": "V_3 = 250.000.000(1 - 0{,}2)^3 = 250.000.000(0{,}8)^3" },
+        { "tipe": "formula_block", "latex": "V_3 = 250.000.000(0{,}512) = 128.000.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai jual mobil setelah $3$ tahun adalah **Rp$128.000.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu zat radioaktif memiliki waktu paruh $6$ jam. Jika setelah $24$ jam massa zat yang tersisa adalah $15$ gram, maka massa awal zat radioaktif tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$240$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$120$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$180$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$300$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$480$ gram" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak periode peluruhan ($k$) dalam $24$ jam**" },
+        { "tipe": "formula_block", "latex": "k = \\dfrac{24}{6} = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari massa awal ($M_0$) dari rumus $M_k = M_0 \\cdot \\left(\\dfrac{1}{2}\\right)^k$**" },
+        { "tipe": "formula_block", "latex": "15 = M_0 \\cdot \\left(\\dfrac{1}{2}\\right)^4 = \\dfrac{M_0}{16} \\Rightarrow M_0 = 15 \\cdot 16 = 240" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, massa awal zat radioaktif tersebut adalah **$240$ gram**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah penduduk suatu kota pada tahun $2020$ adalah $200.000$ jiwa. Jika laju pertumbuhan penduduk tetap $10\\%$ per tahun, maka jumlah penduduk kota tersebut pada tahun $2023$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$242.000$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$260.000$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$262.000$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$266.200$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$272.000$ jiwa" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan lama waktu $t = 2023 - 2020 = 3$ tahun dengan $r = 0{,}1$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jumlah penduduk dengan rumus $P_t = P_0(1 + r)^t$**" },
+        { "tipe": "formula_block", "latex": "P_3 = 200.000(1 + 0{,}1)^3 = 200.000(1{,}331) = 266.200" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah penduduk pada tahun $2023$ adalah **$266.200$ jiwa**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah mesin pabrik dibeli seharga Rp$80.000.000,00$. Setelah $2$ tahun, nilai mesin tersebut turun menjadi Rp$51.200.000,00$. Persentase penyusutan per tahun mesin tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$15\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$20\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$25\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$30\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$36\\%$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $V_0 = 80.000.000$, $V_2 = 51.200.000$, dan $t = 2$ ke rumus $V_t = V_0(1 - r)^t$**" },
+        { "tipe": "formula_block", "latex": "(1 - r)^2 = \\dfrac{51.200.000}{80.000.000} = 0{,}64" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tarik akar kuadrat untuk mencari $r$**" },
+        { "tipe": "formula_block", "latex": "1 - r = \\sqrt{0{,}64} = 0{,}8 \\Rightarrow r = 0{,}2 = 20\\%" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persentase penyusutan per tahun adalah **$20\\%$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah bakteri dalam suatu wadah pada pukul $08.00$ adalah $120$ sel dan menjadi $960$ sel pada pukul $11.00$. Jika bakteri membelah diri menjadi $2$ kali lipat setiap periode waktu tertentu, maka waktu pembelahan tersebut adalah setiap..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$30$ menit" } ],
+        [ { "tipe": "paragraph", "text": "$45$ menit" } ],
+        [ { "tipe": "paragraph", "text": "$60$ menit" } ],
+        [ { "tipe": "paragraph", "text": "$90$ menit" } ],
+        [ { "tipe": "paragraph", "text": "$120$ menit" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak kali pembelahan ($k$) dari $N_k = N_0 \\cdot 2^k$**" },
+        { "tipe": "formula_block", "latex": "960 = 120 \\cdot 2^k \\Rightarrow 2^k = 8 = 2^3 \\Rightarrow k = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Bagi selang waktu total ($3$ jam $= 180$ menit) dengan $k = 3$**" },
+        { "tipe": "formula_block", "latex": "T = \\dfrac{180}{3} = 60\\text{ menit}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, bakteri membelah diri setiap **$60$ menit** ($1$ jam)." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tekanan udara berkurang $10\\%$ setiap kenaikan ketinggian $1\\text{ km}$. Jika tekanan udara di permukaan laut adalah $1.000\\text{ hPa}$, maka tekanan udara pada ketinggian $2\\text{ km}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$810\\text{ hPa}$" } ],
+        [ { "tipe": "paragraph", "text": "$800\\text{ hPa}$" } ],
+        [ { "tipe": "paragraph", "text": "$820\\text{ hPa}$" } ],
+        [ { "tipe": "paragraph", "text": "$850\\text{ hPa}$" } ],
+        [ { "tipe": "paragraph", "text": "$900\\text{ hPa}$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $P_0 = 1.000$, $r = 10\\% = 0{,}1$, dan $k = 2$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung tekanan akhir dengan rumus peluruhan $P_k = P_0(1 - r)^k$**" },
+        { "tipe": "formula_block", "latex": "P_2 = 1.000(1 - 0{,}1)^2 = 1.000(0{,}81) = 810\\text{ hPa}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, tekanan udara pada ketinggian $2\\text{ km}$ adalah **$810\\text{ hPa}$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dosis obat sebesar $160\\text{ mg}$ disuntikkan ke tubuh pasien. Setiap $4$ jam, kadar obat berkurang $25\\%$ dari kadar sebelumnya. Sisa kadar obat setelah $8$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$80\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$84\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$88\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$90\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$100\\text{ mg}$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak periode peluruhan ($k$) dalam $8$ jam**" },
+        { "tipe": "formula_block", "latex": "k = \\dfrac{8}{4} = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung sisa obat dengan faktor $(1 - 0{,}25) = 0{,}75 = \\dfrac{3}{4}$**" },
+        { "tipe": "formula_block", "latex": "D_2 = 160 \\cdot \\left(\\dfrac{3}{4}\\right)^2 = 160 \\cdot \\dfrac{9}{16} = 90\\text{ mg}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, sisa kadar obat setelah $8$ jam adalah **$90\\text{ mg}$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai sebuah smartphone turun $20\\%$ pada tahun pertama dan turun lagi $10\\%$ pada tahun kedua dari harga tahun pertama. Jika harga belinya Rp$5.000.000,00$, maka harga smartphone setelah $2$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$3.200.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$3.400.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$3.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$3.750.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$3.600.000,00$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung harga setelah tahun pertama ($V_1$)**" },
+        { "tipe": "formula_block", "latex": "V_1 = 5.000.000(1 - 0{,}2) = 5.000.000(0{,}8) = 4.000.000" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung harga setelah tahun kedua ($V_2$)**" },
+        { "tipe": "formula_block", "latex": "V_2 = 4.000.000(1 - 0{,}1) = 4.000.000(0{,}9) = 3.600.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, harga smartphone setelah $2$ tahun adalah **Rp$3.600.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-16-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Produksi sebuah tambang batu bara menurun $50\\%$ setiap tahun akibat cadangan yang menipis. Jika pada tahun pertama produksinya adalah $64$ ton, maka total produksi selama $4$ tahun pertama adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$112$ ton" } ],
+        [ { "tipe": "paragraph", "text": "$116$ ton" } ],
+        [ { "tipe": "paragraph", "text": "$124$ ton" } ],
+        [ { "tipe": "paragraph", "text": "$128$ ton" } ],
+        [ { "tipe": "paragraph", "text": "$120$ ton" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan produksi tiap tahun (barisan geometri dengan $a = 64$ dan $r = 0{,}5$)**" },
+        { "tipe": "formula_block", "latex": "U_1 = 64, \\quad U_2 = 32, \\quad U_3 = 16, \\quad U_4 = 8" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan produksi selama $4$ tahun pertama**" },
+        { "tipe": "formula_block", "latex": "S_4 = 64 + 32 + 16 + 8 = 120\\text{ ton}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, total produksi selama $4$ tahun pertama adalah **$120$ ton**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
