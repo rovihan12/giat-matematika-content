@@ -1,0 +1,272 @@
+{
+  "id": "bs-k10-bd-m-11",
+  "nama": "Bank Soal Mudah - Paket 11",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah barisan aritmetika berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-11-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dalam sebuah gedung pertunjukan, baris paling depan memiliki $18$ kursi. Setiap baris di belakangnya selalu bertambah $4$ kursi dari baris tepat di depannya. Banyak kursi pada baris ke-$8$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$42$ kursi" } ],
+        [ { "tipe": "paragraph", "text": "$46$ kursi" } ],
+        [ { "tipe": "paragraph", "text": "$50$ kursi" } ],
+        [ { "tipe": "paragraph", "text": "$54$ kursi" } ],
+        [ { "tipe": "paragraph", "text": "$58$ kursi" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Karena banyak kursi bertambah tetap setiap baris, permasalahan ini merupakan barisan aritmetika dengan suku pertama $a = 18$, beda $b = 4$, dan $n = 8$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus suku ke-$n$ barisan aritmetika:" },
+        { "tipe": "formula_block", "latex": "U_n = a + (n - 1)b" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "U_8 = 18 + (8 - 1) \\cdot 4" },
+        { "tipe": "formula_block", "latex": "U_8 = 18 + 7 \\cdot 4 = 18 + 28 = 46" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, banyak kursi pada baris ke-$8$ adalah **$46$ kursi**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui suatu barisan aritmetika memiliki suku ke-$4$ bernilai $17$ dan suku ke-$9$ bernilai $37$. Beda barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_4 = 17$ dan $U_9 = 37$ pada barisan aritmetika." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Pada barisan aritmetika, selisih dua suku sebanding dengan selisih indeksnya:" },
+        { "tipe": "formula_block", "latex": "b = \\dfrac{U_9 - U_4}{9 - 4}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "b = \\dfrac{37 - 17}{5} = \\dfrac{20}{5} = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, beda barisan aritmetika tersebut adalah **$4$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga bilangan berurutan membentuk barisan aritmetika: $x - 2$, $2x + 1$, dan $4x - 1$. Nilai $x$ yang memenuhi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Tiga suku berurutan barisan aritmetika memiliki selisih yang sama: $U_2 - U_1 = U_3 - U_2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Susun persamaan linear dari kesamaan beda kedua pasang suku tersebut." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "(2x + 1) - (x - 2) = (4x - 1) - (2x + 1)" },
+        { "tipe": "formula_block", "latex": "x + 3 = 2x - 2" },
+        { "tipe": "formula_block", "latex": "x = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai $x$ yang memenuhi adalah **$5$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah tangki air mula-mula berisi $240$ liter air. Karena kebocoran kecil, volume air berkurang $15$ liter setiap jam. Pada akhir jam ke berapa sisa air tepat menjadi $120$ liter?" }
+      ],
+      "pilihan": [
+        { "tipe": "paragraph", "text": "Jam ke-$6$" } ],
+        [ { "tipe": "paragraph", "text": "Jam ke-$7$" } ],
+        [ { "tipe": "paragraph", "text": "Jam ke-$8$" } ],
+        [ { "tipe": "paragraph", "text": "Jam ke-$9$" } ],
+        [ { "tipe": "paragraph", "text": "Jam ke-$10$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Volume awal $V_0 = 240$ liter, laju pengurangan konstan $b = -15$ liter/jam, dan volume target $V_t = 120$ liter." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Modelkan sisa volume setelah $t$ jam sebagai $V_t = V_0 - 15t$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "120 = 240 - 15t" },
+        { "tipe": "formula_block", "latex": "15t = 120 \\Rightarrow t = \\dfrac{120}{15} = 8" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, sisa air tepat menjadi $120$ liter pada **akhir jam ke-$8$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $10$ dan $34$ disisipkan $3$ bilangan sehingga kelima bilangan tersebut membentuk barisan aritmetika. Beda barisan baru yang terbentuk adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Suku pertama $a = 10$, suku terakhir $U_5 = 34$, dan banyak sisipan $k = 3$, sehingga terdapat $k + 1 = 4$ loncatan beda." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus beda sisipan aritmetika:" },
+        { "tipe": "formula_block", "latex": "b = \\dfrac{U_{\\text{akhir}} - U_{\\text{awal}}}{k + 1}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "b = \\dfrac{34 - 10}{3 + 1} = \\dfrac{24}{4} = 6" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, beda barisan aritmetika yang terbentuk adalah **$6$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada suatu barisan aritmetika diketahui suku pertamanya $a = 7$ dan bedanya $b = 6$. Suku manakah yang bernilai $61$?" }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Suku ke-$10$" } ],
+        [ { "tipe": "paragraph", "text": "Suku ke-$11$" } ],
+        [ { "tipe": "paragraph", "text": "Suku ke-$12$" } ],
+        [ { "tipe": "paragraph", "text": "Suku ke-$9$" } ],
+        [ { "tipe": "paragraph", "text": "Suku ke-$8$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 7$, $b = 6$, dan $U_n = 61$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan nilai yang diketahui ke rumus $U_n = a + (n - 1)b$ untuk mencari $n$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "61 = 7 + (n - 1) \\cdot 6" },
+        { "tipe": "formula_block", "latex": "54 = 6(n - 1) \\Rightarrow n - 1 = 9 \\Rightarrow n = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, bilangan $61$ merupakan **suku ke-$10$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyaknya bilangan kelipatan $5$ di antara $12$ dan $68$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Bilangan kelipatan $5$ di antara $12$ dan $68$ membentuk barisan aritmetika $15, 20, 25, \\ldots, 65$ dengan $a = 15$, $b = 5$, dan $U_n = 65$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus suku ke-$n$ untuk menentukan banyak suku $n$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "65 = 15 + (n - 1) \\cdot 5" },
+        { "tipe": "formula_block", "latex": "50 = 5(n - 1) \\Rightarrow n - 1 = 10 \\Rightarrow n = 11" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, banyak bilangan kelipatan $5$ di antara $12$ dan $68$ adalah **$11$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah percetakan mencetak $120$ eksemplar buku pada minggu pertama. Setiap minggu berikutnya produksinya bertambah tetap. Pada minggu ke-$6$ produksinya mencapai $270$ eksemplar. Besar kenaikan produksi setiap minggu adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$20$ eksemplar" } ],
+        [ { "tipe": "paragraph", "text": "$25$ eksemplar" } ],
+        [ { "tipe": "paragraph", "text": "$30$ eksemplar" } ],
+        [ { "tipe": "paragraph", "text": "$35$ eksemplar" } ],
+        [ { "tipe": "paragraph", "text": "$40$ eksemplar" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_1 = 120$ dan $U_6 = 270$ pada barisan aritmetika. Yang ditanyakan adalah beda ($b$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $U_6 = U_1 + 5b$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "270 = 120 + 5b \\Rightarrow 5b = 150 \\Rightarrow b = \\dfrac{150}{5} = 30" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, kenaikan produksi setiap minggu adalah **$30$ eksemplar**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui barisan aritmetika memiliki $U_2 = 11$ dan $U_5 = 23$. Nilai suku pertamanya ($a$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_2 = 11$ dan $U_5 = 23$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Cari beda $b$ terlebih dahulu, lalu kurangkan dari $U_2$ untuk memperoleh $a = U_1$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "b = \\dfrac{U_5 - U_2}{5 - 2} = \\dfrac{23 - 11}{3} = \\dfrac{12}{3} = 4" },
+        { "tipe": "formula_block", "latex": "a = U_2 - b = 11 - 4 = 7" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku pertama barisan aritmetika tersebut adalah **$7$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-11-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada sebuah barisan aritmetika, suku tengah dari $7$ suku pertama adalah $25$. Jika suku pertamanya $13$, maka suku ke-$7$ barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$31$" } ],
+        [ { "tipe": "paragraph", "text": "$33$" } ],
+        [ { "tipe": "paragraph", "text": "$35$" } ],
+        [ { "tipe": "paragraph", "text": "$37$" } ],
+        [ { "tipe": "paragraph", "text": "$39$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Pada barisan aritmetika dengan banyak suku ganjil, suku tengah ($U_t$) adalah rata-rata suku pertama dan suku terakhir:" },
+        { "tipe": "formula_block", "latex": "U_t = \\dfrac{U_1 + U_7}{2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan $U_t = 25$ dan $U_1 = 13$ untuk mencari $U_7$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "25 = \\dfrac{13 + U_7}{2} \\Rightarrow 50 = 13 + U_7 \\Rightarrow U_7 = 37" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku ke-$7$ barisan tersebut adalah **$37$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
