@@ -1,0 +1,231 @@
+{
+  "id": "bs-k10-bd-s-20",
+  "nama": "Bank Soal Sedang - Paket 20",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal evaluasi campuran tingkat sedang mencakup barisan aritmetika, geometri, tak hingga, bunga, pertumbuhan, dan notasi sigma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-20-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika suku ke-$4$ dan suku ke-$9$ suatu barisan aritmetika berturut-turut adalah $17$ dan $37$, maka suku ke-$20$ ($U_{20}$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$77$" } ],
+        [ { "tipe": "paragraph", "text": "$79$" } ],
+        [ { "tipe": "paragraph", "text": "$81$" } ],
+        [ { "tipe": "paragraph", "text": "$83$" } ],
+        [ { "tipe": "paragraph", "text": "$85$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan beda ($b$) dan suku pertama ($a$)**" },
+        { "tipe": "formula_block", "latex": "U_9 - U_4 = 5b \\Rightarrow 37 - 17 = 5b \\Rightarrow b = 4" },
+        { "tipe": "formula_block", "latex": "a + 3(4) = 17 \\Rightarrow a = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $U_{20}$**" },
+        { "tipe": "formula_block", "latex": "U_{20} = 5 + 19(4) = 5 + 76 = 81" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai suku ke-$20$ barisan tersebut adalah **$81$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suku pertama suatu barisan geometri adalah $5$ dan suku ke-$4$ adalah $40$. Jumlah $6$ suku pertama ($S_6$) barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$310$" } ],
+        [ { "tipe": "paragraph", "text": "$315$" } ],
+        [ { "tipe": "paragraph", "text": "$320$" } ],
+        [ { "tipe": "paragraph", "text": "$325$" } ],
+        [ { "tipe": "paragraph", "text": "$330$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari rasio ($r$) dari $U_4 = a \\cdot r^3$**" },
+        { "tipe": "formula_block", "latex": "40 = 5 \\cdot r^3 \\Rightarrow r^3 = 8 \\Rightarrow r = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $S_6$**" },
+        { "tipe": "formula_block", "latex": "S_6 = \\dfrac{5(2^6 - 1)}{2 - 1} = 5(64 - 1) = 5 \\cdot 63 = 315" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah $6$ suku pertama deret tersebut adalah **$315$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah suatu deret geometri tak hingga adalah $24$. Jika suku pertamanya adalah $16$, maka rasio deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{2}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{4}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{3}{4}$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $S_{\\infty} = 24$ dan $a = 16$ ke rumus $S_{\\infty} = \\dfrac{a}{1 - r}$**" },
+        { "tipe": "formula_block", "latex": "24 = \\dfrac{16}{1 - r} \\Rightarrow 1 - r = \\dfrac{16}{24} = \\dfrac{2}{3}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $r$**" },
+        { "tipe": "formula_block", "latex": "r = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, rasio deret geometri tak hingga tersebut adalah **$\\dfrac{1}{3}$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Modal sebesar Rp$6.000.000,00$ disimpan dengan bunga tunggal $5\\%$ per tahun. Total tabungan setelah $3$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$6.600.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$6.750.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$6.800.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$6.900.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$7.200.000,00$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung besar bunga tunggal ($B = M_0 \\cdot i \\cdot t$)**" },
+        { "tipe": "formula_block", "latex": "B = 6.000.000 \\times 0{,}05 \\times 3 = 900.000" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tambahkan ke modal awal**" },
+        { "tipe": "formula_block", "latex": "M_3 = 6.000.000 + 900.000 = 6.900.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, total tabungan setelah $3$ tahun adalah **Rp$6.900.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Harga sebuah mesin fotokopi adalah Rp$40.000.000,00$. Jika nilainya menyusut $10\\%$ setiap tahun dari nilai tahun sebelumnya, maka nilai mesin setelah $2$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$32.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$32.400.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$33.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$34.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$36.000.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $V_0 = 40.000.000$, $r = 0{,}1$, dan $t = 2$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung nilai akhir dengan rumus penyusutan $V_t = V_0(1 - r)^t$**" },
+        { "tipe": "formula_block", "latex": "V_2 = 40.000.000(1 - 0{,}1)^2 = 40.000.000(0{,}81) = 32.400.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai mesin setelah $2$ tahun adalah **Rp$32.400.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah semua bilangan bulat antara $10$ dan $50$ yang habis dibagi $4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$280$" } ],
+        [ { "tipe": "paragraph", "text": "$290$" } ],
+        [ { "tipe": "paragraph", "text": "$300$" } ],
+        [ { "tipe": "paragraph", "text": "$310$" } ],
+        [ { "tipe": "paragraph", "text": "$320$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan suku pertama ($a = 12$), suku terakhir ($U_n = 48$), dan beda ($b = 4$)**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan banyak suku ($n$)**" },
+        { "tipe": "formula_block", "latex": "48 = 12 + (n - 1)4 \\Rightarrow 36 = 4(n - 1) \\Rightarrow n = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung jumlah deret ($S_{10}$)**" },
+        { "tipe": "formula_block", "latex": "S_{10} = \\dfrac{10}{2}(12 + 48) = 5 \\cdot 60 = 300" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah bilangan tersebut adalah **$300$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah bola jatuh dari ketinggian $10$ meter dan memantul kembali $\\dfrac{3}{5}$ kali tinggi sebelumnya. Panjang seluruh lintasan bola sampai berhenti adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$40$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$30$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$35$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$45$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$50$ meter" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus panjang lintasan total $L = h_0 \\cdot \\dfrac{1 + r}{1 - r}$**" },
+        { "tipe": "formula_block", "latex": "L = 10 \\cdot \\dfrac{1 + \\dfrac{3}{5}}{1 - \\dfrac{3}{5}} = 10 \\cdot \\dfrac{\\dfrac{8}{5}}{\\dfrac{2}{5}} = 10 \\cdot 4 = 40\\text{ meter}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, panjang seluruh lintasan bola adalah **$40$ meter**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $4$ dan $36$ disisipkan $3$ bilangan sehingga membentuk barisan aritmetika. Suku ke-$3$ dari barisan baru tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$28$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung beda barisan baru $b' = \\dfrac{y - x}{k + 1}$**" },
+        { "tipe": "formula_block", "latex": "b' = \\dfrac{36 - 4}{3 + 1} = \\dfrac{32}{4} = 8" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung suku ke-$3$ ($U_3$)**" },
+        { "tipe": "formula_block", "latex": "U_3 = 4 + (3 - 1) \\cdot 8 = 4 + 16 = 20" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku ke-$3$ barisan baru tersebut adalah **$20$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $n$ suku pertama suatu deret dinyatakan dengan $S_n = n^2 + 5n$. Nilai suku ke-$6$ ($U_6$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $S_6$ dan $S_5$**" },
+        { "tipe": "formula_block", "latex": "S_6 = 6^2 + 5(6) = 36 + 30 = 66" },
+        { "tipe": "formula_block", "latex": "S_5 = 5^2 + 5(5) = 25 + 25 = 50" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $U_6 = S_6 - S_5$**" },
+        { "tipe": "formula_block", "latex": "U_6 = 66 - 50 = 16" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai suku ke-$6$ deret tersebut adalah **$16$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-20-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu bakteri membelah diri menjadi $3$ setiap $30$ menit. Jika mula-mula terdapat $10$ bakteri, maka banyak bakteri setelah $1{,}5$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$90$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$180$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$240$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$300$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$270$ bakteri" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak periode pembelahan ($k$) dalam $1{,}5$ jam ($90$ menit)**" },
+        { "tipe": "formula_block", "latex": "k = \\dfrac{90}{30} = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jumlah bakteri akhir ($N_3 = N_0 \\cdot r^k$)**" },
+        { "tipe": "formula_block", "latex": "N_3 = 10 \\cdot 3^3 = 10 \\cdot 27 = 270" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyak bakteri setelah $1{,}5$ jam adalah **$270$ bakteri**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
