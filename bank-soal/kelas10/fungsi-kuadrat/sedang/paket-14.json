@@ -1,0 +1,229 @@
+{
+  "id": "bs-k10-fk-s-14",
+  "nama": "Bank Soal Sedang - Paket 14",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang lanjutan tentang pertidaksamaan kuadrat, definit positif/negatif, dan syarat posisi grafik terhadap sumbu-x",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-s-14-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Himpunan penyelesaian pertidaksamaan $2x^2 - 7x + 3 < 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x < \\dfrac{1}{2}$ atau $x > 3$" } ],
+        [ { "tipe": "paragraph", "text": "$-3 < x < \\dfrac{1}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2} < x < 3$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2} \\leq x \\leq 3$" } ],
+        [ { "tipe": "paragraph", "text": "$x < -3$ atau $x > \\dfrac{1}{2}$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Faktorkan pertidaksamaan dan tentukan pembuat nol**" },
+        { "tipe": "formula_block", "latex": "(2x - 1)(x - 3) < 0 \\Rightarrow x = \\dfrac{1}{2} \\text{ atau } x = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan interval untuk tanda $< 0$**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{1}{2} < x < 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$\\dfrac{1}{2} < x < 3$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Himpunan penyelesaian pertidaksamaan $-x^2 + 6x - 8 \\geq 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x \\leq 2$ atau $x \\geq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$2 \\leq x \\leq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$2 < x < 4$" } ],
+        [ { "tipe": "paragraph", "text": "$-4 \\leq x \\leq -2$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\geq 4$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Kalikan kedua ruas dengan $-1$ (tanda berubah) lalu faktorkan**" },
+        { "tipe": "formula_block", "latex": "x^2 - 6x + 8 \\leq 0 \\Rightarrow (x - 2)(x - 4) \\leq 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan interval untuk tanda $\\leq 0$**" },
+        { "tipe": "formula_block", "latex": "2 \\leq x \\leq 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$2 \\leq x \\leq 4$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $y = x^2 - 6x + 5$ berada di atas sumbu-$x$ untuk nilai $x$..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x < 1$ atau $x > 5$" } ],
+        [ { "tipe": "paragraph", "text": "$1 < x < 5$" } ],
+        [ { "tipe": "paragraph", "text": "$1 \\leq x \\leq 5$" } ],
+        [ { "tipe": "paragraph", "text": "$x < -5$ atau $x > -1$" } ],
+        [ { "tipe": "paragraph", "text": "$-5 < x < -1$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Syarat di atas sumbu-$x$ adalah $y > 0$, lalu faktorkan**" },
+        { "tipe": "formula_block", "latex": "x^2 - 6x + 5 > 0 \\Rightarrow (x - 1)(x - 5) > 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan interval untuk tanda $> 0$**" },
+        { "tipe": "formula_block", "latex": "x < 1 \\text{ atau } x > 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, grafik berada di atas sumbu-$x$ untuk **$x < 1$ atau $x > 5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar fungsi $f(x) = x^2 + 4x + k$ selalu bernilai positif (definit positif) untuk semua $x$ real, syarat nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$k < 4$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\leq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\geq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$k > 4$" } ],
+        [ { "tipe": "paragraph", "text": "$k = 4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Syarat definit positif adalah $a > 0$ (sudah terpenuhi, $a = 1$) dan $D < 0$**" },
+        { "tipe": "formula_block", "latex": "D = 4^2 - 4(1)(k) < 0 \\Rightarrow 16 - 4k < 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "-4k < -16 \\Rightarrow k > 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, syarat nilai $k$ adalah **$k > 4$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyaknya bilangan bulat $x$ yang memenuhi pertidaksamaan $x^2 - 2x - 8 < 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "(x + 2)(x - 4) < 0 \\Rightarrow -2 < x < 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Daftarkan bilangan bulat pada interval tersebut**" },
+        { "tipe": "paragraph", "text": "Bilangan bulatnya adalah $-1, 0, 1, 2, 3$ (sebanyak $5$ bilangan)." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyaknya bilangan bulat yang memenuhi adalah **$5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Himpunan penyelesaian pertidaksamaan $x^2 - 10x + 25 \\leq 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x < 5$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\leq 5$" } ],
+        [ { "tipe": "paragraph", "text": "$x = 5$" } ],
+        [ { "tipe": "paragraph", "text": "Semua $x$ real" } ],
+        [ { "tipe": "paragraph", "text": "Tidak ada $x$ real" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Ubah ke bentuk kuadrat sempurna**" },
+        { "tipe": "formula_block", "latex": "(x - 5)^2 \\leq 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Analisis tanda kuadrat**" },
+        { "tipe": "paragraph", "text": "Karena $(x - 5)^2$ tidak pernah bernilai negatif, pertidaksamaan hanya dipenuhi saat $(x - 5)^2 = 0$, yaitu $x = 5$." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$x = 5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar grafik fungsi $y = (m - 1)x^2 - 4x + 2$ terbuka ke bawah, syarat nilai $m$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$m < 1$" } ],
+        [ { "tipe": "paragraph", "text": "$m > 1$" } ],
+        [ { "tipe": "paragraph", "text": "$m \\leq 1$" } ],
+        [ { "tipe": "paragraph", "text": "$m \\geq 1$" } ],
+        [ { "tipe": "paragraph", "text": "$m = 1$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Syarat parabola terbuka ke bawah adalah koefisien $x^2$ negatif ($a < 0$)**" },
+        { "tipe": "formula_block", "latex": "m - 1 < 0 \\Rightarrow m < 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, syarat nilai $m$ adalah **$m < 1$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Himpunan penyelesaian dari $x^2 - 16 \\geq 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-4 \\leq x \\leq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\leq -16$ atau $x \\geq 16$" } ],
+        [ { "tipe": "paragraph", "text": "$x < -4$ atau $x > 4$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\leq -4$ atau $x \\geq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\geq 4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Faktorkan selisih dua kuadrat**" },
+        { "tipe": "formula_block", "latex": "(x + 4)(x - 4) \\geq 0 \\Rightarrow x = -4 \\text{ atau } x = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan interval untuk tanda $\\geq 0$**" },
+        { "tipe": "formula_block", "latex": "x \\leq -4 \\text{ atau } x \\geq 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$x \\leq -4$ atau $x \\geq 4$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai $x$ yang memenuhi pertidaksamaan $x(x - 6) < -8$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x < 2$ atau $x > 4$" } ],
+        [ { "tipe": "paragraph", "text": "$-4 < x < -2$" } ],
+        [ { "tipe": "paragraph", "text": "$2 \\leq x \\leq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$x \\leq 2$ atau $x \\geq 4$" } ],
+        [ { "tipe": "paragraph", "text": "$2 < x < 4$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Uraikan dan pindahkan ke ruas kiri**" },
+        { "tipe": "formula_block", "latex": "x^2 - 6x + 8 < 0 \\Rightarrow (x - 2)(x - 4) < 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan interval untuk tanda $< 0$**" },
+        { "tipe": "formula_block", "latex": "2 < x < 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x$ yang memenuhi adalah **$2 < x < 4$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-14-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar grafik fungsi $y = -x^2 + kx - 9$ selalu berada di bawah sumbu-$x$ (definit negatif), batas nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$k < -6$ atau $k > 6$" } ],
+        [ { "tipe": "paragraph", "text": "$-3 < k < 3$" } ],
+        [ { "tipe": "paragraph", "text": "$-9 < k < 9$" } ],
+        [ { "tipe": "paragraph", "text": "$k > 6$" } ],
+        [ { "tipe": "paragraph", "text": "$-6 < k < 6$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Syarat definit negatif adalah $a < 0$ (terpenuhi, $a = -1$) dan $D < 0$**" },
+        { "tipe": "formula_block", "latex": "D = k^2 - 4(-1)(-9) < 0 \\Rightarrow k^2 - 36 < 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "(k - 6)(k + 6) < 0 \\Rightarrow -6 < k < 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, batas nilai $k$ adalah **$-6 < k < 6$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
