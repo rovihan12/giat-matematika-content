@@ -1,0 +1,271 @@
+{
+  "id": "bs-k10-bd-m-13",
+  "nama": "Bank Soal Mudah - Paket 13",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah barisan geometri berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-13-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu jenis bakteri membelah diri menjadi $2$ setiap $30$ menit. Jika mula-mula terdapat $5$ bakteri, maka banyak bakteri setelah $2$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$40$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$60$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$80$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$120$ bakteri" } ],
+        [ { "tipe": "paragraph", "text": "$160$ bakteri" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Mula-mula terdapat $a = 5$ bakteri dengan rasio pembelahan $r = 2$. Waktu $2$ jam $= 120$ menit, sehingga terjadi pembelahan sebanyak $k = \\dfrac{120}{30} = 4$ kali." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Banyak bakteri setelah $k$ kali pembelahan adalah:" },
+        { "tipe": "formula_block", "latex": "N_k = a \\cdot r^k" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "N_4 = 5 \\cdot 2^4 = 5 \\cdot 16 = 80" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, banyak bakteri setelah $2$ jam adalah **$80$ bakteri**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui suatu barisan geometri memiliki suku ke-$2$ bernilai $6$ dan suku ke-$4$ bernilai $24$. Jika rasio barisan tersebut positif, nilai rasionya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_2 = 6$ dan $U_4 = 24$ dengan $r > 0$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Bandingkan suku ke-$4$ terhadap suku ke-$2$:" },
+        { "tipe": "formula_block", "latex": "\\dfrac{U_4}{U_2} = r^{4-2} = r^2" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "r^2 = \\dfrac{24}{6} = 4" },
+        { "tipe": "formula_block", "latex": "r = \\sqrt{4} = 2 \\quad (\\text{karena } r > 0)" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, rasio barisan geometri tersebut adalah **$2$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga bilangan positif $2$, $x$, dan $18$ membentuk barisan geometri secara berurutan. Nilai $x$ yang memenuhi adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Pada barisan geometri, perbandingan suku yang berurutan selalu tetap: $\\dfrac{U_2}{U_1} = \\dfrac{U_3}{U_2}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan sifat suku tengah geometri $x^2 = U_1 \\cdot U_3$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "x^2 = 2 \\cdot 18 = 36" },
+        { "tipe": "formula_block", "latex": "x = \\sqrt{36} = 6 \\quad (\\text{karena } x > 0)" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai $x$ yang memenuhi adalah **$6$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Selembar kertas memiliki ketebalan $1\\text{ mm}$. Jika kertas tersebut dilipat menjadi dua bagian sama besar secara terus-menerus, ketebalan tumpukan kertas setelah $5$ kali lipatan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$10\\text{ mm}$" } ],
+        [ { "tipe": "paragraph", "text": "$16\\text{ mm}$" } ],
+        [ { "tipe": "paragraph", "text": "$24\\text{ mm}$" } ],
+        [ { "tipe": "paragraph", "text": "$32\\text{ mm}$" } ],
+        [ { "tipe": "paragraph", "text": "$64\\text{ mm}$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Setiap kali dilipat dua, ketebalan menjadi $2$ kali lipat. Diketahui ketebalan awal $a = 1\\text{ mm}$, rasio $r = 2$, dan banyak lipatan $k = 5$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus pertumbuhan eksponensial $T_k = a \\cdot r^k$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "T_5 = 1 \\cdot 2^5 = 32\\text{ mm}" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, ketebalan tumpukan kertas setelah $5$ kali lipatan adalah **$32\\text{ mm}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah bola dijatuhkan dari ketinggian $16$ meter. Setiap kali memantul, ketinggiannya menjadi $\\dfrac{1}{2}$ dari ketinggian sebelumnya. Ketinggian bola pada pantulan ke-$3$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$2$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$4$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$6$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$8$ meter" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Tinggi awal $h_0 = 16$ meter dan rasio pantulan $r = \\dfrac{1}{2}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Tinggi pantulan ke-$n$ adalah $h_n = h_0 \\cdot r^n$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "h_3 = 16 \\cdot \\left(\\dfrac{1}{2}\\right)^3 = 16 \\cdot \\dfrac{1}{8} = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, ketinggian bola pada pantulan ke-$3$ adalah **$2$ meter**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui barisan geometri $3, 6, 12, 24, \\ldots$. Suku ke-$n$ yang bernilai $96$ adalah suku ke-..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Suku pertama $a = 3$, rasio $r = \\dfrac{6}{3} = 2$, dan $U_n = 96$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan ke rumus $U_n = a \\cdot r^{n-1}$ untuk mencari nilai $n$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "96 = 3 \\cdot 2^{n-1}" },
+        { "tipe": "formula_block", "latex": "32 = 2^{n-1} \\Rightarrow 2^5 = 2^{n-1}" },
+        { "tipe": "formula_block", "latex": "n - 1 = 5 \\Rightarrow n = 6" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, bilangan $96$ merupakan **suku ke-$6$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Rasio dari barisan geometri $4, -8, 16, -32, \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-2$" } ],
+        [ { "tipe": "paragraph", "text": "$-4$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$-\\dfrac{1}{2}$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Pada barisan geometri, rasio diperoleh dengan membagi suatu suku dengan suku sebelumnya: $r = \\dfrac{U_2}{U_1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan $U_1 = 4$ dan $U_2 = -8$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "r = \\dfrac{-8}{4} = -2" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, rasio barisan geometri tersebut adalah **$-2$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suku ke-$3$ suatu barisan geometri adalah $20$ dan rasionya $r = 2$. Nilai suku pertama ($a$) barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_3 = 20$ dan $r = 2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $U_3 = a \\cdot r^{3-1} = a \\cdot r^2$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "20 = a \\cdot 2^2 \\Rightarrow 20 = 4a" },
+        { "tipe": "formula_block", "latex": "a = \\dfrac{20}{4} = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai suku pertama barisan tersebut adalah **$5$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $2$ dan $54$ disisipkan $2$ bilangan sehingga membentuk barisan geometri. Rasio barisan geometri baru yang terbentuk adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Terdapat $U_1 = 2$, $2$ bilangan sisipan, dan $U_4 = 54$ (total $4$ suku)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan hubungan $U_4 = U_1 \\cdot r^3$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "54 = 2 \\cdot r^3 \\Rightarrow r^3 = 27" },
+        { "tipe": "formula_block", "latex": "r = \\sqrt[3]{27} = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, rasio barisan geometri baru tersebut adalah **$3$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-13-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu barisan bilangan memiliki rumus suku ke-$n$ yaitu $U_n = 2 \\cdot 3^{n-1}$. Nilai suku ke-$4$ dikurangi suku ke-$2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$36$" } ],
+        [ { "tipe": "paragraph", "text": "$42$" } ],
+        [ { "tipe": "paragraph", "text": "$45$" } ],
+        [ { "tipe": "paragraph", "text": "$48$" } ],
+        [ { "tipe": "paragraph", "text": "$54$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_n = 2 \\cdot 3^{n-1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Hitung $U_4$ dan $U_2$, lalu kurangkan keduanya." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "U_4 = 2 \\cdot 3^3 = 2 \\cdot 27 = 54" },
+        { "tipe": "formula_block", "latex": "U_2 = 2 \\cdot 3^1 = 6" },
+        { "tipe": "formula_block", "latex": "U_4 - U_2 = 54 - 6 = 48" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai $U_4 - U_2$ adalah **$48$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
