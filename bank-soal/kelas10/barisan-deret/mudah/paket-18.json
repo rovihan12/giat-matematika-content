@@ -1,0 +1,266 @@
+{
+  "id": "bs-k10-bd-m-18",
+  "nama": "Bank Soal Mudah - Paket 18",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah pertumbuhan dan penyusutan berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-18-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah penduduk sebuah desa pada awal tahun adalah $10.000$ jiwa. Jika jumlah penduduk bertambah $10\\%$ setiap tahun, maka jumlah penduduk setelah $2$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$11.000$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$12.000$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$12.100$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$12.200$ jiwa" } ],
+        [ { "tipe": "paragraph", "text": "$13.000$ jiwa" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Jumlah awal $P_0 = 10.000$, laju pertumbuhan $r = 10\\% = 0{,}1$ per tahun, dan waktu $t = 2$ tahun." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus pertumbuhan eksponensial:" },
+        { "tipe": "formula_block", "latex": "P_t = P_0(1 + r)^t" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "P_2 = 10.000(1 + 0{,}1)^2 = 10.000(1{,}21) = 12.100" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah penduduk desa tersebut setelah $2$ tahun adalah **$12.100$ jiwa**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Harga beli sebuah sepeda motor baru adalah Rp$20.000.000,00$. Setiap tahun, nilai jualnya mengalami penyusutan sebesar $10\\%$ dari harga tahun sebelumnya. Nilai jual motor setelah $2$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$16.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$16.200.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$16.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$17.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$18.000.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Nilai awal $V_0 = 20.000.000$, laju penyusutan $r = 10\\% = 0{,}1$ per tahun, dan $t = 2$ tahun." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus peluruhan/penyusutan:" },
+        { "tipe": "formula_block", "latex": "V_t = V_0(1 - r)^t" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "V_2 = 20.000.000(1 - 0{,}1)^2 = 20.000.000(0{,}9)^2" },
+        { "tipe": "formula_block", "latex": "V_2 = 20.000.000(0{,}81) = 16.200.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai jual sepeda motor setelah $2$ tahun adalah **Rp$16.200.000,00$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu zat radioaktif memiliki massa awal $80$ gram dan meluruh menjadi setengahnya setiap $4$ jam. Massa zat yang tersisa setelah $12$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$10$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$15$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$20$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$25$ gram" } ],
+        [ { "tipe": "paragraph", "text": "$40$ gram" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Massa awal $M_0 = 80$ gram, waktu paruh $4$ jam. Dalam $12$ jam terjadi peluruhan sebanyak $k = \\dfrac{12}{4} = 3$ kali." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus peluruhan $M_k = M_0 \\cdot \\left(\\dfrac{1}{2}\\right)^k$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "M_3 = 80 \\cdot \\left(\\dfrac{1}{2}\\right)^3 = 80 \\cdot \\dfrac{1}{8} = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, massa zat radioaktif yang tersisa setelah $12$ jam adalah **$10$ gram**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah laptop dibeli seharga Rp$10.000.000,00$ dan nilainya menyusut $20\\%$ setiap tahun. Besar **penyusutan** (penurunan harga) laptop pada tahun pertama saja adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$1.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$1.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$1.800.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$2.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$2.500.000,00$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Harga awal $V_0 = 10.000.000$ dan laju penyusutan $r = 20\\% = 0{,}2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Besar penyusutan tahun pertama adalah $20\\%$ dari harga awal." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "D_1 = 0{,}2 \\times 10.000.000 = 2.000.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, besar penyusutan laptop pada tahun pertama adalah **Rp$2.000.000,00$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah aplikasi edukasi memiliki $500$ pengguna aktif pada bulan pertama. Jika jumlah pengguna aktif meningkat menjadi $2$ kali lipat setiap bulan, maka jumlah pengguna pada bulan ke-$4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2.000$ pengguna" } ],
+        [ { "tipe": "paragraph", "text": "$4.000$ pengguna" } ],
+        [ { "tipe": "paragraph", "text": "$6.000$ pengguna" } ],
+        [ { "tipe": "paragraph", "text": "$8.000$ pengguna" } ],
+        [ { "tipe": "paragraph", "text": "$10.000$ pengguna" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Bulan ke-$1$ ($U_1 = 500$), rasio pertumbuhan $r = 2$, dan ditanyakan bulan ke-$4$ ($U_4$)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus suku ke-$n$ barisan geometri $U_n = U_1 \\cdot r^{n-1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "U_4 = 500 \\cdot 2^{4-1} = 500 \\cdot 2^3 = 500 \\cdot 8 = 4.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah pengguna aktif pada bulan ke-$4$ adalah **$4.000$ pengguna**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai sebuah mesin produksi menyusut $20\\%$ setiap tahun. Jika setelah $1$ tahun nilainya menjadi Rp$8.000.000,00$, maka harga beli awal mesin tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$9.600.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$9.800.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$10.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$10.200.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$10.500.000,00$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $V_1 = 8.000.000$ dan laju penyusutan $r = 20\\% = 0{,}2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $V_1 = V_0(1 - r)$ untuk mencari $V_0$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "8.000.000 = V_0(1 - 0{,}2) = 0{,}8 V_0" },
+        { "tipe": "formula_block", "latex": "V_0 = \\dfrac{8.000.000}{0{,}8} = 10.000.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, harga beli awal mesin tersebut adalah **Rp$10.000.000,00$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tinggi sebuah tanaman hias pada awal pengamatan adalah $20\\text{ cm}$. Jika tanaman tersebut tumbuh $50\\%$ setiap bulan, maka tingginya setelah $2$ bulan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$45\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$40\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$50\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$55\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$60\\text{ cm}$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Tinggi awal $h_0 = 20\\text{ cm}$, laju pertumbuhan $r = 50\\% = 0{,}5$ per bulan, dan waktu $t = 2$ bulan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $h_t = h_0(1 + r)^t$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "h_2 = 20(1 + 0{,}5)^2 = 20(1{,}5)^2 = 20(2{,}25) = 45" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, tinggi tanaman setelah $2$ bulan adalah **$45\\text{ cm}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyak sel dalam suatu kultur berkembang dari $10$ sel menjadi $40$ sel dalam waktu $2$ jam. Jika pertumbuhan terjadi secara konstan menjadi $r$ kali lipat setiap jam, nilai $r$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1{,}5$" } ],
+        [ { "tipe": "paragraph", "text": "$2{,}5$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $N_0 = 10$, $N_2 = 40$, dan $t = 2$ jam." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan hubungan $N_2 = N_0 \\cdot r^2$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "40 = 10 \\cdot r^2 \\Rightarrow r^2 = 4" },
+        { "tipe": "formula_block", "latex": "r = \\sqrt{4} = 2 \\quad (\\text{karena } r > 0)" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, faktor pengali pertumbuhan setiap jam adalah **$r = 2$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pernyataan berikut yang benar mengenai perbedaan antara **pertumbuhan** dan **penyusutan** eksponensial adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Pertumbuhan menggunakan rasio $0 < r < 1$, penyusutan $r > 1$" } ],
+        [ { "tipe": "paragraph", "text": "Pertumbuhan menggunakan faktor $(1 - r)$, penyusutan $(1 + r)$" } ],
+        [ { "tipe": "paragraph", "text": "Keduanya memiliki selisih konstan setiap periode" } ],
+        [ { "tipe": "paragraph", "text": "Pertumbuhan selalu menghasilkan nilai nol pada akhirnya" } ],
+        [ { "tipe": "paragraph", "text": "Pertumbuhan menggunakan faktor $(1 + r)$, penyusutan $(1 - r)$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Pada pertumbuhan eksponensial nilai bertambah, sedangkan pada penyusutan (peluruhan) nilai berkurang." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Bandingkan faktor pengali dari kedua rumus eksponensial tersebut." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "\\text{Pertumbuhan: } P_t = P_0(1 + r)^t, \\qquad \\text{Penyusutan: } V_t = V_0(1 - r)^t" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, pernyataan yang benar adalah **pertumbuhan menggunakan faktor $(1 + r)$, sedangkan penyusutan menggunakan $(1 - r)$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-18-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dosis obat tertentu di dalam tubuh pasien berkurang $50\\%$ setiap $3$ jam. Jika dosis awal yang masuk ke tubuh adalah $200\\text{ mg}$, maka sisa obat setelah $6$ jam adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$25\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$40\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$75\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$100\\text{ mg}$" } ],
+        [ { "tipe": "paragraph", "text": "$50\\text{ mg}$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Dosis awal $D_0 = 200\\text{ mg}$, berkurang $50\\%$ (tersisa $50\\% = 0{,}5$) setiap $3$ jam. Dalam $6$ jam terjadi $k = \\dfrac{6}{3} = 2$ kali penyusutan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $D_k = D_0(1 - 0{,}5)^k$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "D_2 = 200(0{,}5)^2 = 200(0{,}25) = 50" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, sisa obat di dalam tubuh pasien setelah $6$ jam adalah **$50\\text{ mg}$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
