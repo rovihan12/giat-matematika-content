@@ -1,0 +1,705 @@
+{
+  "id": "bs-k10-fk-sulit-15",
+  "nama": "Bank Soal Sulit - Paket 15",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SULIT",
+  "deskripsi": "Soal penalaran persamaan dan fungsi kuadrat: Ambang dua sisi dan domain terbatas, Analisis level dan jumlah perpotongan, Geometri jalur luar dan akar fisik, Manipulasi akar tanpa rumus ABC, Model lengkungan dan kelonggaran kendaraan, Optimasi pagar dengan sekat, Perbandingan dua model diskret, Perpotongan parabola dan garis, Rekonstruksi tiga titik, Simetri dan data nilai berulang.",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k10-fk-sulit-15-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diberikan parabola $y=2 x^{2} - 8 x + 2$ dan garis $y=2 x + 30$. Berapakah jarak horizontal antara dua titik potong?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$18$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan ordinat kedua grafik."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2 x^{2} - 10 x - 28=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktorkan persamaan selisih."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2 \\left(x - 7\\right) \\left(x + 2\\right)=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan absis terbesar dengan terkecil."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $9$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah bidang persegi panjang berukuran 18 m kali 11 m dikelilingi jalur dengan lebar seragam $x$ meter di seluruh sisi luar. Jika luas jalur 296 m persegi, berapa lebarnya?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ukuran luar bertambah dua kali lebar jalur pada setiap dimensi."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan luas bidang semula dari luas luar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A(x)=4 x^{2} + 58 x"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Samakan luas dengan target, kemudian pilih akar positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4 x^{2} + 58 x - 296=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $4$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Grafik fungsi kuadrat $f$ melalui $(-1,27)$, $(2,-3)$, $(5,3)$. Tentukan nilai $f(7)$ berdasarkan model tersebut."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$30$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$33$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$54$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Substitusikan ketiga titik ke bentuk $ax^2+bx+c$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan dari titik $-1$:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a - b + c=27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan dari titik $2$:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4 a + 2 b + c=-3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan dari titik $5$:"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "25 a + 5 b + c=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Eliminasi ketiga persamaan sehingga diperoleh"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=2 x^{2} - 12 x + 13"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusikan $x=7$ ke fungsi."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $27$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua rancangan menghasilkan nilai kinerja $F(x)=x^{2} + 5 x + 40$ dan $G(x)=2 x^{2} - 10 x + 76$ untuk bilangan bulat $x$ dari 0 sampai 20. Nilai lebih tinggi lebih baik. Jika G dikurangi $10$ poin (tanda negatif berarti ditambah), salah satu nilai kesamaan baru adalah $2$. Berapa nilai kesamaan lainnya?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$17$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$26$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$15$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bandingkan dengan mengurangkan fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "G(x)-F(x)=\\left(x - 12\\right) \\left(x - 3\\right)"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Nilai sama pada $x=3$ dan $x=12$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Pergeseran konstanta tidak mengubah sumbu simetri. Jumlah kedua akar tetap $15$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $13$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Penampang sebuah gerbang berbentuk parabola. Kaki kiri di $(0,0)$, kaki kanan di $(16,0)$ dan puncaknya di $(8,8)$. Semua ukuran dalam meter. Sebuah kendaraan selebar 8 m berada tepat di tengah. Berapa tinggi maksimum kendaraan agar muat?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bentuk puncak parabola dengan absis tengah $8$ dan tinggi $8$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusi kaki gerbang untuk memperoleh"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "y=- \\frac{x^{2}}{8} + 2 x"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Sudut atas kendaraan paling dekat tepi berada pada jarak seperempat lebar gerbang dari pusat."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $6$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Akar-akar persamaan $x^{2} + 5 x - 3=0$ adalah $p$ dan $q$. Tentukan nilai $(p-q)^2/(pq)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$- \\frac{34}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$- \\frac{37}{6}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$- \\frac{40}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$- \\frac{37}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$- \\frac{35}{3}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Berdasarkan hubungan akar dan koefisien,"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "p+q=-5,\\quad pq=-3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan $(p-q)^2=(p+q)^2-4pq$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi dengan hasil kali akar yang tidak nol."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $- \\frac{37}{3}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Misalkan $f(x)=- 3 x^{2} - 12 x - 1$ dan garis horizontal $y=m$. Berapa banyak bilangan bulat $m$ dari $4$ sampai $20$ yang tidak menghasilkan titik potong real?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Lengkapi kuadrat untuk mendapatkan"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=11 - 3 \\left(x + 2\\right)^{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Persamaan titik potong adalah"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "- 3 \\left(x + 2\\right)^{2}=m - 11"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tidak ada titik potong bila kuadrat jarak harus negatif. Hitung level di sisi yang tidak dapat dicapai."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $9$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Pagar sepanjang 100 m digunakan untuk kandang persegi panjang dengan 2 sekat sejajar sisi lebar. Lebar $x$ m, panjang $y$ m; seluruh sisi dan sekat dipagar. Jika lebar tidak boleh melebihi 10 m, berapakah luas terbesar?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$600$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$374$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$263$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$300$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$337$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Total pagar memberi $4x+2y=100$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "y=50 - 2 x"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Luas adalah $xy$, sehingga"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A(x)=- 2 x^{2} + 50 x"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Seluruh domain ini berada di kiri puncak, sehingga maksimum dicapai pada batas atas lebar."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $300$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi kuadrat memenuhi $f(2)=f(8)=8$ dan $f(0)=40$. Tentukan koefisien $x^2$ pada bentuk umum."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Dua absis dengan nilai sama mempunyai titik tengah sebagai sumbu simetri."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan $f(0)$ dan nilai yang sama untuk menentukan $a$ dan $k$ pada bentuk puncak."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=2 x^{2} - 20 x + 40"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Baca koefisien suku berderajat dua."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $2$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-15-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)=x^{2} - 8 x + 18$ digunakan pada domain $0\\leq x\\leq12$. Berapakah jumlah semua absis bulat yang menghasilkan salah satu dari dua nilai batas $6$ atau $18$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$18$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah ke bentuk puncak."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=\\left(x - 4\\right)^{2} + 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Batas-batas nilai dapat ditelusuri melalui kuadrat jarak dari sumbu simetri."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Absis-absis batas ialah $h-4,h-2,h+2,h+4$. Jumlahkan."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $16$."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

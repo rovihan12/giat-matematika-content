@@ -1,0 +1,693 @@
+{
+  "id": "bs-k10-fk-sulit-16",
+  "nama": "Bank Soal Sulit - Paket 16",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SULIT",
+  "deskripsi": "Soal penalaran persamaan dan fungsi kuadrat: Akar kompleks dan perubahan persamaan, Bentuk puncak dan transformasi aljabar, Geometri keliling, diagonal, dan perubahan sisi, Komposisi linear dan perubahan grafik, Laba, kapasitas, target dan perubahan biaya, Lintasan temporal dan durasi di atas ambang, Parameter koefisien utama, Rekonstruksi dari akar dan titik lain, Relasi akar dan perubahan akar bersama, Tabel nilai dan selisih kedua.",
+  "versi": "1.0.1",
+  "soal": [
+    {
+      "id": "bs-k10-fk-sulit-16-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan $3 x^{2} + 12 x + 87=0$ memiliki dua akar kompleks $z_1,z_2$, dengan $i^2=-1$. Berapakah bagian real dari $z_1^2+z_2^2$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-37$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-47$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-84$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-42$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bagi dengan koefisien utama dan lengkapi kuadrat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\left(x + 2\\right)^{2}=-25"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kedua akar adalah $-2 + 5 i$ dan $-2 - 5 i$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kuadratkan kedua akar dan jumlahkan; suku imajiner saling menghapus."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $-42$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Keluarga persamaan diberikan oleh $x^{2} \\left(m - 3\\right) + 8 x + 12=0$ dengan parameter real $m$. Jika salah satu akar adalah $2$, berapakah $m$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Koefisien adalah $a=m - 3$, $b=8$, dan $c=12$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusi akar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4 m + 16=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Selesaikan persamaan linear terhadap $m$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $-4$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi kuadrat $f$ memiliki minimum $-8$ pada $x=7$, dan $f(9)=0$. Berapakah absis titik potong grafik $y=f(x)$ dan $y=f(x-4)$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$18$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan bentuk puncak $a(x-h)^2+k$, dengan $h$ dan $k$ diketahui."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Titik tambahan berjarak 2 dari puncak sehingga diperoleh $a=2$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=2 x^{2} - 28 x + 90"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Samakan bentuk puncak keduanya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "16 x - 144=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Selesaikan persamaan linear."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $9$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Parabola memotong sumbu horizontal pada absis $-4$ dan $6$, serta melalui $(8,12)$. Jika $f$ dikurangi dengan ordinat puncaknya, berapakah absis akar kembarnya?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan bentuk faktor $f(x)=a(x-r)(x-s)$ dengan kedua akar diketahui."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusi titik ketiga untuk mencari $a$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=\\frac{x^{2}}{2} - x - 12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Setelah pergeseran tersebut, titik puncak berada di sumbu horizontal."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $1$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Parabola berpuncak di $(-1,-6)$ dan melalui $(2,\\frac{15}{2})$. Berapakah panjang ruas horizontal di antara dua titik pada garis horizontal $y=18$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bentuk puncak ialah $a \\left(x + 1\\right)^{2} - 6$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusi titik lain menghasilkan $a=\\frac{3}{2}$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=\\frac{3 x^{2}}{2} + 3 x - \\frac{9}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kuadrat jarak dari sumbu simetri sama dengan 16."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Kedua titik berjarak 4 dari sumbu simetri sehingga jaraknya 8."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $8$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persegi panjang memiliki keliling 94 cm dan panjang diagonal $37$ cm. Berapakah sisi pendeknya (cm)?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jika sisi $p,q$, maka $p+q=47$ dan $p^2+q^2=1369$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan $(p+q)^2=p^2+q^2+2pq$."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "pq=420"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Kedua sisi merupakan akar"
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^{2} - 47 x + 420=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Faktorkan persamaan, pilih akar lebih kecil."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $12$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Penjualan $x$ unit produk mempunyai harga per unit $125 - 5 x$ ribu rupiah. Biaya total adalah $15 x + 125$ ribu rupiah. Harga harus tidak negatif dan $x$ bilangan bulat tak negatif. Berapa banyak jumlah produksi bulat yang memberi laba setidaknya $400$ ribu rupiah?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Pendapatan adalah jumlah unit kali harga per unit."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan biaya total untuk memperoleh laba."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "P(x)=- 5 x^{2} + 110 x - 125"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Sumbu simetri berada di $x=11$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Setarakan laba dengan target; kedua akar berjarak 4 dari puncak."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Karena parabola terbuka ke bawah, semua integer di antara batas termasuk memenuhi."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $9$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diketahui $f(x)=x^{2} + 7 x + 10$. Tentukan nilai $m$ agar $x^2-Sx+m=0$ (dengan $S=-7$) memiliki dua akar yang selisihnya 2."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\frac{41}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\frac{45}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\frac{45}{8}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\frac{49}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\frac{47}{4}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktorkan fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\left(x + 2\\right) \\left(x + 5\\right)=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "Akar-akarnya $-5$ dan $-2$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Untuk persamaan monik, kuadrat selisih akar sama dengan diskriminan."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tetapkan diskriminan sama dengan 4."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\frac{45}{4}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Suatu pola nilai mengikuti fungsi kuadrat $f$. Tabel mencatat $f(2)=34$, $f(3)=55$, $f(4)=82$. Tentukan nilai $b-2c$ jika $f(x)=ax^2+bx+c$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-28$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-14$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Selisih kedua untuk kenaikan absis 1 adalah $6$, sehingga koefisien kuadrat sama dengan setengahnya."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Masukkan dua nilai untuk memperoleh koefisien lain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(x)=3 x^{2} + 6 x + 10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Ambil koefisien linear serta konstanta, kemudian hitung kombinasi yang diminta."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $-14$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-fk-sulit-16-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dalam sebuah percobaan, tinggi benda (m) pada waktu $t$ detik mengikuti fungsi kuadrat. Tinggi maksimum $108$ m dicapai pada $t=5$, dan tinggi awal $33$ m. Pengamatan berlangsung dari $t=0$ hingga $t=10$. Berapa waktu pertama ketika tinggi mencapai $81$ m?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan bentuk puncak dengan waktu $5$ dan tinggi $108$."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusikan tinggi awal untuk menentukan koefisien."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "H(t)=- 3 t^{2} + 30 t + 33"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Akar-akar berada 3 detik di kiri dan kanan waktu puncak; ambil yang pertama."
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $2$."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
