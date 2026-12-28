@@ -1,0 +1,267 @@
+{
+  "id": "bs-k10-bd-m-15",
+  "nama": "Bank Soal Mudah - Paket 15",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah deret geometri tak hingga berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-15-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah tak hingga dari deret geometri $12 + 6 + 3 + \\dfrac{3}{2} + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$18$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$22$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ],
+        [ { "tipe": "paragraph", "text": "$26$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui suku pertama $a = 12$ dan rasio $r = \\dfrac{6}{12} = \\dfrac{1}{2}$. Karena $-1 < r < 1$, deret ini konvergen." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus jumlah deret geometri tak hingga:" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = \\dfrac{a}{1 - r}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = \\dfrac{12}{1 - \\dfrac{1}{2}} = \\dfrac{12}{\\dfrac{1}{2}} = 24" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah tak hingga deret geometri tersebut adalah **$24$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu deret geometri tak hingga memiliki jumlah $S_{\\infty} = 20$ dan rasio $r = \\dfrac{1}{4}$. Nilai suku pertama ($a$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $S_{\\infty} = 20$ dan $r = \\dfrac{1}{4}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Ubah rumus $S_{\\infty} = \\dfrac{a}{1 - r}$ menjadi $a = S_{\\infty}(1 - r)$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "a = 20 \\left(1 - \\dfrac{1}{4}\\right) = 20 \\cdot \\dfrac{3}{4} = 15" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku pertama deret geometri tak hingga tersebut adalah **$15$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui suku pertama suatu deret geometri tak hingga adalah $a = 8$ dan jumlahnya $S_{\\infty} = 12$. Rasio ($r$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{2}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{4}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{3}{4}$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 8$ dan $S_{\\infty} = 12$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan nilai yang diketahui ke rumus $S_{\\infty} = \\dfrac{a}{1 - r}$ untuk mencari $r$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "12 = \\dfrac{8}{1 - r} \\Rightarrow 1 - r = \\dfrac{8}{12} = \\dfrac{2}{3}" },
+        { "tipe": "formula_block", "latex": "r = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, rasio deret geometri tak hingga tersebut adalah **$\\dfrac{1}{3}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah bola dijatuhkan dari ketinggian $10$ meter. Setiap kali memantul, ketinggiannya mencapai $\\dfrac{1}{2}$ dari ketinggian sebelumnya. Panjang seluruh lintasan bola sampai berhenti adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$20$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$25$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$30$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$35$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$40$ meter" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Tinggi awal $h_0 = 10$ meter dan rasio pantulan $r = \\dfrac{1}{2}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Bola bergerak turun dari $10$ m, lalu memantul naik dan turun berulang kali. Panjang total lintasan adalah:" },
+        { "tipe": "formula_block", "latex": "L = h_0 + 2 \\cdot \\dfrac{h_0 \\cdot r}{1 - r}" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "L = 10 + 2 \\cdot \\dfrac{10 \\cdot \\dfrac{1}{2}}{1 - \\dfrac{1}{2}} = 10 + 2 \\cdot \\dfrac{5}{\\dfrac{1}{2}}" },
+        { "tipe": "formula_block", "latex": "L = 10 + 2 \\cdot 10 = 10 + 20 = 30" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, panjang seluruh lintasan bola sampai berhenti adalah **$30$ meter**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Syarat agar sebuah deret geometri tak hingga memiliki jumlah yang berhingga (konvergen) adalah rasio $r$ memenuhi..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$r > 1$" } ],
+        [ { "tipe": "paragraph", "text": "$-1 < r < 1$" } ],
+        [ { "tipe": "paragraph", "text": "$r < -1$" } ],
+        [ { "tipe": "paragraph", "text": "$r \\geq 1$" } ],
+        [ { "tipe": "paragraph", "text": "$r = 1$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Deret geometri tak hingga konvergen jika suku-sukunya semakin mengecil mendekati nol seiring bertambahnya $n$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Suku ke-$n$ mendekati nol hanya apabila nilai mutlak rasio kurang dari $1$, yaitu $|r| < 1$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "|r| < 1 \\iff -1 < r < 1" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, syarat konvergensi deret geometri tak hingga adalah **$-1 < r < 1$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah ayunan berayun pertama kali sejauh $40\\text{ cm}$. Setiap ayunan berikutnya panjang lintasannya menjadi $\\dfrac{3}{5}$ dari ayunan sebelumnya. Total panjang lintasan ayunan hingga berhenti adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$80\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$90\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$100\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$110\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$120\\text{ cm}$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Panjang lintasan ayunan membentuk deret geometri tak hingga dengan $a = 40\\text{ cm}$ dan rasio $r = \\dfrac{3}{5}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_{\\infty} = \\dfrac{a}{1 - r}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = \\dfrac{40}{1 - \\dfrac{3}{5}} = \\dfrac{40}{\\dfrac{2}{5}} = 40 \\cdot \\dfrac{5}{2} = 100" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total panjang lintasan ayunan hingga berhenti adalah **$100\\text{ cm}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah tak hingga dari deret geometri $18 - 6 + 2 - \\dfrac{2}{3} + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{27}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{25}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 18$ dan rasio $r = \\dfrac{-6}{18} = -\\dfrac{1}{3}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_{\\infty} = \\dfrac{a}{1 - r}$ dengan memperhatikan tanda negatif pada $r$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = \\dfrac{18}{1 - \\left(-\\dfrac{1}{3}\\right)} = \\dfrac{18}{1 + \\dfrac{1}{3}} = \\dfrac{18}{\\dfrac{4}{3}}" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = 18 \\cdot \\dfrac{3}{4} = \\dfrac{54}{4} = \\dfrac{27}{2}" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah tak hingga deret geometri tersebut adalah **$\\dfrac{27}{2}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara deret geometri berikut, manakah yang termasuk deret tak hingga **konvergen**?" }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2 + 4 + 8 + 16 + \\ldots$" } ],
+        [ { "tipe": "paragraph", "text": "$1 + \\dfrac{2}{3} + \\dfrac{4}{9} + \\ldots$" } ],
+        [ { "tipe": "paragraph", "text": "$5 - 5 + 5 - 5 + \\ldots$" } ],
+        [ { "tipe": "paragraph", "text": "$3 + 9 + 27 + 81 + \\ldots$" } ],
+        [ { "tipe": "paragraph", "text": "$1 - 2 + 4 - 8 + \\ldots$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Deret geometri tak hingga konvergen jika $-1 < r < 1$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Periksa rasio ($r = \\dfrac{U_2}{U_1}$) dari setiap pilihan jawaban." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "paragraph", "text": "Opsi B memiliki $r = \\dfrac{2}{3}$, yang memenuhi $-1 < \\dfrac{2}{3} < 1$. Sementara opsi lainnya memiliki $r = 2, -1, 3,$ dan $-2$." },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, deret yang konvergen adalah **$1 + \\dfrac{2}{3} + \\dfrac{4}{9} + \\ldots$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Bentuk pecahan biasa paling sederhana dari bilangan desimal berulang $0{,}3333\\ldots$ menggunakan konsep deret geometri tak hingga adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{4}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{2}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{3}{10}$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Bilangan $0{,}3333\\ldots$ dapat ditulis sebagai deret $0{,}3 + 0{,}03 + 0{,}003 + \\ldots$ dengan $a = 0{,}3$ dan $r = 0{,}1$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_{\\infty} = \\dfrac{a}{1 - r}$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{\\infty} = \\dfrac{0{,}3}{1 - 0{,}1} = \\dfrac{0{,}3}{0{,}9} = \\dfrac{3}{9} = \\dfrac{1}{3}" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, bentuk pecahan biasa dari $0{,}3333\\ldots$ adalah **$\\dfrac{1}{3}$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-15-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah tak hingga suatu deret geometri adalah $30$. Jika suku pertamanya $a = 10$, maka suku keduanya ($U_2$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{10}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{15}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{20}{3}$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $S_{\\infty} = 30$ dan $a = 10$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Cari rasio $r$ dari rumus $S_{\\infty}$, lalu hitung $U_2 = a \\cdot r$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "30 = \\dfrac{10}{1 - r} \\Rightarrow 1 - r = \\dfrac{1}{3} \\Rightarrow r = \\dfrac{2}{3}" },
+        { "tipe": "formula_block", "latex": "U_2 = 10 \\cdot \\dfrac{2}{3} = \\dfrac{20}{3}" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku kedua deret geometri tak hingga tersebut adalah **$\\dfrac{20}{3}$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
