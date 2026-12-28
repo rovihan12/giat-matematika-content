@@ -1,0 +1,237 @@
+{
+  "id": "bs-k10-bd-s-13",
+  "nama": "Bank Soal Sedang - Paket 13",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang tentang barisan dan deret geometri, suku tengah, rasio negatif, dan jumlah n suku pertama",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-13-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada suatu barisan geometri dengan rasio positif, diketahui $U_2 = 12$ dan $U_6 = 192$. Nilai suku ke-$8$ ($U_8$) adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$384$" } ],
+        [ { "tipe": "paragraph", "text": "$512$" } ],
+        [ { "tipe": "paragraph", "text": "$768$" } ],
+        [ { "tipe": "paragraph", "text": "$960$" } ],
+        [ { "tipe": "paragraph", "text": "$1024$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan rasio ($r$) dari perbandingan $U_6$ dan $U_2$**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{U_6}{U_2} = r^{6 - 2} \\Rightarrow \\dfrac{192}{12} = r^4 \\Rightarrow 16 = r^4 \\Rightarrow r = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung suku ke-$8$ ($U_8$) dari $U_6$**" },
+        { "tipe": "formula_block", "latex": "U_8 = U_6 \\cdot r^2 = 192 \\cdot 2^2 = 192 \\cdot 4 = 768" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai suku ke-$8$ barisan tersebut adalah **$768$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $6$ suku pertama dari deret geometri $2 - 6 + 18 - 54 + \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-364$" } ],
+        [ { "tipe": "paragraph", "text": "$-366$" } ],
+        [ { "tipe": "paragraph", "text": "$-360$" } ],
+        [ { "tipe": "paragraph", "text": "$364$" } ],
+        [ { "tipe": "paragraph", "text": "$366$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi suku pertama ($a$) dan rasio ($r$)**" },
+        { "tipe": "formula_block", "latex": "a = 2, \\qquad r = \\dfrac{-6}{2} = -3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $S_6$ dengan rumus $S_n = \\dfrac{a(1 - r^n)}{1 - r}$**" },
+        { "tipe": "formula_block", "latex": "S_6 = \\dfrac{2\\left(1 - (-3)^6\\right)}{1 - (-3)} = \\dfrac{2(1 - 729)}{4} = \\dfrac{-728}{2} = -364" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah $6$ suku pertama deret tersebut adalah **$-364$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $(k - 1)$, $(k + 3)$, dan $(3k + 1)$ adalah tiga suku berurutan barisan geometri dengan semua suku positif, maka nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat barisan geometri $U_2^2 = U_1 \\cdot U_3$**" },
+        { "tipe": "formula_block", "latex": "(k + 3)^2 = (k - 1)(3k + 1)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jabarkan dan selesaikan persamaan kuadrat**" },
+        { "tipe": "formula_block", "latex": "k^2 + 6k + 9 = 3k^2 - 2k - 1" },
+        { "tipe": "formula_block", "latex": "2k^2 - 8k - 10 = 0 \\Rightarrow k^2 - 4k - 5 = 0" },
+        { "tipe": "formula_block", "latex": "(k - 5)(k + 1) = 0 \\Rightarrow k = 5 \\text{ atau } k = -1" },
+        { "tipe": "paragraph", "text": "Karena semua suku positif, maka $k = 5$ (untuk $k = -1$, suku pertama bernilai $-2$)." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **$5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $n$ suku pertama suatu deret geometri dinyatakan dengan $S_n = 2^{n+1} - 2$. Suku ke-$5$ ($U_5$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ],
+        [ { "tipe": "paragraph", "text": "$30$" } ],
+        [ { "tipe": "paragraph", "text": "$32$" } ],
+        [ { "tipe": "paragraph", "text": "$64$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $S_5$ dan $S_4$**" },
+        { "tipe": "formula_block", "latex": "S_5 = 2^{5+1} - 2 = 2^6 - 2 = 64 - 2 = 62" },
+        { "tipe": "formula_block", "latex": "S_4 = 2^{4+1} - 2 = 2^5 - 2 = 32 - 2 = 30" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $U_5 = S_5 - S_4$**" },
+        { "tipe": "formula_block", "latex": "U_5 = 62 - 30 = 32" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku ke-$5$ deret tersebut adalah **$32$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada suatu barisan geometri diketahui $U_1 + U_2 = 12$ dan $U_2 + U_3 = 36$. Rasio barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Faktorkan masing-masing persamaan dalam $a$ dan $r$**" },
+        { "tipe": "formula_block", "latex": "U_1 + U_2 = a(1 + r) = 12" },
+        { "tipe": "formula_block", "latex": "U_2 + U_3 = ar(1 + r) = 36" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Bagi persamaan kedua dengan persamaan pertama**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{ar(1 + r)}{a(1 + r)} = \\dfrac{36}{12} \\Rightarrow r = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, rasio barisan geometri tersebut adalah **$3$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $5$ suku pertama suatu deret geometri dengan rasio $r = 2$ adalah $155$. Suku ke-$3$ ($U_3$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$25$" } ],
+        [ { "tipe": "paragraph", "text": "$40$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan suku pertama ($a$) dari $S_5 = 155$**" },
+        { "tipe": "formula_block", "latex": "155 = \\dfrac{a(2^5 - 1)}{2 - 1} = 31a \\Rightarrow a = \\dfrac{155}{31} = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung suku ke-$3$ ($U_3$)**" },
+        { "tipe": "formula_block", "latex": "U_3 = a \\cdot r^2 = 5 \\cdot 2^2 = 5 \\cdot 4 = 20" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku ke-$3$ deret tersebut adalah **$20$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Hasil kali $5$ suku pertama dari suatu barisan geometri yang suku tengahnya ($U_3$) bernilai $2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$32$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ],
+        [ { "tipe": "paragraph", "text": "$48$" } ],
+        [ { "tipe": "paragraph", "text": "$64$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat simetri hasil kali barisan geometri**" },
+        { "tipe": "paragraph", "text": "Diketahui $U_1 \\cdot U_5 = U_3^2$ dan $U_2 \\cdot U_4 = U_3^2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kalikan kelima suku**" },
+        { "tipe": "formula_block", "latex": "U_1 \\cdot U_2 \\cdot U_3 \\cdot U_4 \\cdot U_5 = (U_3^2)(U_3^2)(U_3) = U_3^5" },
+        { "tipe": "formula_block", "latex": "U_3^5 = 2^5 = 32" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil kali $5$ suku pertama barisan tersebut adalah **$32$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Seutas tali dipotong menjadi $5$ bagian dengan panjang membentuk barisan geometri. Jika potongan terpendek $4\\text{ cm}$ dan potongan terpanjang $64\\text{ cm}$, maka panjang tali semula adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$116\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$120\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$128\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$124\\text{ cm}$" } ],
+        [ { "tipe": "paragraph", "text": "$132\\text{ cm}$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan rasio ($r$) dari $U_1 = 4$ dan $U_5 = 64$**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{U_5}{U_1} = r^4 \\Rightarrow \\dfrac{64}{4} = r^4 \\Rightarrow 16 = r^4 \\Rightarrow r = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung panjang tali semula ($S_5$)**" },
+        { "tipe": "formula_block", "latex": "S_5 = \\dfrac{4(2^5 - 1)}{2 - 1} = 4(32 - 1) = 4 \\cdot 31 = 124\\text{ cm}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, panjang tali semula adalah **$124\\text{ cm}$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu deret geometri memiliki suku pertama $a = 5$ dan rasio $r = 3$. Jika jumlah $n$ suku pertamanya $S_n = 605$, maka nilai $n$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $a = 5$, $r = 3$, dan $S_n = 605$ ke rumus $S_n$**" },
+        { "tipe": "formula_block", "latex": "605 = \\dfrac{5(3^n - 1)}{3 - 1} = \\dfrac{5(3^n - 1)}{2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $n$**" },
+        { "tipe": "formula_block", "latex": "3^n - 1 = \\dfrac{605 \\cdot 2}{5} = 242 \\Rightarrow 3^n = 243 = 3^5 \\Rightarrow n = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $n$ adalah **$5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-13-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah suku ke-$2$ dan ke-$3$ barisan geometri adalah $12$, sedangkan rasio barisan tersebut adalah $3$. Suku pertama barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$\\dfrac{1}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{2}{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\dfrac{3}{2}$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$1$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan $U_2 + U_3 = 12$ dalam $a$ dan $r$**" },
+        { "tipe": "formula_block", "latex": "ar + ar^2 = 12" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $r = 3$ untuk mencari $a$**" },
+        { "tipe": "formula_block", "latex": "a(3) + a(9) = 12 \\Rightarrow 12a = 12 \\Rightarrow a = 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku pertama barisan tersebut adalah **$1$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
