@@ -1,0 +1,230 @@
+{
+  "id": "bs-k10-fk-s-12",
+  "nama": "Bank Soal Sedang - Paket 12",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang lanjutan tentang aplikasi fungsi kuadrat, optimasi luas, gerak vertikal, dan keuntungan/biaya produksi",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-s-12-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah roket mainan diluncurkan dengan ketinggian $h(t) = -5t^2 + 40t + 5$ meter. Tinggi maksimum yang dicapai roket adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$75$ m" } ],
+        [ { "tipe": "paragraph", "text": "$80$ m" } ],
+        [ { "tipe": "paragraph", "text": "$85$ m" } ],
+        [ { "tipe": "paragraph", "text": "$90$ m" } ],
+        [ { "tipe": "paragraph", "text": "$95$ m" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari waktu mencapai puncak ($t_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "t_p = -\\dfrac{40}{2(-5)} = 4 \\text{ detik}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $t = 4$ ke $h(t)$**" },
+        { "tipe": "formula_block", "latex": "h_{\\max} = -5(4)^2 + 40(4) + 5 = -80 + 160 + 5 = 85 \\text{ m}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, tinggi maksimum roket tersebut adalah **$85$ m**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dua bilangan real memiliki selisih $12$. Hasil kali minimum kedua bilangan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-24$" } ],
+        [ { "tipe": "paragraph", "text": "$-36$" } ],
+        [ { "tipe": "paragraph", "text": "$-12$" } ],
+        [ { "tipe": "paragraph", "text": "$36$" } ],
+        [ { "tipe": "paragraph", "text": "$-48$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Misalkan kedua bilangan adalah $x$ dan $x - 12$**" },
+        { "tipe": "formula_block", "latex": "P(x) = x(x - 12) = x^2 - 12x" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari nilai minimumnya**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-12}{2(1)} = 6 \\Rightarrow P_{\\min} = 6(6 - 12) = -36" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, hasil kali minimum kedua bilangan adalah **$-36$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Biaya produksi $x$ unit barang dinyatakan oleh $B(x) = 2x^2 - 24x + 100$ (dalam ribu rupiah). Biaya produksi minimum adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$28$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$24$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$30$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$32$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$36$ ribu rupiah" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah unit optimal ($x_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-24}{2(2)} = 6" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $x = 6$ ke $B(x)$**" },
+        { "tipe": "formula_block", "latex": "B_{\\min} = 2(6)^2 - 24(6) + 100 = 72 - 144 + 100 = 28" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, biaya produksi minimum adalah **$28$ ribu rupiah**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pak Budi memiliki pagar sepanjang $48$ m untuk memagari kebun persegi panjang yang salah satu sisinya menempel pada tembok (tidak perlu dipagar). Luas maksimum kebun tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$144\\text{ m}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$216\\text{ m}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$256\\text{ m}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$288\\text{ m}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$324\\text{ m}^2$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan panjang $p$ dalam lebar $l$**" },
+        { "tipe": "formula_block", "latex": "p + 2l = 48 \\Rightarrow p = 48 - 2l" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Susun fungsi luas dan cari nilai maksimumnya**" },
+        { "tipe": "formula_block", "latex": "L(l) = l(48 - 2l) = -2l^2 + 48l" },
+        { "tipe": "formula_block", "latex": "l_p = -\\dfrac{48}{2(-2)} = 12 \\Rightarrow L_{\\max} = 12(48 - 24) = 288\\text{ m}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas maksimum kebun tersebut adalah **$288\\text{ m}^2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tinggi sebuah bola pada waktu $t$ detik adalah $h(t) = -5t^2 + 25t$ meter. Waktu yang diperlukan agar bola kembali menyentuh tanah adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2{,}5$ detik" } ],
+        [ { "tipe": "paragraph", "text": "$5$ detik" } ],
+        [ { "tipe": "paragraph", "text": "$4$ detik" } ],
+        [ { "tipe": "paragraph", "text": "$6$ detik" } ],
+        [ { "tipe": "paragraph", "text": "$10$ detik" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Set $h(t) = 0$ dan faktorkan**" },
+        { "tipe": "formula_block", "latex": "-5t^2 + 25t = 0 \\Rightarrow -5t(t - 5) = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Pilih $t > 0$**" },
+        { "tipe": "formula_block", "latex": "t = 0 \\text{ (awal)} \\text{ atau } t = 5 \\text{ detik}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, bola kembali menyentuh tanah pada **$5$ detik**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Keuntungan harian suatu usaha dinyatakan oleh $P(x) = -2x^2 + 40x - 120$ (dalam ribu rupiah). Banyak unit $x$ agar keuntungan maksimum adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$5$ unit" } ],
+        [ { "tipe": "paragraph", "text": "$8$ unit" } ],
+        [ { "tipe": "paragraph", "text": "$10$ unit" } ],
+        [ { "tipe": "paragraph", "text": "$15$ unit" } ],
+        [ { "tipe": "paragraph", "text": "$20$ unit" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus absis puncak ($x_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{40}{2(-2)} = 10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, keuntungan maksimum tercapai saat terjual **$10$ unit**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah persegi panjang memiliki ukuran $(x + 2)$ cm dan $(10 - x)$ cm. Luas maksimum persegi panjang tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$36\\text{ cm}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$32\\text{ cm}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$28\\text{ cm}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$40\\text{ cm}^2$" } ],
+        [ { "tipe": "paragraph", "text": "$42\\text{ cm}^2$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Susun fungsi luas $L(x)$**" },
+        { "tipe": "formula_block", "latex": "L(x) = (x + 2)(10 - x) = -x^2 + 8x + 20" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari absis puncak dan substitusi ke $L(x)$**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{8}{2(-1)} = 4 \\Rightarrow L(4) = (4 + 2)(10 - 4) = 6 \\times 6 = 36\\text{ cm}^2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas maksimumnya adalah **$36\\text{ cm}^2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Keliling suatu persegi panjang adalah $36$ cm. Jika luasnya $80\\text{ cm}^2$, maka selisih panjang dan lebarnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1$ cm" } ],
+        [ { "tipe": "paragraph", "text": "$3$ cm" } ],
+        [ { "tipe": "paragraph", "text": "$4$ cm" } ],
+        [ { "tipe": "paragraph", "text": "$2$ cm" } ],
+        [ { "tipe": "paragraph", "text": "$6$ cm" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Dari keliling $2(p + l) = 36$, diperoleh $p + l = 18$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $l = 18 - p$ ke luas $p \\cdot l = 80$**" },
+        { "tipe": "formula_block", "latex": "p(18 - p) = 80 \\Rightarrow p^2 - 18p + 80 = 0 \\Rightarrow (p - 10)(p - 8) = 0" },
+        { "tipe": "paragraph", "text": "Didapat $p = 10$ cm dan $l = 8$ cm, sehingga selisihnya $10 - 8 = 2$ cm." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, selisih panjang dan lebarnya adalah **$2$ cm**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah dua bilangan adalah $16$. Jika jumlah kuadrat kedua bilangan tersebut minimum, maka nilai minimumnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$64$" } ],
+        [ { "tipe": "paragraph", "text": "$96$" } ],
+        [ { "tipe": "paragraph", "text": "$100$" } ],
+        [ { "tipe": "paragraph", "text": "$120$" } ],
+        [ { "tipe": "paragraph", "text": "$128$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Misalkan bilangan tersebut $x$ dan $16 - x$, lalu susun fungsi $S(x)$**" },
+        { "tipe": "formula_block", "latex": "S(x) = x^2 + (16 - x)^2 = 2x^2 - 32x + 256" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari absis puncak dan nilai minimumnya**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-32}{2(2)} = 8 \\Rightarrow S(8) = 8^2 + 8^2 = 128" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai minimum jumlah kuadratnya adalah **$128$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-12-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pendapatan dari penjualan $x$ unit barang dinyatakan oleh $R(x) = 60x - 3x^2$ (dalam ribu rupiah). Pendapatan maksimum yang dapat diperoleh adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$250$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$270$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$280$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$290$ ribu rupiah" } ],
+        [ { "tipe": "paragraph", "text": "$300$ ribu rupiah" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung jumlah unit optimal ($x_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{60}{2(-3)} = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $x = 10$ ke $R(x)$**" },
+        { "tipe": "formula_block", "latex": "R(10) = 60(10) - 3(10)^2 = 600 - 300 = 300" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, pendapatan maksimum adalah **$300$ ribu rupiah**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
