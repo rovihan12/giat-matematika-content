@@ -1,0 +1,234 @@
+{
+  "id": "bs-k10-fk-s-11",
+  "nama": "Bank Soal Sedang - Paket 11",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang lanjutan tentang titik potong, titik puncak, sumbu simetri, dan menentukan persamaan fungsi kuadrat dari grafik",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-s-11-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $y = 2x^2 - 5x - 3$ memotong sumbu-$x$ di titik..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$(-\\dfrac{1}{2}, 0)$ dan $(-3, 0)$" } ],
+        [ { "tipe": "paragraph", "text": "$(\\dfrac{1}{2}, 0)$ dan $(-3, 0)$" } ],
+        [ { "tipe": "paragraph", "text": "$(-\\dfrac{1}{2}, 0)$ dan $(3, 0)$" } ],
+        [ { "tipe": "paragraph", "text": "$(\\dfrac{1}{2}, 0)$ dan $(3, 0)$" } ],
+        [ { "tipe": "paragraph", "text": "$(-1, 0)$ dan $(\\dfrac{3}{2}, 0)$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Faktorkan persamaan $2x^2 - 5x - 3 = 0$**" },
+        { "tipe": "formula_block", "latex": "(2x + 1)(x - 3) = 0 \\Rightarrow x = -\\dfrac{1}{2} \\text{ atau } x = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, grafik memotong sumbu-$x$ di titik **$(-\\dfrac{1}{2}, 0)$ dan $(3, 0)$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik puncak grafik $y = -2x^2 + 12x - 13$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$(-3, 5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(3, 5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(3, -5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(6, 5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(3, 13)$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung absis titik puncak ($x_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{12}{2(-2)} = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $x = 3$ ke fungsi**" },
+        { "tipe": "formula_block", "latex": "y_p = -2(3)^2 + 12(3) - 13 = -18 + 36 - 13 = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, titik puncak grafik tersebut adalah **$(3, 5)$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika grafik $y = ax^2 + bx + c$ melalui titik $(0, 5)$, $(1, 4)$, dan $(2, 7)$, maka nilai $a + b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-1$" } ],
+        [ { "tipe": "paragraph", "text": "$0$" } ],
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan titik $(0, 5)$ ke fungsi**" },
+        { "tipe": "formula_block", "latex": "5 = a(0)^2 + b(0) + c \\Rightarrow c = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan titik $(1, 4)$ ke fungsi**" },
+        { "tipe": "formula_block", "latex": "a(1)^2 + b(1) + 5 = 4 \\Rightarrow a + b = -1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $a + b$ adalah **$-1$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan fungsi kuadrat yang memiliki titik puncak $(2, -3)$ dan melalui titik $(0, 5)$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$y = x^2 - 4x + 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = 2x^2 + 8x + 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = 2x^2 - 4x + 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = 2x^2 - 8x + 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = -2x^2 + 8x + 5$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan bentuk puncak $y = a(x - x_p)^2 + y_p$**" },
+        { "tipe": "formula_block", "latex": "y = a(x - 2)^2 - 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan titik $(0, 5)$ untuk mencari $a$**" },
+        { "tipe": "formula_block", "latex": "5 = a(0 - 2)^2 - 3 \\Rightarrow 4a = 8 \\Rightarrow a = 2" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Uraikan ke bentuk umum**" },
+        { "tipe": "formula_block", "latex": "y = 2(x^2 - 4x + 4) - 3 = 2x^2 - 8x + 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaannya adalah **$y = 2x^2 - 8x + 5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Fungsi kuadrat yang memotong sumbu-$x$ di $(-1, 0)$ dan $(5, 0)$ serta melalui $(0, -5)$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$y = x^2 + 4x - 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = x^2 - 4x - 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = -x^2 + 4x - 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = x^2 - 4x + 5$" } ],
+        [ { "tipe": "paragraph", "text": "$y = 2x^2 - 8x - 5$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan bentuk faktor $y = a(x - x_1)(x - x_2)$**" },
+        { "tipe": "formula_block", "latex": "y = a(x + 1)(x - 5)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan titik $(0, -5)$**" },
+        { "tipe": "formula_block", "latex": "-5 = a(1)(-5) \\Rightarrow -5a = -5 \\Rightarrow a = 1" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Uraikan ke bentuk umum**" },
+        { "tipe": "formula_block", "latex": "y = (x + 1)(x - 5) = x^2 - 4x - 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaannya adalah **$y = x^2 - 4x - 5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika sumbu simetri grafik $y = 3x^2 + bx - 4$ adalah $x = -2$, maka nilai $b$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-12$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$-6$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus sumbu simetri $x_p = -\\dfrac{b}{2a}$**" },
+        { "tipe": "formula_block", "latex": "-\\dfrac{b}{2(3)} = -2 \\Rightarrow -\\dfrac{b}{6} = -2 \\Rightarrow b = 12" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $b$ adalah **$12$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik $y = x^2 - 6x + k$ memiliki nilai minimum $2$. Nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari absis titik puncak ($x_p = -\\dfrac{b}{2a}$)**" },
+        { "tipe": "formula_block", "latex": "x_p = -\\dfrac{-6}{2(1)} = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $(3, 2)$ ke persamaan fungsi**" },
+        { "tipe": "formula_block", "latex": "2 = 3^2 - 6(3) + k \\Rightarrow 2 = 9 - 18 + k \\Rightarrow k = 11" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **$11$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Grafik fungsi $y = -x^2 + 4x + 5$ memotong sumbu-$x$ dan sumbu-$y$. Luas segitiga yang terbentuk oleh ketiga titik potong tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$10$ satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "$12$ satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "$20$ satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "$15$ satuan luas" } ],
+        [ { "tipe": "paragraph", "text": "$30$ satuan luas" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan titik potong sumbu-$x$ ($y = 0$)**" },
+        { "tipe": "formula_block", "latex": "-x^2 + 4x + 5 = 0 \\Rightarrow x^2 - 4x - 5 = 0 \\Rightarrow (x + 1)(x - 5) = 0" },
+        { "tipe": "paragraph", "text": "Didapat titik $(-1, 0)$ dan $(5, 0)$, sehingga panjang alas segitiga $= 5 - (-1) = 6$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan titik potong sumbu-$y$ ($x = 0$) dan hitung luas**" },
+        { "tipe": "formula_block", "latex": "y = 5 \\Rightarrow \\text{tinggi} = 5, \\qquad L = \\dfrac{1}{2} \\times 6 \\times 5 = 15" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, luas segitiga tersebut adalah **$15$ satuan luas**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jarak antara kedua titik potong grafik $y = x^2 - 2x - 15$ dengan sumbu-$x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari titik potong sumbu-$x$ ($y = 0$)**" },
+        { "tipe": "formula_block", "latex": "x^2 - 2x - 15 = 0 \\Rightarrow (x + 3)(x - 5) = 0 \\Rightarrow x = -3 \\text{ atau } x = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jarak kedua titik**" },
+        { "tipe": "formula_block", "latex": "|5 - (-3)| = 8" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jarak kedua titik potong tersebut adalah **$8$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-11-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika grafik $y = ax^2 + bx + c$ melalui $(0, 2)$, $(1, 6)$, dan $(-1, 2)$, maka nilai $c$ dan $a$ berturut-turut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$ dan $1$" } ],
+        [ { "tipe": "paragraph", "text": "$1$ dan $2$" } ],
+        [ { "tipe": "paragraph", "text": "$2$ dan $3$" } ],
+        [ { "tipe": "paragraph", "text": "$2$ dan $-2$" } ],
+        [ { "tipe": "paragraph", "text": "$2$ dan $2$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Dari titik $(0, 2)$, diperoleh $c = 2$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $(1, 6)$ dan $(-1, 2)$**" },
+        { "tipe": "formula_block", "latex": "a + b + 2 = 6 \\Rightarrow a + b = 4" },
+        { "tipe": "formula_block", "latex": "a - b + 2 = 2 \\Rightarrow a - b = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Jumlahkan kedua persamaan**" },
+        { "tipe": "formula_block", "latex": "2a = 4 \\Rightarrow a = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $c$ dan $a$ berturut-turut adalah **$2$ dan $2$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
