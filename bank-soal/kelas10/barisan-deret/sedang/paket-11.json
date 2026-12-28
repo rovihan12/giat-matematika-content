@@ -1,0 +1,232 @@
+{
+  "id": "bs-k10-bd-s-11",
+  "nama": "Bank Soal Sedang - Paket 11",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang tentang sisipan, suku tengah, dan variasi aljabar barisan aritmetika serta geometri",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-11-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui tiga bilangan $(2x - 1)$, $(3x + 2)$, dan $(5x - 3)$ membentuk barisan aritmetika. Nilai $x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat barisan aritmetika $2U_2 = U_1 + U_3$**" },
+        { "tipe": "formula_block", "latex": "2(3x + 2) = (2x - 1) + (5x - 3)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan persamaan linear untuk mencari $x$**" },
+        { "tipe": "formula_block", "latex": "6x + 4 = 7x - 4 \\Rightarrow x = 8" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x$ adalah **$8$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $6$ dan $38$ disisipkan $7$ bilangan sehingga membentuk barisan aritmetika. Suku ke-$5$ dari barisan baru tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$18$" } ],
+        [ { "tipe": "paragraph", "text": "$22$" } ],
+        [ { "tipe": "paragraph", "text": "$26$" } ],
+        [ { "tipe": "paragraph", "text": "$30$" } ],
+        [ { "tipe": "paragraph", "text": "$34$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung beda barisan baru dengan rumus $b' = \\dfrac{y - x}{k + 1}$**" },
+        { "tipe": "formula_block", "latex": "b' = \\dfrac{38 - 6}{7 + 1} = \\dfrac{32}{8} = 4" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung suku ke-$5$ ($U_5$) dengan $a = 6$ dan $b' = 4$**" },
+        { "tipe": "formula_block", "latex": "U_5 = 6 + (5 - 1) \\cdot 4 = 6 + 16 = 22" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku ke-$5$ barisan baru tersebut adalah **$22$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $3$ dan $48$ disisipkan $3$ bilangan sehingga membentuk barisan geometri dengan rasio positif. Rasio barisan baru tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus rasio sisipan geometri $r' = \\sqrt[k+1]{\\dfrac{y}{x}}$**" },
+        { "tipe": "paragraph", "text": "Diketahui $x = 3$, $y = 48$, dan banyak sisipan $k = 3$." },
+        { "tipe": "formula_block", "latex": "r' = \\sqrt[3+1]{\\dfrac{48}{3}} = \\sqrt[4]{16} = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, rasio barisan geometri baru tersebut adalah **$2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suku tengah dari suatu barisan aritmetika adalah $25$. Jika suku terakhirnya adalah $43$ dan banyaknya suku adalah $11$, maka beda barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3{,}2$" } ],
+        [ { "tipe": "paragraph", "text": "$3{,}4$" } ],
+        [ { "tipe": "paragraph", "text": "$3{,}5$" } ],
+        [ { "tipe": "paragraph", "text": "$3{,}6$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari suku pertama ($a$) dari rumus suku tengah $U_t = \\dfrac{a + U_n}{2}$**" },
+        { "tipe": "formula_block", "latex": "25 = \\dfrac{a + 43}{2} \\Rightarrow 50 = a + 43 \\Rightarrow a = 7" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung beda ($b$) dari $U_{11} = a + 10b$**" },
+        { "tipe": "formula_block", "latex": "43 = 7 + 10b \\Rightarrow 10b = 36 \\Rightarrow b = 3{,}6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, beda barisan aritmetika tersebut adalah **$3{,}6$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga bilangan positif $(x - 2)$, $(x + 1)$, dan $(x + 7)$ membentuk barisan geometri. Nilai $x$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat barisan geometri $U_2^2 = U_1 \\cdot U_3$**" },
+        { "tipe": "formula_block", "latex": "(x + 1)^2 = (x - 2)(x + 7)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jabarkan kedua ruas dan selesaikan untuk $x$**" },
+        { "tipe": "formula_block", "latex": "x^2 + 2x + 1 = x^2 + 5x - 14 \\Rightarrow 3x = 15 \\Rightarrow x = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $x$ adalah **$5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suku tengah dari barisan geometri adalah $12$ dan suku pertamanya adalah $3$. Jika banyaknya suku adalah $7$, maka suku terakhirnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$36$" } ],
+        [ { "tipe": "paragraph", "text": "$42$" } ],
+        [ { "tipe": "paragraph", "text": "$48$" } ],
+        [ { "tipe": "paragraph", "text": "$54$" } ],
+        [ { "tipe": "paragraph", "text": "$64$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus suku tengah barisan geometri $U_t^2 = U_1 \\cdot U_n$**" },
+        { "tipe": "formula_block", "latex": "12^2 = 3 \\cdot U_7 \\Rightarrow 144 = 3 \\cdot U_7" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $U_7$**" },
+        { "tipe": "formula_block", "latex": "U_7 = \\dfrac{144}{3} = 48" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku terakhir barisan tersebut adalah **$48$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika suku ke-$n$ suatu barisan aritmetika dinyatakan dengan $U_n = 7 - 3n$, maka jumlah suku ke-$4$ dan suku ke-$8$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-22$" } ],
+        [ { "tipe": "paragraph", "text": "$-20$" } ],
+        [ { "tipe": "paragraph", "text": "$-18$" } ],
+        [ { "tipe": "paragraph", "text": "$-16$" } ],
+        [ { "tipe": "paragraph", "text": "$-14$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung nilai $U_4$ dan $U_8$**" },
+        { "tipe": "formula_block", "latex": "U_4 = 7 - 3(4) = 7 - 12 = -5" },
+        { "tipe": "formula_block", "latex": "U_8 = 7 - 3(8) = 7 - 24 = -17" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Jumlahkan kedua suku**" },
+        { "tipe": "formula_block", "latex": "U_4 + U_8 = -5 + (-17) = -22" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah suku ke-$4$ dan suku ke-$8$ adalah **$-22$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Di antara bilangan $1$ dan $65$ disisipkan beberapa bilangan sehingga membentuk barisan aritmetika dengan beda $8$. Banyaknya bilangan yang disisipkan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $x = 1$, $y = 65$, dan $b' = 8$ ke rumus $b' = \\dfrac{y - x}{k + 1}$**" },
+        { "tipe": "formula_block", "latex": "8 = \\dfrac{65 - 1}{k + 1} = \\dfrac{64}{k + 1}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $k$**" },
+        { "tipe": "formula_block", "latex": "k + 1 = \\dfrac{64}{8} = 8 \\Rightarrow k = 7" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyaknya bilangan yang disisipkan adalah **$7$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $5$ suku pertama suatu barisan aritmetika adalah $60$, dan bedanya adalah $4$. Suku pertama barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $S_5 = 60$, $n = 5$, dan $b = 4$ ke rumus $S_n$**" },
+        { "tipe": "formula_block", "latex": "60 = \\dfrac{5}{2}\\left(2a + (5 - 1) \\cdot 4\\right) = \\dfrac{5}{2}(2a + 16)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $a$**" },
+        { "tipe": "formula_block", "latex": "24 = 2a + 16 \\Rightarrow 2a = 8 \\Rightarrow a = 4" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku pertama barisan tersebut adalah **$4$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-11-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Rumus suku ke-$n$ dari barisan bilangan $3, 7, 13, 21, \\ldots$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$U_n = n^2 + 2$" } ],
+        [ { "tipe": "paragraph", "text": "$U_n = n^2 + 2n$" } ],
+        [ { "tipe": "paragraph", "text": "$U_n = 2n^2 + 1$" } ],
+        [ { "tipe": "paragraph", "text": "$U_n = n^2 + n - 1$" } ],
+        [ { "tipe": "paragraph", "text": "$U_n = n^2 + n + 1$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Analisis pola selisih bertingkat**" },
+        { "tipe": "paragraph", "text": "Barisan: $3, 7, 13, 21$. Selisih tingkat 1: $4, 6, 8$. Selisih tingkat 2: $2$ (tetap), sehingga berbentuk $U_n = an^2 + bn + c$ dengan $2a = 2 \\Rightarrow a = 1$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan $b$ dan $c$ dari $U_1 = 3$ dan $U_2 = 7$**" },
+        { "tipe": "formula_block", "latex": "1 + b + c = 3 \\Rightarrow b + c = 2" },
+        { "tipe": "formula_block", "latex": "4 + 2b + c = 7 \\Rightarrow 2b + c = 3 \\Rightarrow b = 1, \\; c = 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, rumus suku ke-$n$ barisan tersebut adalah **$U_n = n^2 + n + 1$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
