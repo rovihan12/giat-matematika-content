@@ -1,0 +1,230 @@
+{
+  "id": "bs-k10-fk-s-15",
+  "nama": "Bank Soal Sedang - Paket 15",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang lanjutan tentang diskriminan, jenis akar, serta kedudukan garis lurus terhadap parabola",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-s-15-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar persamaan $2x^2 - 8x + k = 0$ memiliki akar-akar real yang berbeda, batas nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$k > 8$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\leq 8$" } ],
+        [ { "tipe": "paragraph", "text": "$k < 8$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\geq 8$" } ],
+        [ { "tipe": "paragraph", "text": "$k = 8$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat dua akar real berbeda yaitu $D > 0$**" },
+        { "tipe": "formula_block", "latex": "D = (-8)^2 - 4(2)(k) > 0 \\Rightarrow 64 - 8k > 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "-8k > -64 \\Rightarrow k < 8" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, batas nilai $k$ adalah **$k < 8$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai $m$ yang menyebabkan parabola $y = x^2 - (m + 1)x + 9$ menyinggung sumbu-$x$ dan $m > 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat menyinggung sumbu-$x$ ($D = 0$)**" },
+        { "tipe": "formula_block", "latex": "(m + 1)^2 - 4(1)(9) = 0 \\Rightarrow (m + 1)^2 = 36" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Ambil nilai $m$ positif**" },
+        { "tipe": "formula_block", "latex": "m + 1 = 6 \\Rightarrow m = 5" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $m$ yang memenuhi adalah **$5$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai $c$ agar garis $y = 2x + c$ menyinggung parabola $y = x^2 - 4x + 7$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-2$" } ],
+        [ { "tipe": "paragraph", "text": "$-1$" } ],
+        [ { "tipe": "paragraph", "text": "$0$" } ],
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Samakan kedua persamaan**" },
+        { "tipe": "formula_block", "latex": "x^2 - 4x + 7 = 2x + c \\Rightarrow x^2 - 6x + (7 - c) = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan syarat bersinggungan ($D = 0$)**" },
+        { "tipe": "formula_block", "latex": "(-6)^2 - 4(1)(7 - c) = 0 \\Rightarrow 36 - 28 + 4c = 0 \\Rightarrow 4c = -8 \\Rightarrow c = -2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $c$ adalah **$-2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Titik potong antara garis $y = x + 2$ dan parabola $y = x^2 - x - 6$ memiliki jumlah absis sebesar..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$-2$" } ],
+        [ { "tipe": "paragraph", "text": "$-1$" } ],
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan garis ke parabola**" },
+        { "tipe": "formula_block", "latex": "x^2 - x - 6 = x + 2 \\Rightarrow x^2 - 2x - 8 = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan rumus jumlah akar $x_1 + x_2 = -\\dfrac{b}{a}$**" },
+        { "tipe": "formula_block", "latex": "x_1 + x_2 = -\\dfrac{-2}{1} = 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah absis titik potongnya adalah **$2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Kedudukan garis $y = 3x - 1$ terhadap parabola $y = x^2 + x + 2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Menyinggung di satu titik" } ],
+        [ { "tipe": "paragraph", "text": "Tidak memotong maupun menyinggung" } ],
+        [ { "tipe": "paragraph", "text": "Memotong di dua titik berbeda" } ],
+        [ { "tipe": "paragraph", "text": "Berimpit" } ],
+        [ { "tipe": "paragraph", "text": "Sejajar" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Bentuk persamaan gabungan**" },
+        { "tipe": "formula_block", "latex": "x^2 + x + 2 = 3x - 1 \\Rightarrow x^2 - 2x + 3 = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung diskriminan $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-2)^2 - 4(1)(3) = 4 - 12 = -8 < 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Karena $D < 0$, garis **tidak memotong maupun menyinggung** parabola." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Salah satu titik potong garis $y = 2x + 1$ dan parabola $y = x^2 + 1$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$(1, 2)$" } ],
+        [ { "tipe": "paragraph", "text": "$(2, 4)$" } ],
+        [ { "tipe": "paragraph", "text": "$(2, 5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(-2, 5)$" } ],
+        [ { "tipe": "paragraph", "text": "$(1, 3)$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Samakan kedua persamaan**" },
+        { "tipe": "formula_block", "latex": "x^2 + 1 = 2x + 1 \\Rightarrow x^2 - 2x = 0 \\Rightarrow x(x - 2) = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Substitusikan $x = 2$ ke $y = 2x + 1$**" },
+        { "tipe": "formula_block", "latex": "y = 2(2) + 1 = 5 \\Rightarrow (2, 5)" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, salah satu titik potongnya adalah **$(2, 5)$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan $kx^2 + 6x + 3 = 0$ memiliki dua akar real yang sama (kembar). Nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat akar kembar ($D = 0$)**" },
+        { "tipe": "formula_block", "latex": "D = 6^2 - 4(k)(3) = 0 \\Rightarrow 36 - 12k = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $k$**" },
+        { "tipe": "formula_block", "latex": "12k = 36 \\Rightarrow k = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **$3$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Agar garis $y = x + k$ memotong parabola $y = x^2 - 3x + 5$ di dua titik berbeda, batas nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$k < 1$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\leq 1$" } ],
+        [ { "tipe": "paragraph", "text": "$k \\geq 1$" } ],
+        [ { "tipe": "paragraph", "text": "$k > 1$" } ],
+        [ { "tipe": "paragraph", "text": "$k = 1$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Samakan kedua persamaan**" },
+        { "tipe": "formula_block", "latex": "x^2 - 3x + 5 = x + k \\Rightarrow x^2 - 4x + (5 - k) = 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan syarat memotong di dua titik berbeda ($D > 0$)**" },
+        { "tipe": "formula_block", "latex": "(-4)^2 - 4(1)(5 - k) > 0 \\Rightarrow 16 - 20 + 4k > 0 \\Rightarrow 4k > 4 \\Rightarrow k > 1" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, batas nilai $k$ adalah **$k > 1$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika parabola $y = 2x^2 - 4x + p$ memotong sumbu-$x$ di dua titik berbeda, maka nilai $p$ harus memenuhi..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$p > 2$" } ],
+        [ { "tipe": "paragraph", "text": "$p \\geq 2$" } ],
+        [ { "tipe": "paragraph", "text": "$p \\leq 2$" } ],
+        [ { "tipe": "paragraph", "text": "$p < 4$" } ],
+        [ { "tipe": "paragraph", "text": "$p < 2$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan syarat $D > 0$**" },
+        { "tipe": "formula_block", "latex": "(-4)^2 - 4(2)(p) > 0 \\Rightarrow 16 - 8p > 0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan pertidaksamaan**" },
+        { "tipe": "formula_block", "latex": "-8p > -16 \\Rightarrow p < 2" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $p$ harus memenuhi **$p < 2$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-15-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Nilai diskriminan dari persamaan kuadrat $3x^2 - 5x - 2 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$25$" } ],
+        [ { "tipe": "paragraph", "text": "$37$" } ],
+        [ { "tipe": "paragraph", "text": "$49$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $a = 3$, $b = -5$, dan $c = -2$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $D = b^2 - 4ac$**" },
+        { "tipe": "formula_block", "latex": "D = (-5)^2 - 4(3)(-2) = 25 + 24 = 49" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai diskriminannya adalah **$49$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
