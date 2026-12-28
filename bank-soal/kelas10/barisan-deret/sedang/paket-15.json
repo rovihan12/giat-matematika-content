@@ -1,0 +1,234 @@
+{
+  "id": "bs-k10-bd-s-15",
+  "nama": "Bank Soal Sedang - Paket 15",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang tentang bunga tunggal, bunga majemuk, periode semester/triwulan, dan perbandingan kedua sistem bunga",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-15-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Modal sebesar Rp$5.000.000,00$ disimpan di bank dengan sistem bunga tunggal sebesar $6\\%$ per tahun. Besar bunga yang diperoleh setelah $8$ bulan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$150.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$180.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$200.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$240.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$300.000,00$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi data yang diketahui**" },
+        { "tipe": "paragraph", "text": "Modal awal $M_0 = 5.000.000$, suku bunga $i = 6\\% = 0{,}06$ per tahun, dan waktu $t = \\dfrac{8}{12} = \\dfrac{2}{3}$ tahun." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung besar bunga tunggal dengan rumus $B = M_0 \\cdot i \\cdot t$**" },
+        { "tipe": "formula_block", "latex": "B = 5.000.000 \\times 0{,}06 \\times \\dfrac{2}{3} = 300.000 \\times \\dfrac{2}{3} = 200.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, besar bunga yang diperoleh setelah $8$ bulan adalah **Rp$200.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Uang sebesar Rp$10.000.000,00$ diinvestasikan dengan bunga majemuk $10\\%$ per tahun yang dibungakan setiap semester. Total modal setelah $1{,}5$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$11.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$11.576.250,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$11.610.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$11.650.500,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$11.725.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Sesuaikan suku bunga dan banyak periode ke satuan semester**" },
+        { "tipe": "paragraph", "text": "Karena $1$ tahun $= 2$ semester, maka $i = \\dfrac{10\\%}{2} = 5\\% = 0{,}05$ per semester, dan $n = 1{,}5 \\times 2 = 3$ semester." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung modal akhir dengan rumus $M_n = M_0(1 + i)^n$**" },
+        { "tipe": "formula_block", "latex": "M_3 = 10.000.000(1 + 0{,}05)^3 = 10.000.000(1{,}157625) = 11.576.250" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, total modal setelah $1{,}5$ tahun adalah **Rp$11.576.250,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Selisih antara bunga majemuk dan bunga tunggal untuk modal Rp$4.000.000,00$ selama $3$ tahun dengan suku bunga $10\\%$ per tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$124.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$120.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$128.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$132.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$140.000,00$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung modal akhir masing-masing sistem bunga**" },
+        { "tipe": "formula_block", "latex": "M_{\\text{majemuk}} = 4.000.000(1{,}1)^3 = 4.000.000(1{,}331) = 5.324.000" },
+        { "tipe": "formula_block", "latex": "M_{\\text{tunggal}} = 4.000.000(1 + 3 \\cdot 0{,}1) = 4.000.000(1{,}3) = 5.200.000" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari selisih kedua modal akhir**" },
+        { "tipe": "formula_block", "latex": "\\text{Selisih} = 5.324.000 - 5.200.000 = 124.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, selisih bunga majemuk dan bunga tunggal tersebut adalah **Rp$124.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Modal sebesar Rp$2.000.000,00$ disimpan di koperasi dengan bunga tunggal. Setelah $2$ tahun $6$ bulan, modal tersebut menjadi Rp$2.400.000,00$. Suku bunga tunggal per tahun di koperasi tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$5\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$6\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$7\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$8\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$10\\%$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung besar bunga ($B$) dan lama waktu ($t$)**" },
+        { "tipe": "formula_block", "latex": "B = 2.400.000 - 2.000.000 = 400.000, \\qquad t = 2{,}5\\text{ tahun}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari suku bunga ($i$) dari rumus $B = M_0 \\cdot i \\cdot t$**" },
+        { "tipe": "formula_block", "latex": "400.000 = 2.000.000 \\cdot i \\cdot 2{,}5 = 5.000.000 \\cdot i" },
+        { "tipe": "formula_block", "latex": "i = \\dfrac{400.000}{5.000.000} = 0{,}08 = 8\\%" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku bunga tunggal per tahun tersebut adalah **$8\\%$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Setelah $2$ tahun disimpan dengan bunga majemuk $20\\%$ per tahun, tabungan Rina menjadi Rp$7.200.000,00$. Modal awal yang ditabung Rina adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$4.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$5.000.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$5.200.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$5.500.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$6.000.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $M_2 = 7.200.000$, $i = 0{,}2$, dan $n = 2$ ke rumus $M_n = M_0(1 + i)^n$**" },
+        { "tipe": "formula_block", "latex": "7.200.000 = M_0(1 + 0{,}2)^2 = 1{,}44 M_0" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $M_0$**" },
+        { "tipe": "formula_block", "latex": "M_0 = \\dfrac{7.200.000}{1{,}44} = 5.000.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, modal awal yang ditabung Rina adalah **Rp$5.000.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Seseorang menabung Rp$1.000.000,00$ dengan sistem bunga tunggal $8\\%$ per tahun. Lama waktu yang diperlukan agar tabungannya menjadi Rp$1.280.000,00$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2{,}5$ tahun" } ],
+        [ { "tipe": "paragraph", "text": "$3$ tahun" } ],
+        [ { "tipe": "paragraph", "text": "$3{,}5$ tahun" } ],
+        [ { "tipe": "paragraph", "text": "$4$ tahun" } ],
+        [ { "tipe": "paragraph", "text": "$4{,}5$ tahun" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung besar bunga ($B$)**" },
+        { "tipe": "formula_block", "latex": "B = 1.280.000 - 1.000.000 = 280.000" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung lama menabung ($t$) dengan rumus $B = M_0 \\cdot i \\cdot t$**" },
+        { "tipe": "formula_block", "latex": "280.000 = 1.000.000 \\times 0{,}08 \\times t = 80.000 \\cdot t" },
+        { "tipe": "formula_block", "latex": "t = \\dfrac{280.000}{80.000} = 3{,}5\\text{ tahun}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, lama waktu yang diperlukan adalah **$3{,}5$ tahun**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Modal sebesar Rp$8.000.000,00$ dibungakan dengan bunga majemuk $2\\%$ per triwulan. Nilai akhir modal tersebut setelah $6$ bulan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$8.323.200,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$8.320.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$8.324.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$8.330.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$8.340.000,00$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan banyak periode triwulan ($n$) dalam $6$ bulan**" },
+        { "tipe": "paragraph", "text": "Karena $1$ triwulan $= 3$ bulan, maka dalam $6$ bulan terdapat $n = \\dfrac{6}{3} = 2$ triwulan dengan $i = 2\\% = 0{,}02$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung modal akhir $M_2$**" },
+        { "tipe": "formula_block", "latex": "M_2 = 8.000.000(1 + 0{,}02)^2 = 8.000.000(1{,}0404) = 8.323.200" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai akhir modal setelah $6$ bulan adalah **Rp$8.323.200,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Sebuah modal awal disimpan dengan sistem bunga majemuk. Pada akhir tahun pertama nilainya menjadi Rp$5.500.000,00$ dan pada akhir tahun kedua menjadi Rp$6.050.000,00$. Suku bunga majemuk per tahun tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$6\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$8\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$9\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$10\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$12\\%$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rasio pertumbuhan $1 + i = \\dfrac{M_2}{M_1}$**" },
+        { "tipe": "formula_block", "latex": "1 + i = \\dfrac{6.050.000}{5.500.000} = 1{,}1" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung suku bunga $i$**" },
+        { "tipe": "formula_block", "latex": "i = 1{,}1 - 1 = 0{,}1 = 10\\%" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku bunga majemuk per tahun tersebut adalah **$10\\%$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dengan sistem bunga tunggal, suatu modal akan menjadi $2$ kali lipat dalam waktu $10$ tahun. Suku bunga tunggal per tahun yang diberikan adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$5\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$8\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$12\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$15\\%$" } ],
+        [ { "tipe": "paragraph", "text": "$10\\%$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Nyatakan syarat $M_{10} = 2M_0$ dalam rumus bunga tunggal**" },
+        { "tipe": "formula_block", "latex": "2M_0 = M_0(1 + 10i) \\Rightarrow 2 = 1 + 10i" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $i$**" },
+        { "tipe": "formula_block", "latex": "10i = 1 \\Rightarrow i = 0{,}1 = 10\\%" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku bunga tunggal per tahun yang diberikan adalah **$10\\%$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-15-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dodi menyimpan uang Rp$3.000.000,00$ di bank dengan bunga majemuk $10\\%$ per tahun. Besar **bunga saja** yang diterima Dodi setelah $3$ tahun adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$900.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$930.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$960.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$980.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$993.000,00$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung modal akhir setelah $3$ tahun ($M_3$)**" },
+        { "tipe": "formula_block", "latex": "M_3 = 3.000.000(1 + 0{,}1)^3 = 3.000.000(1{,}331) = 3.993.000" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kurangkan modal awal untuk memperoleh besar bunga**" },
+        { "tipe": "formula_block", "latex": "B = 3.993.000 - 3.000.000 = 993.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, besar bunga yang diterima Dodi selama $3$ tahun adalah **Rp$993.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
