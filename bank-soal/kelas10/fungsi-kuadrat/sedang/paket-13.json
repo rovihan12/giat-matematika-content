@@ -1,0 +1,225 @@
+{
+  "id": "bs-k10-fk-s-13",
+  "nama": "Bank Soal Sedang - Paket 13",
+  "kelas": 10,
+  "kategori": "Fungsi Kuadrat",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang lanjutan tentang sifat akar (Vieta), manipulasi aljabar akar, dan menyusun persamaan kuadrat baru",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-fk-s-13-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $\\alpha$ dan $\\beta$ akar-akar $2x^2 - 8x + 5 = 0$, nilai $\\alpha^2 + \\beta^2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$9$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $\\alpha + \\beta$ dan $\\alpha\\beta$**" },
+        { "tipe": "formula_block", "latex": "\\alpha + \\beta = -\\dfrac{-8}{2} = 4, \\qquad \\alpha\\beta = \\dfrac{5}{2}" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$**" },
+        { "tipe": "formula_block", "latex": "\\alpha^2 + \\beta^2 = 4^2 - 2\\left(\\dfrac{5}{2}\\right) = 16 - 5 = 11" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $\\alpha^2 + \\beta^2$ adalah **$11$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $\\alpha$ dan $\\beta$ akar-akar $x^2 - 6x + 4 = 0$ dengan $\\alpha > \\beta$, nilai $\\alpha - \\beta$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2\\sqrt{3}$" } ],
+        [ { "tipe": "paragraph", "text": "$2\\sqrt{5}$" } ],
+        [ { "tipe": "paragraph", "text": "$4\\sqrt{5}$" } ],
+        [ { "tipe": "paragraph", "text": "$\\sqrt{20}$" } ],
+        [ { "tipe": "paragraph", "text": "$5\\sqrt{2}$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus selisih akar $|\\alpha - \\beta| = \\dfrac{\\sqrt{D}}{|a|}$**" },
+        { "tipe": "formula_block", "latex": "D = (-6)^2 - 4(1)(4) = 36 - 16 = 20" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Sederhanakan $\\sqrt{20}$**" },
+        { "tipe": "formula_block", "latex": "\\alpha - \\beta = \\dfrac{\\sqrt{20}}{1} = 2\\sqrt{5}" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $\\alpha - \\beta$ adalah **$2\\sqrt{5}$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan kuadrat yang akar-akarnya $2$ kali akar-akar persamaan $x^2 - 5x + 6 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x^2 - 10x + 24 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 - 10x + 12 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 + 10x + 24 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 - 5x + 24 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$2x^2 - 10x + 12 = 0$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $\\alpha + \\beta = 5$ dan $\\alpha\\beta = 6$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jumlah dan hasil kali akar baru ($2\\alpha$ dan $2\\beta$)**" },
+        { "tipe": "formula_block", "latex": "2\\alpha + 2\\beta = 2(5) = 10, \\qquad (2\\alpha)(2\\beta) = 4(6) = 24" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan kuadrat barunya adalah **$x^2 - 10x + 24 = 0$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika akar-akar $x^2 - 4x + k = 0$ adalah $\\alpha$ dan $\\beta$ dengan $\\alpha = 3\\beta$, maka nilai $k$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$1$" } ],
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan jumlah akar $\\alpha + \\beta = 4$ dengan $\\alpha = 3\\beta$**" },
+        { "tipe": "formula_block", "latex": "3\\beta + \\beta = 4 \\Rightarrow 4\\beta = 4 \\Rightarrow \\beta = 1, \\quad \\alpha = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung hasil kali akar $k = \\alpha\\beta$**" },
+        { "tipe": "formula_block", "latex": "k = 3 \\cdot 1 = 3" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $k$ adalah **$3$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $\\alpha$ dan $\\beta$ akar-akar $3x^2 - 6x + 2 = 0$, nilai $\\dfrac{1}{\\alpha^2} + \\dfrac{1}{\\beta^2}$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $\\alpha + \\beta = 2$ dan $\\alpha\\beta = \\dfrac{2}{3}$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Ubah bentuk pecahan dan substitusikan**" },
+        { "tipe": "formula_block", "latex": "\\dfrac{1}{\\alpha^2} + \\dfrac{1}{\\beta^2} = \\dfrac{(\\alpha + \\beta)^2 - 2\\alpha\\beta}{(\\alpha\\beta)^2} = \\dfrac{2^2 - 2(\\frac{2}{3})}{(\\frac{2}{3})^2} = \\dfrac{\\frac{8}{3}}{\\frac{4}{9}} = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilainya adalah **$6$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan kuadrat yang akar-akarnya berlawanan tanda dengan akar-akar $x^2 - 7x + 12 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x^2 - 7x - 12 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 + 7x - 12 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 + 7x + 12 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$12x^2 - 7x + 1 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$12x^2 + 7x + 1 = 0$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $x$ dengan $-x$ (akar baru $-\\alpha$ dan $-\\beta$)**" },
+        { "tipe": "formula_block", "latex": "(-x)^2 - 7(-x) + 12 = 0 \\Rightarrow x^2 + 7x + 12 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan kuadrat barunya adalah **$x^2 + 7x + 12 = 0$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika akar-akar $x^2 - (2p + 1)x + p^2 = 0$ memiliki hasil kali $9$ dan $p > 0$, maka jumlah akar-akarnya adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$7$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Dari hasil kali akar $x_1 x_2 = p^2 = 9$ dan $p > 0$, didapat $p = 3$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung jumlah akar $x_1 + x_2 = 2p + 1$**" },
+        { "tipe": "formula_block", "latex": "x_1 + x_2 = 2(3) + 1 = 7" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah akar-akarnya adalah **$7$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Persamaan kuadrat yang akar-akarnya $2$ kurangnya dari akar-akar $x^2 - 8x + 15 = 0$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$x^2 - 4x - 3 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 + 4x + 3 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 - 12x + 35 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 - 4x + 3 = 0$" } ],
+        [ { "tipe": "paragraph", "text": "$x^2 - 4x + 5 = 0$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Cari akar lama dari $x^2 - 8x + 15 = 0$**" },
+        { "tipe": "formula_block", "latex": "(x - 3)(x - 5) = 0 \\Rightarrow x_1 = 3, \\quad x_2 = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Kurangi masing-masing akar dengan $2$ lalu susun persamaan baru**" },
+        { "tipe": "formula_block", "latex": "x_1' = 1, \\quad x_2' = 3 \\Rightarrow (x - 1)(x - 3) = 0 \\Rightarrow x^2 - 4x + 3 = 0" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, persamaan kuadrat barunya adalah **$x^2 - 4x + 3 = 0$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika $\\alpha$ dan $\\beta$ akar-akar $x^2 + 4x - 2 = 0$, nilai $(\\alpha - \\beta)^2$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan $\\alpha + \\beta = -4$ dan $\\alpha\\beta = -2$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan identitas $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta$**" },
+        { "tipe": "formula_block", "latex": "(\\alpha - \\beta)^2 = (-4)^2 - 4(-2) = 16 + 8 = 24" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $(\\alpha - \\beta)^2$ adalah **$24$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-fk-s-13-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jika salah satu akar persamaan $x^2 - 5x + c = 0$ adalah $1$ lebihnya dari akar yang lain, maka nilai $c$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2$" } ],
+        [ { "tipe": "paragraph", "text": "$3$" } ],
+        [ { "tipe": "paragraph", "text": "$4$" } ],
+        [ { "tipe": "paragraph", "text": "$5$" } ],
+        [ { "tipe": "paragraph", "text": "$6$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Misalkan akar-akarnya $\\beta$ dan $\\beta + 1$, lalu gunakan jumlah akar $= 5$**" },
+        { "tipe": "formula_block", "latex": "\\beta + (\\beta + 1) = 5 \\Rightarrow 2\\beta = 4 \\Rightarrow \\beta = 2, \\quad \\alpha = 3" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $c = \\alpha\\beta$**" },
+        { "tipe": "formula_block", "latex": "c = 3 \\cdot 2 = 6" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $c$ adalah **$6$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
