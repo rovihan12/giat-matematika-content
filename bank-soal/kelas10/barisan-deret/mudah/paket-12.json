@@ -1,0 +1,269 @@
+{
+  "id": "bs-k10-bd-m-12",
+  "nama": "Bank Soal Mudah - Paket 12",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "MUDAH",
+  "deskripsi": "Soal mudah deret aritmetika berbasis penalaran konsep dan konteks sehari-hari",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-m-12-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Dina menabung setiap minggu dengan jumlah yang selalu bertambah tetap. Pada minggu pertama ia menabung Rp$20.000,00$ dan pada minggu ke-$10$ ia menabung Rp$65.000,00$. Total tabungan Dina selama $10$ minggu tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$400.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$425.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$450.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$475.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$500.000,00$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $n = 10$, suku pertama $a = 20.000$, dan suku terakhir $U_{10} = 65.000$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus jumlah $n$ suku pertama deret aritmetika:" },
+        { "tipe": "formula_block", "latex": "S_n = \\dfrac{n}{2}(a + U_n)" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{10} = \\dfrac{10}{2}(20.000 + 65.000) = 5 \\cdot 85.000 = 425.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total tabungan Dina selama $10$ minggu adalah **Rp$425.000,00$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui rumus jumlah $n$ suku pertama suatu deret aritmetika adalah $S_n = 2n^2 + 3n$. Nilai suku ke-$4$ ($U_4$) deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$17$" } ],
+        [ { "tipe": "paragraph", "text": "$19$" } ],
+        [ { "tipe": "paragraph", "text": "$21$" } ],
+        [ { "tipe": "paragraph", "text": "$23$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Hubungan antara suku ke-$n$ dan jumlah $n$ suku pertama adalah $U_n = S_n - S_{n-1}$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Hitung $S_4$ dan $S_3$, lalu kurangkan keduanya." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_4 = 2(4)^2 + 3(4) = 32 + 12 = 44" },
+        { "tipe": "formula_block", "latex": "S_3 = 2(3)^2 + 3(3) = 18 + 9 = 27" },
+        { "tipe": "formula_block", "latex": "U_4 = S_4 - S_3 = 44 - 27 = 17" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai suku ke-$4$ deret tersebut adalah **$17$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $8$ suku pertama suatu deret aritmetika adalah $100$. Jika suku pertamanya $a = 2$, maka suku ke-$8$ deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$20$" } ],
+        [ { "tipe": "paragraph", "text": "$21$" } ],
+        [ { "tipe": "paragraph", "text": "$22$" } ],
+        [ { "tipe": "paragraph", "text": "$23$" } ],
+        [ { "tipe": "paragraph", "text": "$24$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $S_8 = 100$, $n = 8$, dan $a = 2$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{n}{2}(a + U_n)$ untuk mencari $U_8$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "100 = \\dfrac{8}{2}(2 + U_8)" },
+        { "tipe": "formula_block", "latex": "100 = 4(2 + U_8) \\Rightarrow 25 = 2 + U_8 \\Rightarrow U_8 = 23" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, suku ke-$8$ deret tersebut adalah **$23$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Seorang pelari berlatih menempuh jarak yang selalu bertambah $200$ meter setiap hari. Pada hari pertama ia berlari sejauh $1.000$ meter. Total jarak yang ditempuh selama $5$ hari pertama adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$6.000$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$6.500$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$7.000$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$7.500$ meter" } ],
+        [ { "tipe": "paragraph", "text": "$8.000$ meter" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 1.000$, $b = 200$, dan $n = 5$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus jumlah deret aritmetika $S_n = \\dfrac{n}{2}(2a + (n - 1)b)$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_5 = \\dfrac{5}{2}(2(1.000) + 4(200))" },
+        { "tipe": "formula_block", "latex": "S_5 = \\dfrac{5}{2}(2.800) = 5 \\cdot 1.400 = 7.000" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total jarak yang ditempuh selama $5$ hari pertama adalah **$7.000$ meter**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah semua bilangan ganjil positif yang kurang dari $20$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$81$" } ],
+        [ { "tipe": "paragraph", "text": "$90$" } ],
+        [ { "tipe": "paragraph", "text": "$100$" } ],
+        [ { "tipe": "paragraph", "text": "$110$" } ],
+        [ { "tipe": "paragraph", "text": "$121$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Bilangan ganjil positif kurang dari $20$ adalah $1, 3, 5, \\ldots, 19$, sebanyak $n = 10$ bilangan." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan sifat jumlah $n$ bilangan ganjil pertama: $S_n = n^2$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_{10} = 10^2 = 100" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah semua bilangan ganjil positif kurang dari $20$ adalah **$100$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tumpukan batu bata tersusun rapi dengan $20$ bata di baris paling bawah. Setiap baris di atasnya berkurang $2$ bata dari baris tepat di bawahnya. Jika terdapat $6$ baris batu bata, total seluruh batu bata dalam tumpukan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$84$ bata" } ],
+        [ { "tipe": "paragraph", "text": "$88$ bata" } ],
+        [ { "tipe": "paragraph", "text": "$90$ bata" } ],
+        [ { "tipe": "paragraph", "text": "$92$ bata" } ],
+        [ { "tipe": "paragraph", "text": "$96$ bata" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 20$, $b = -2$, dan $n = 6$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus jumlah $n$ suku pertama deret aritmetika." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_6 = \\dfrac{6}{2}(2(20) + 5(-2))" },
+        { "tipe": "formula_block", "latex": "S_6 = 3(40 - 10) = 3 \\cdot 30 = 90" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, total batu bata dalam tumpukan tersebut adalah **$90$ bata**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $5$ suku pertama suatu deret aritmetika adalah $50$. Nilai suku ke-$3$ ($U_3$) dari deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Untuk deret aritmetika dengan banyak suku ganjil ($n = 5$), berlaku $S_5 = 5 \\cdot U_3$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Bagi nilai $S_5$ dengan $5$ untuk memperoleh suku tengah $U_3$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "U_3 = \\dfrac{S_5}{5} = \\dfrac{50}{5} = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, nilai suku ke-$3$ deret tersebut adalah **$10$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah bilangan kelipatan $3$ antara $10$ dan $25$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$84$" } ],
+        [ { "tipe": "paragraph", "text": "$87$" } ],
+        [ { "tipe": "paragraph", "text": "$90$" } ],
+        [ { "tipe": "paragraph", "text": "$93$" } ],
+        [ { "tipe": "paragraph", "text": "$96$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Bilangan kelipatan $3$ antara $10$ dan $25$ adalah $12, 15, 18, 21, 24$ ($n = 5$ suku)." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{n}{2}(a + U_n)$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_5 = \\dfrac{5}{2}(12 + 24) = \\dfrac{5}{2}(36) = 5 \\cdot 18 = 90" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah bilangan kelipatan $3$ antara $10$ dan $25$ adalah **$90$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suatu deret aritmetika memiliki $a = 5$ dan $b = 4$. Jumlah $7$ suku pertama deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$112$" } ],
+        [ { "tipe": "paragraph", "text": "$119$" } ],
+        [ { "tipe": "paragraph", "text": "$126$" } ],
+        [ { "tipe": "paragraph", "text": "$133$" } ],
+        [ { "tipe": "paragraph", "text": "$140$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $a = 5$, $b = 4$, dan $n = 7$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Gunakan rumus $S_n = \\dfrac{n}{2}(2a + (n - 1)b)$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "S_7 = \\dfrac{7}{2}(2(5) + 6(4)) = \\dfrac{7}{2}(10 + 24)" },
+        { "tipe": "formula_block", "latex": "S_7 = \\dfrac{7}{2}(34) = 7 \\cdot 17 = 119" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, jumlah $7$ suku pertama deret tersebut adalah **$119$**." }
+      ],
+      "tingkat": "MUDAH"
+    },
+    {
+      "id": "bs-k10-bd-m-12-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui sebuah deret aritmetika memiliki $S_n = 150$, $a = 5$, dan suku terakhir $U_n = 25$. Banyak suku ($n$) pada deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi informasi dan konsep.**" },
+        { "tipe": "paragraph", "text": "Diketahui $S_n = 150$, $a = 5$, dan $U_n = 25$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan strategi penyelesaian.**" },
+        { "tipe": "paragraph", "text": "Substitusikan ke rumus $S_n = \\dfrac{n}{2}(a + U_n)$ untuk mencari $n$." },
+        { "tipe": "paragraph", "text": "**Langkah 3: Lakukan perhitungan.**" },
+        { "tipe": "formula_block", "latex": "150 = \\dfrac{n}{2}(5 + 25) = 15n" },
+        { "tipe": "formula_block", "latex": "n = \\dfrac{150}{15} = 10" },
+        { "tipe": "paragraph", "text": "**Langkah 4: Tarik kesimpulan.**" },
+        { "tipe": "paragraph", "text": "Jadi, banyak suku pada deret tersebut adalah **$10$**." }
+      ],
+      "tingkat": "MUDAH"
+    }
+  ]
+}
