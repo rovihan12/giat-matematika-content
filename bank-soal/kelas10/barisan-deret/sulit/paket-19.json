@@ -1,0 +1,693 @@
+{
+  "id": "bs-k10-bd-sulit-19",
+  "nama": "Bank Soal Sulit - Paket 19",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SULIT",
+  "deskripsi": "Pengayaan Kelas X (buku edisi revisi 2023); persiapan Fase F (CP 2025). Barisan, deret, dan literasi finansial.",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-sulit-19-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua pos pemantauan pada rute diberi nomor menurut barisan aritmetika. Nomor pos ke-5 adalah 40, dan pos ke-8 adalah 61. Nomor pos ke-11 adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$82$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$103$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$68$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$90$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$117$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Cari kenaikan per pos."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(61-40)/(8-5)=7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan selisih indeks."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{11}=40+(11-5)\\cdot 7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $82$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Saldo tabungan dengan bunga tunggal tetap pada akhir tahun ke-4 adalah $1360$ ribu rupiah, dan akhir tahun ke-8 adalah $1720$ ribu rupiah. Tidak ada transaksi tambahan. Berapa modal awal?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1090$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1360$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$640$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1720$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1000$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bunga tahunan tetap."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=\\dfrac{1720-1360}{4}=90"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangi saldo awal yang diketahui dengan bunga kumulatif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M=1360-4\\cdot 90"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $1000$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tiga bilangan 6, 12, 18 membentuk barisan aritmetika. Bilangan pertama dan kedua tetap. Berapa yang harus ditambahkan pada bilangan ketiga agar terbentuk barisan geometri?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Syarat tiga bilangan geometri: kuadrat suku tengah sama dengan hasil kali ujung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "12^2=6(18+x)"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Tentukan perubahan pada suku ketiga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=\\dfrac{12^2}{6}-18"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $6$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah lampu memancarkan energi 39 joule pada pulsa pertama. Energi setiap pulsa menjadi $\\dfrac{1}{3}$ kali energi sebelumnya. Berapa total energi semua pulsa setelah 2 pulsa pertama?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{13}{2}$ joule"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{143}{20}$ joule"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$52$ joule"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{117}{2}$ joule"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{39}{2}$ joule"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Pulsa pertama yang masih dihitung berindeks berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{3}=39\\cdot(\\dfrac{1}{3})^2=\\dfrac{13}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Jumlahkan ekor deret tak hingga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "T=\\dfrac{\\dfrac{13}{3}}{1-\\dfrac{1}{3}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{13}{2}$ joule."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah unit produk yang dikirim pada hari ke-1 adalah 8. Setiap hari jumlahnya menjadi 3 kali jumlah hari sebelumnya. Hitung total pengiriman hanya dari hari ke-3 sampai hari ke-7."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$968$ unit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8712$ unit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9583$ unit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8744$ unit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5832$ unit"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Cari suku awal periode."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{3}=8\\cdot 3^{2}=72"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung jumlah sebanyak suku dalam periode."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "J=72\\cdot\\dfrac{3^5-1}{3-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $8712$ unit."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Pada barisan aritmetika, $U_{6}+U_{8}=56$ dan $U_{8}-U_{6}=4$. Tentukan $U_{13}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$52$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$40$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$56$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$44$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Selesaikan penjumlahan dan selisih."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{6}=26,\\quad U_{8}=30"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Cari beda dan suku tujuan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(30-26)/(8-6)=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung dari suku yang diketahui."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{13}=30+(13-8)\\cdot 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $40$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah koloni mikroorganisme tumbuh dengan rasio tetap positif. Pada pengamatan ke-2 ada 36 sel, dan pengamatan ke-5 ada 972 sel. Berapa banyak sel pada pengamatan ke-6?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$975$ sel"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3208$ sel"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2916$ sel"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1008$ sel"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8748$ sel"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bagi dua jumlah pengamatan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^3=\\dfrac{972}{36}=27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ambil akar positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan jumlah terakhir dengan rasio."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{6}=972\\cdot 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $2916$ sel."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tabungan berbunga majemuk 10% per tahun menjadi $121000$ ribu rupiah setelah 2 tahun. Tidak ada setoran atau penarikan tambahan. Berapa modal awal?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$121000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{302500}{3}$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$100000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$90000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$110000$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Saldo bertambah dengan faktor yang sama tiap tahun."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=1+\\dfrac{10}{100}=\\dfrac{11}{10}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan rumus saldo akhir."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M=\\dfrac{121000}{(\\dfrac{11}{10})^2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $100000$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Suatu deret geometri positif dibagi menjadi kelompok yang masing-masing berisi 2 suku. Jumlah kelompok pertama 21 dan kelompok kedua 84. Berapa jumlah kelompok ketiga?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$105$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$370$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$168$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$63$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$336$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Kelompok berikutnya merupakan kelipatan tetap."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R=\\dfrac{84}{21}=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan jumlah kelompok kedua dengan R."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_3=84\\cdot 4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $336$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-19-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Rekap pengumpulan kertas bekas selama 4 pekan pertama adalah 72 kg. Selama 6 pekan pertama terkumpul 132 kg. Jika hasil pengumpulan kertas bekas tiap pekan naik tetap, berapa hasil pengumpulan kertas bekas pekan ke-7?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$44$ kg"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$ kg"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$40$ kg"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$36$ kg"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$60$ kg"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah total menjadi rata-rata."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\bar x_1=18,\\quad \\bar x_2=22"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Selisih rata-rata adalah setengah selisih indeks dikali beda."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=2\\cdot\\dfrac{4}{2}=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan panen pertama lalu pekan berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=18-\\dfrac{3}{2}\\cdot 4=12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung suku tujuan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{7}=12+6\\cdot 4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $36$ kg."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

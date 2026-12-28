@@ -1,0 +1,701 @@
+{
+  "id": "bs-k10-bd-sulit-14",
+  "nama": "Bank Soal Sulit - Paket 14",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SULIT",
+  "deskripsi": "Pengayaan Kelas X (buku edisi revisi 2023); persiapan Fase F (CP 2025). Barisan, deret, dan literasi finansial.",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-sulit-14-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Deret geometri bersuku pertama 5 dan rasio -3 memiliki 6 suku. Berapa jumlah seluruh suku yang bernilai positif?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1365$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$405$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1820$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-910$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$455$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Suku positif muncul pada indeks ganjil."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a_+= 5,\\quad r_+=(-3)^2=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Banyak suku positif adalah setengah banyak suku."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_+=5\\cdot\\dfrac{9^{3}-1}{9-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $455$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Deret geometri positif bersuku pertama 12 dan rasio $\\dfrac{1}{2}$ dijumlahkan hanya sampai sejumlah suku. Agar galat terhadap jumlah tak hingga tidak lebih dari $\\dfrac{3}{2}$, berapa suku minimum harus dijumlahkan?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ suku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$ suku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$ suku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$ suku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ suku"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Galat adalah jumlah ekor setelah k suku."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "E_k=\\dfrac{12r^k}{1-r}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Untuk rasio antara nol dan satu, galat terus mengecil."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "E_{3}=3>\\dfrac{3}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Pada batas berikutnya tercapai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "E_4=\\dfrac{3}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $4$ suku."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah desain memuat persegi-persegi terpisah. Persegi pertama bersisi 24 cm, dan sisi setiap persegi selanjutnya $\\dfrac{1}{3}$ kali sisi sebelumnya. Berapa jumlah luas seluruh persegi jika pola diteruskan tanpa batas?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$648$ cm²"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$36$ cm²"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$72$ cm²"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$864$ cm²"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$576$ cm²"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Luas berbanding kuadrat sisi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A_1=24^2=576,\\quad r_A=\\dfrac{1}{9}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Jumlah luas adalah deret geometri tak hingga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S=\\dfrac{576}{1-\\dfrac{1}{9}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $648$ cm²."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tabungan awal 90000 ribu rupiah memperoleh bunga majemuk 20% yang ditambahkan setiap akhir tahun. Berapa tahun penuh paling sedikit agar saldo mencapai $171072$ ribu rupiah?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ tahun"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan saldo pada akhir tahun."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M_k=90000(\\dfrac{6}{5})^k"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Periksa tahun sebelum target tercapai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M_{3}=155520<171072"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Periksa tahun berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M_4=186624\\ge 171072"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $4$ tahun."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua kelompok relawan mengumpulkan buku selama 9 hari. Kelompok A mulai dengan 5 buku dan bertambah 2 buku per hari; B mulai dengan 10 buku dan bertambah 3 buku per hari. Selisih total buku kedua kelompok adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$315$ buku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$ buku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$ buku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$117$ buku"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$198$ buku"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bentuk barisan selisih harian."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a_B-a_A=5,\\quad b_B-b_A=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Jumlahkan selisih selama semua hari."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S=9\\cdot 5+\\dfrac{9(9-1)}{2}\\cdot 1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $81$ buku."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah barisan aritmetika memiliki 11 suku dan rata-rata 39. Selisih suku terakhir dan pertama adalah 50. Tentukan suku pertama."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$19$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$34$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$39$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Pada barisan ganjil, rata-rata sama dengan suku tengah."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a+5b=39"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan rentang suku."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(11-1)b=50"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi beda."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=39-5\\cdot 5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $14$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dalam barisan geometri positif dengan 5 suku, suku tengah 8 dan suku terakhir 32. Berapa suku pertama?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Suku tengah merupakan rata-rata geometri kedua ujung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_t^2=U_1\\cdot U_5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusi dan bagi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_1=\\dfrac{8^2}{32}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $2$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Pada suatu barisan aritmetika, jumlah 5 suku pertama adalah 110. Jumlah 5 suku mulai dari suku ke-3 adalah 190. Tentukan jumlah 2 suku pertama."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$110$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$190$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$80$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Kedua kelompok memiliki banyak suku sama; setiap suku bergeser k indeks."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "5\\cdot 2\\cdot b=190-110"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Tentukan beda dan suku pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=8,\\quad a=\\dfrac{110}{5}-\\dfrac{4}{2}\\cdot 8=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan suku awal yang ditanya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_2=\\dfrac{2}{2}(2\\cdot 6+1\\cdot 8)"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $20$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Pinjaman tanpa biaya tambahan memiliki bunga tunggal 7% per tahun. Seluruh pokok dan bunga dibayar sekaligus setelah 2 tahun sebesar $798$ ribu rupiah. Berapa pokok pinjaman?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$798$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{79800}{107}$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$700$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$770$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$749$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Total pembayaran adalah pokok ditambah bunga tunggal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "T=M(1+2\\cdot \\dfrac{7}{100})"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Isolasi pokok."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M=\\dfrac{798}{\\dfrac{57}{50}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $700$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-14-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua alat masing-masing bernilai 6000 ribu rupiah. Nilai A turun 10% dari nilai awal setiap tahun; nilai B turun 10% dari nilai tahun sebelumnya. Berapa selisih nilai B dan A setelah 3 tahun?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1800$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$600$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4374$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1626$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$174$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Penyusutan A tetap dalam rupiah."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A=6000(1-3\\cdot \\dfrac{1}{10})=4200"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Penyusutan B memakai rasio tetap."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=6000(\\dfrac{9}{10})^3=4374"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Selisih nilai akhir."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B-A=4374-4200"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $174$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

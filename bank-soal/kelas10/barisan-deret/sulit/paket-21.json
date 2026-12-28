@@ -1,0 +1,709 @@
+{
+  "id": "bs-k10-bd-sulit-21",
+  "nama": "Bank Soal Sulit - Paket 21",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SULIT",
+  "deskripsi": "Pengayaan Kelas X (buku edisi revisi 2023); persiapan Fase F (CP 2025). Barisan, deret, dan literasi finansial.",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-sulit-21-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Deret geometri tak hingga memiliki suku pertama 8 dan rasio $-\\dfrac{1}{2}$. Jika tanda semua suku negatif diubah menjadi positif, berapa kenaikan jumlah deret?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{32}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{16}{3}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jumlah semula memakai rasio bertanda."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S=\\dfrac{16}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Setelah perubahan tanda, rasio menjadi positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_+ =\\dfrac{8}{1-\\dfrac{1}{2}}=16"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung selisih."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_+-S=16-\\dfrac{16}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{32}{3}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua pola produksi sama-sama dimulai dari 3 unit. Pola A bertambah 24 unit per hari; pola B menjadi dua kali lipat setiap hari. Pada hari keberapa untuk pertama kalinya produksi B lebih tinggi daripada A?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$ hari"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$ hari"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ hari"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$ hari"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ hari"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tuliskan kedua model."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A_j=3+(j-1)24"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Model B memakai pertumbuhan geometri."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_j=3\\cdot 2^{j-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bandingkan mulai hari pertama; B belum lebih besar sampai hari sebelum batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A_{6}=123,\\quad B_{6}=96"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Pada hari batas, B melampaui A. Kenaikan B berlipat dua sehingga persilangan pertama dapat dicek berurutan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A_7=147,\\quad B_7=192"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $7$ hari."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Suatu deposito 60000 ribu rupiah mendapat bunga majemuk 20% per tahun. Berapa bunga yang diperoleh khusus pada tahun ke-3, bukan total sejak awal?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$86400$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20736$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$43680$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$17280$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12000$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Cari saldo awal tahun yang ditanyakan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M_{2}=60000(\\dfrac{6}{5})^{2}=86400"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bunga tahun tersebut dihitung dari saldo ini."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_3=86400\\cdot \\dfrac{1}{5}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $17280$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah mesin mengisi 45 botol pada menit pertama. Setiap menit berikutnya berkurang 5 botol karena pengaturan kecepatan. Paling sedikit berapa menit diperlukan agar jumlah botol terisi mencapai 131?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$ menit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$ menit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ menit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$ menit"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ menit"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Model jumlah kumulatif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_k=\\dfrac{k}{2}(2\\cdot 45-(k-1)5)"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Uji dua menit berurutan di sekitar target."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_{3}=120<131"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Menit berikutnya memenuhi target."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_{4}=150\\ge 131"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $4$ menit."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Barisan aritmetika terdiri atas suku-suku positif. Suku ke-6 bernilai 40. Suku ke-11 bernilai 75. Jika hanya suku berindeks ganjil dipilih, berapakah beda barisan hasil pemilihan?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$35$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$21$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Cari beda barisan lama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(75-40)/5=7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Indeks ganjil berjarak dua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{2j+1}-U_{2j-1}=2b=14"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $14$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Barisan geometri positif memiliki rasio 3. Suku ke-4 adalah 81. Jika setiap suku dikuadratkan lalu hanya suku berindeks genap diambil, tentukan rasio barisan baru."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Mengkuadratkan suku mengkuadratkan rasio."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r_1=3^2=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Suku genap berjarak dua indeks."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r_2=(9)^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $81$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Barisan geometri real memiliki $U_{4}=-384$ dan $U_{5}=1536$. Berapa nilai $U_{7}$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-24576$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-98304$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-6144$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1528$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24576$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Rasio diperoleh dari dua suku berurutan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{1536}{-384}=-4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Indeks bertambah dua dari suku kedua yang diketahui."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{7}=1536\\cdot(-4)^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $24576$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah simpanan 2400 ribu rupiah memperoleh bunga tunggal 6% per tahun, dihitung proporsional per bulan. Berapa bunga selama 5 tahun 5 bulan tanpa biaya atau penarikan?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$720$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$864$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$780$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3180$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1440$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Nyatakan lama simpanan dalam bulan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=5\\cdot12+5=65"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bunga per bulan tetap."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_b=\\dfrac{2400\\cdot \\dfrac{3}{50}}{12}=12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan bunga bulanan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=65\\cdot 12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $780$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Suatu deret geometri memiliki 6 suku positif. Jumlah suku berindeks ganjil adalah 182, sedangkan jumlah suku berindeks genap 546. Tentukan rasio deret."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Setiap suku genap adalah r kali suku ganjil sebelumnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{2i}=rU_{2i-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Jumlahkan pasangan yang bersesuaian."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{546}{182}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $3$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-21-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Modal 2000 ribu rupiah menghasilkan bunga tunggal 7% per tahun selama 4 tahun pertama, lalu 12% per tahun selama 3 tahun berikutnya. Seluruh bunga selalu dihitung dari modal awal, tanpa kapitalisasi. Total bunga adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$980$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1680$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1280$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$560$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$720$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Hitung bunga periode pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_1=2000\\cdot 4\\cdot\\dfrac{7}{100}=560"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung bunga periode kedua dari modal yang sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_2=2000\\cdot 3\\cdot\\dfrac{12}{100}=720"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Gabungkan kedua bunga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=B_1+B_2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $1280$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

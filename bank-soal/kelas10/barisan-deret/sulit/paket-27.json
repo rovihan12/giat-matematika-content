@@ -1,0 +1,725 @@
+{
+  "id": "bs-k10-bd-sulit-27",
+  "nama": "Bank Soal Sulit - Paket 27",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SULIT",
+  "deskripsi": "Pengayaan Kelas X (buku edisi revisi 2023); persiapan Fase F (CP 2025). Barisan, deret, dan literasi finansial.",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-sulit-27-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah 3 suku pertama deret geometri positif dengan rasio 3 ialah 65. Berapa jumlah 4 suku pertama deret tersebut?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$110$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$200$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$135$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$195$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$70$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan suku pertama dari jumlah yang diketahui."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=\\dfrac{65(3-1)}{3^3-1}=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Suku tambahan adalah suku berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{4}=5\\cdot 3^3=135"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tambahkan pada jumlah lama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_{4}=65+135"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $200$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah deret geometri tak hingga positif adalah $32$. Setelah suku pertama dihapus, jumlah sisanya $8$. Berapa suku ketiga deret semula?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Selisih dua jumlah adalah suku pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=32-8=24"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Deret sisa merupakan deret semula dikali r."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{8}{32}=\\dfrac{1}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung suku ketiga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_3=24(\\dfrac{1}{4})^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{3}{2}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Bunga tunggal membuat simpanan awal 1500 ribu rupiah menjadi $1905$ ribu rupiah setelah 3 tahun tanpa transaksi lain. Tentukan tingkat bunga tahunan dalam persen."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$ %"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Hitung jumlah bunga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=1905-1500=405"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bagi dengan modal dan lama simpanan, lalu ubah ke persen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "i=\\dfrac{405}{1500\\cdot 3}\\cdot100"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $9$ %."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Barisan aritmetika A memiliki suku pertama 4 dan beda 4. Barisan B memiliki suku pertama 4 dan setiap suku B adalah dua kali suku sebelumnya. Tentukan selisih jumlah 4 suku pertama B dan A (B dikurangi A)."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$60$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$40$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$100$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jumlah A menggunakan rumus aritmetika."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_A=\\dfrac{4}{2}(4+16)=40"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Jumlah B menggunakan rumus geometri."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_B=4(2^4-1)=60"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangi kedua jumlah."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_B-S_A=60-40"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $20$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Barisan geometri positif memiliki suku ke-3 bernilai 16 dan suku ke-5 bernilai 64. Tentukan hasil bagi suku pertama dengan suku ke-4."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{16}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{8}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{2}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Cari rasio dari selang dua indeks."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^2=64/16=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Rasio positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Suku tujuan berada k selang dari suku pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{U_1}{U_{4}}=\\dfrac{1}{2^3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{1}{8}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Suatu deret geometri positif dibagi menjadi kelompok yang masing-masing berisi 2 suku. Jumlah kelompok pertama 12 dan kelompok kedua 108. Berapa jumlah kelompok ketiga?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$120$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$972$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$324$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$96$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1069$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Kelompok berikutnya merupakan kelipatan tetap."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R=\\dfrac{108}{12}=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan jumlah kelompok kedua dengan R."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_3=108\\cdot 9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $972$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Pada barisan aritmetika, $U_{3}+U_{7}=92$ dan $U_{7}-U_{3}=28$. Tentukan $U_{9}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$95$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$92$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$67$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$74$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Selesaikan penjumlahan dan selisih."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{3}=32,\\quad U_{7}=60"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Cari beda dan suku tujuan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(60-32)/(7-3)=7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung dari suku yang diketahui."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{9}=60+(9-7)\\cdot 7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $74$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dalam barisan aritmetika, suku ke-4 adalah 18 dan suku ke-7 adalah 27. Suku bernilai 42 berada pada urutan keberapa?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan beda dari dua suku."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(27-18)/3=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Cari banyak selang dari suku kedua yang diketahui."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "h=(42-27)/3=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tambahkan ke indeks awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "n=7+5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $12$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Daftar jumlah peserta pada 7 sesi membentuk barisan aritmetika dengan beda 4. Totalnya 238, tetapi data sesi ke-2 hilang. Berapa jumlah peserta yang masih tercatat?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$216$ peserta"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$238$ peserta"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$26$ peserta"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$212$ peserta"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$192$ peserta"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan suku pertama dari total."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=\\dfrac{238}{7}-\\dfrac{6}{2}\\cdot 4=22"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Cari data sesi yang hilang."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_2=22+1\\cdot 4=26"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangi dari seluruh peserta."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S=238-26"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $212$ peserta."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-27-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Deposito 70000 ribu rupiah berkembang menjadi $100800$ ribu rupiah dalam 2 tahun dengan bunga majemuk tahunan tetap. Berapa saldo pada akhir tahun ke-3 jika tidak ada transaksi tambahan?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$120960$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$84000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$145152$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$100800$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$114800$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan faktor tahunan dari saldo akhir."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^2=100800/70000=\\dfrac{36}{25}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktor positif yang memenuhi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{6}{5}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan saldo terakhir dengan faktor tahunan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M_{3}=100800\\cdot \\dfrac{6}{5}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $120960$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

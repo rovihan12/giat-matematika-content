@@ -1,0 +1,693 @@
+{
+  "id": "bs-k10-bd-sulit-20",
+  "nama": "Bank Soal Sulit - Paket 20",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SULIT",
+  "deskripsi": "Pengayaan Kelas X (buku edisi revisi 2023); persiapan Fase F (CP 2025). Barisan, deret, dan literasi finansial.",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-sulit-20-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Antara 4 dan 128 disisipkan 4 bilangan positif sehingga membentuk barisan geometri. Berapa jumlah bilangan sisipannya?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$252$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$124$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$120$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$132$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jumlah selang rasio adalah banyak sisipan ditambah satu."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^{5}=128/4=32"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Tentukan rasio positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan sisipan, tanpa kedua ujung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "J=8\\cdot\\dfrac{2^4-1}{2-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $120$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dalam deret aritmetika dengan 6 suku, jumlah suku berindeks ganjil adalah 60 dan jumlah suku berindeks genap adalah 81. Tentukan beda barisan."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$21$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Pasangkan suku ganjil dengan genap sesudahnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_{2i}-U_{2i-1}=b"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ada pasangan sebanyak setengah jumlah suku."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3b=81-60"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi dengan banyak pasangan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=21/3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $7$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Deret geometri tak hingga positif mempunyai jumlah $\\dfrac{325}{2}$. Jumlah seluruh suku berindeks genapnya $\\dfrac{975}{16}$. Tentukan rasio deret semula."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{8}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{5}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{9}{25}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{6}{5}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{5}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jumlah suku ganjil diperoleh melalui selisih."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "G=\\dfrac{325}{2}-\\dfrac{975}{16}=\\dfrac{1625}{16}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Setiap suku genap adalah r kali suku ganjil yang mendahului."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{\\dfrac{975}{16}}{\\dfrac{1625}{16}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{3}{5}$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tiga suku geometri berturut-turut bernilai 4, 8, dan 16. Jika hanya suku tengah dapat diubah, berapa tambahan minimum agar tiga suku menjadi barisan aritmetika?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Suku tengah aritmetika adalah rata-rata kedua ujung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "U_2^*=\\dfrac{4+16}{2}=10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangi dengan suku tengah lama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=10-8"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $2$."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Saldo investasi berbunga majemuk tahunan tanpa transaksi lain adalah $108000$ ribu rupiah pada akhir tahun ke-1 dan $129600$ ribu rupiah pada akhir tahun ke-2. Berapa persen bunga per tahun?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$25$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$18$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$120$ %"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$40$ %"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bandingkan saldo dua tahun berurutan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=\\dfrac{129600}{108000}=\\dfrac{6}{5}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangi faktor pertumbuhan dengan satu dan ubah ke persen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "i=(\\dfrac{6}{5}-1)\\cdot 100"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $20$ %."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua tabungan masing-masing bermodal 100000 ribu rupiah dengan tingkat bunga 25% per tahun. A memakai bunga tunggal dan B majemuk tahunan. Setelah 3 tahun, berapa selisih saldo B dan A?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{40625}{2}$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$75000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{190625}{2}$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$25000$ ribu rupiah"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{140625}{2}$ ribu rupiah"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Saldo bunga tunggal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "A=100000(1+3\\cdot \\dfrac{1}{4})=175000"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Saldo bunga majemuk."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=100000(\\dfrac{5}{4})^3=\\dfrac{390625}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Selisih kedua saldo."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B-A=\\dfrac{390625}{2}-175000"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $\\dfrac{40625}{2}$ ribu rupiah."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah kegiatan membaca mandiri mencatat jumlah halaman harian yang membentuk barisan aritmetika. Pada 6 hari pertama dibaca 186 halaman, dan pada 6 hari berikutnya dibaca 402 halaman. Berapa halaman pada kelompok 6 hari ketiga?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1020$ halaman"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$588$ halaman"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$618$ halaman"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1206$ halaman"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$402$ halaman"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Jumlah kelompok berukuran sama membentuk barisan aritmetika."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_1=186,\\quad B_2=402"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan beda antarkelompok."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B_3=2B_2-B_1=804-186"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $618$ halaman."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Modal 1500 ribu rupiah disimpan dengan bunga tunggal 12% per tahun. Kapan jumlah bunga yang diperoleh tepat $1080$ ribu rupiah jika tidak ada biaya?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$ tahun"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$ tahun"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bunga tiap tahun adalah modal kali tingkat bunga."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "B=1500\\cdot \\dfrac{3}{25}=180"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bunga total merupakan kelipatan bunga tahunan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=\\dfrac{1080}{180}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $6$ tahun."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Panitia bantuan mengirim 6 paket pada putaran pertama. Tiap putaran berikutnya mengirim 3 kali lipat. Berapa putaran minimum agar terkirim sedikitnya 84 paket secara kumulatif?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$ putaran"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$ putaran"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$ putaran"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$ putaran"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$ putaran"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan jumlah geometri, bukan suku terakhir."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_k=6\\cdot\\dfrac{3^k-1}{3-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Periksa satu putaran sebelum batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_{3}=78<84"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Periksa putaran batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "S_4=240\\ge 84"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $4$ putaran."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-bd-sulit-20-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Di antara 12 dan 52 disisipkan 7 bilangan sehingga terbentuk barisan aritmetika. Jumlah seluruh bilangan yang disisipkan adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$288$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$119$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$224$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$246$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$35$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ada satu selang lebih banyak daripada banyak sisipan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "b=(52-12)/8=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Rata-rata bilangan sisipan sama dengan rata-rata ujung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "J=7\\cdot\\dfrac{12+52}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jawaban yang benar adalah $224$."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
