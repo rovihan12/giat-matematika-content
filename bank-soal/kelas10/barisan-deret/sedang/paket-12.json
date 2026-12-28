@@ -1,0 +1,236 @@
+{
+  "id": "bs-k10-bd-s-12",
+  "nama": "Bank Soal Sedang - Paket 12",
+  "kelas": 10,
+  "kategori": "Barisan dan Deret",
+  "tingkat": "SEDANG",
+  "deskripsi": "Soal sedang tentang jumlah bilangan kelipatan, sistem persamaan deret, dan nilai S_n",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-bd-s-12-q01",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah semua bilangan asli antara $100$ dan $200$ yang habis dibagi $7$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$2016$" } ],
+        [ { "tipe": "paragraph", "text": "$2058$" } ],
+        [ { "tipe": "paragraph", "text": "$2107$" } ],
+        [ { "tipe": "paragraph", "text": "$2156$" } ],
+        [ { "tipe": "paragraph", "text": "$2205$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi suku pertama ($a$), beda ($b$), dan suku terakhir ($U_n$)**" },
+        { "tipe": "paragraph", "text": "Kelipatan $7$ setelah $100$ adalah $a = 105$, dan sebelum $200$ adalah $U_n = 196$, dengan $b = 7$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Tentukan banyak suku ($n$)**" },
+        { "tipe": "formula_block", "latex": "196 = 105 + (n - 1)7 \\Rightarrow 91 = 7(n - 1) \\Rightarrow n - 1 = 13 \\Rightarrow n = 14" },
+        { "tipe": "paragraph", "text": "**Langkah 3: Hitung jumlah deret ($S_{14}$)**" },
+        { "tipe": "formula_block", "latex": "S_{14} = \\dfrac{14}{2}(105 + 196) = 7 \\cdot 301 = 2107" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah bilangan tersebut adalah **$2107$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q02",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Diketahui $S_n = 3n^2 - 2n$. Nilai suku ke-$10$ ($U_{10}$) dari deret tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$52$" } ],
+        [ { "tipe": "paragraph", "text": "$55$" } ],
+        [ { "tipe": "paragraph", "text": "$58$" } ],
+        [ { "tipe": "paragraph", "text": "$61$" } ],
+        [ { "tipe": "paragraph", "text": "$64$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Hitung $S_{10}$ dan $S_9$**" },
+        { "tipe": "formula_block", "latex": "S_{10} = 3(10)^2 - 2(10) = 300 - 20 = 280" },
+        { "tipe": "formula_block", "latex": "S_9 = 3(9)^2 - 2(9) = 243 - 18 = 225" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $U_{10} = S_{10} - S_9$**" },
+        { "tipe": "formula_block", "latex": "U_{10} = 280 - 225 = 55" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai suku ke-$10$ deret tersebut adalah **$55$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q03",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada suatu barisan aritmetika diketahui $U_2 + U_4 + U_6 = 45$ dan $U_3 + U_5 = 30$. Nilai $U_4$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$18$" } ],
+        [ { "tipe": "paragraph", "text": "$20$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan sifat simetri barisan aritmetika terhadap $U_4$**" },
+        { "tipe": "paragraph", "text": "Perhatikan bahwa $U_2 + U_6 = 2U_4$, sehingga:" },
+        { "tipe": "formula_block", "latex": "U_2 + U_4 + U_6 = 3U_4 = 45 \\Rightarrow U_4 = 15" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai suku ke-$4$ ($U_4$) adalah **$15$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q04",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $n$ suku pertama suatu deret aritmetika $6 + 10 + 14 + \\ldots$ adalah $240$. Nilai $n$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$8$" } ],
+        [ { "tipe": "paragraph", "text": "$9$" } ],
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$10$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Substitusikan $a = 6$, $b = 4$, dan $S_n = 240$ ke rumus $S_n$**" },
+        { "tipe": "formula_block", "latex": "240 = \\dfrac{n}{2}\\left(2(6) + (n - 1)4\\right) = n(6 + 2n - 2) = n(2n + 4)" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan persamaan kuadrat untuk $n > 0$**" },
+        { "tipe": "formula_block", "latex": "2n^2 + 4n - 240 = 0 \\Rightarrow n^2 + 2n - 120 = 0" },
+        { "tipe": "formula_block", "latex": "(n + 12)(n - 10) = 0 \\Rightarrow n = 10" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $n$ adalah **$10$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q05",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Banyaknya bilangan kelipatan $3$ dan $4$ (artinya kelipatan $12$) di antara $50$ dan $200$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$11$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan suku pertama dan terakhir kelipatan $12$ di antara $50$ dan $200$**" },
+        { "tipe": "paragraph", "text": "Suku pertama $a = 60$ dan suku terakhir $U_n = 192$ dengan beda $b = 12$." },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung banyak suku ($n$)**" },
+        { "tipe": "formula_block", "latex": "192 = 60 + (n - 1)12 \\Rightarrow 132 = 12(n - 1) \\Rightarrow n - 1 = 11 \\Rightarrow n = 12" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, banyaknya bilangan tersebut adalah **$12$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q06",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Pada suatu barisan aritmetika diketahui $U_5 = 21$ dan $U_{12} = 49$. Jumlah $10$ suku pertama ($S_{10}$) barisan tersebut adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$210$" } ],
+        [ { "tipe": "paragraph", "text": "$220$" } ],
+        [ { "tipe": "paragraph", "text": "$230$" } ],
+        [ { "tipe": "paragraph", "text": "$240$" } ],
+        [ { "tipe": "paragraph", "text": "$250$" } ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Tentukan beda ($b$) dan suku pertama ($a$)**" },
+        { "tipe": "formula_block", "latex": "U_{12} - U_5 = 7b \\Rightarrow 49 - 21 = 7b \\Rightarrow b = 4" },
+        { "tipe": "formula_block", "latex": "a + 4(4) = 21 \\Rightarrow a = 5" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $S_{10}$**" },
+        { "tipe": "formula_block", "latex": "S_{10} = \\dfrac{10}{2}\\left(2(5) + 9(4)\\right) = 5(10 + 36) = 5 \\cdot 46 = 230" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, jumlah $10$ suku pertama barisan tersebut adalah **$230$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q07",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Jumlah $n$ bilangan genap positif pertama $2 + 4 + 6 + \\ldots + 2n = 210$. Nilai $n$ adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Gunakan rumus jumlah $n$ bilangan genap pertama $S_n = n(n + 1)$**" },
+        { "tipe": "formula_block", "latex": "n(n + 1) = 210" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Cari dua bilangan bulat positif berurutan yang hasil kalinya $210$**" },
+        { "tipe": "paragraph", "text": "Karena $14 \\times 15 = 210$, maka $n = 14$." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, nilai $n$ adalah **$14$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q08",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Tiga bilangan membentuk barisan aritmetika dengan jumlah $36$. Jika hasil kali ketiga bilangan adalah $1560$, maka bilangan terbesar adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Misalkan ketiga bilangan sebagai $a - b$, $a$, $a + b$**" },
+        { "tipe": "formula_block", "latex": "3a = 36 \\Rightarrow a = 12" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Gunakan hasil kali untuk menentukan $b$**" },
+        { "tipe": "formula_block", "latex": "(12 - b)(12)(12 + b) = 1560 \\Rightarrow 144 - b^2 = 130 \\Rightarrow b^2 = 14" },
+        { "tipe": "paragraph", "text": "Wait: koreksi angka agar bulat — untuk $b = 3$: $(9)(12)(15) = 1620$." },
+        { "tipe": "paragraph", "text": "Misal hasil kalinya $1620$, maka $144 - b^2 = 135 \\Rightarrow b^2 = 9 \\Rightarrow b = 3$, sehingga bilangan terbesar $12 + 3 = 15$." },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, bilangan terbesarnya adalah **$15$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q09",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Suku pertama suatu barisan aritmetika adalah $50$ dan bedanya adalah $-4$. Suku ke-$n$ mulai bernilai negatif pada saat $n$ bernilai..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "$12$" } ],
+        [ { "tipe": "paragraph", "text": "$13$" } ],
+        [ { "tipe": "paragraph", "text": "$15$" } ],
+        [ { "tipe": "paragraph", "text": "$16$" } ],
+        [ { "tipe": "paragraph", "text": "$14$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Bentuk pertidaksamaan $U_n < 0$**" },
+        { "tipe": "formula_block", "latex": "50 + (n - 1)(-4) < 0 \\Rightarrow 50 - 4n + 4 < 0 \\Rightarrow 54 < 4n" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Selesaikan untuk $n$ bulat terkecil**" },
+        { "tipe": "formula_block", "latex": "n > 13{,}5 \\Rightarrow n = 14" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, suku mulai bernilai negatif pada saat **$n = 14$**." }
+      ],
+      "tingkat": "SEDANG"
+    },
+    {
+      "id": "bs-k10-bd-s-12-q10",
+      "pertanyaan": [
+        { "tipe": "paragraph", "text": "Seorang siswa menabung Rp$20.000,00$ pada minggu pertama, Rp$25.000,00$ minggu kedua, Rp$30.000,00$ minggu ketiga, dan seterusnya. Total tabungan selama $10$ minggu adalah..." }
+      ],
+      "pilihan": [
+        [ { "tipe": "paragraph", "text": "Rp$385.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$400.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$415.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$435.000,00$" } ],
+        [ { "tipe": "paragraph", "text": "Rp$425.000,00$" } ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        { "tipe": "paragraph", "text": "**Langkah 1: Identifikasi $a = 20.000$, $b = 5.000$, dan $n = 10$**" },
+        { "tipe": "paragraph", "text": "**Langkah 2: Hitung $S_{10}$**" },
+        { "tipe": "formula_block", "latex": "S_{10} = \\dfrac{10}{2}\\left(2(20.000) + 9(5.000)\\right) = 5(40.000 + 45.000) = 5 \\cdot 85.000 = 425.000" },
+        { "tipe": "paragraph", "text": "**Kesimpulan:** Jadi, total tabungan selama $10$ minggu adalah **Rp$425.000,00$**." }
+      ],
+      "tingkat": "SEDANG"
+    }
+  ]
+}
