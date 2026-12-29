@@ -1,0 +1,749 @@
+{
+  "id": "bs-k10-eks-sulit-21",
+  "nama": "Bank Soal Sulit - Paket 21",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-21-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah peserta pelatihan pada akhir putaran ke-t mengikuti $N(t)=9\\cdot 3^t$ (putaran 0 adalah kondisi awal). Putaran minimum agar jumlah mencapai sedikitnya 120 adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Karena basis lebih dari satu, jumlah terus naik."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(t)=9\\cdot 3^t"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Periksa putaran sebelum batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(2)=81<120"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Periksa putaran berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(3)=243\\geq 120"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)={}^{2}\\log (x-2)$ memenuhi $f(a)=3$. Tentukan $f(a-4)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan a dengan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-2=2^3\\Rightarrow a=10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung argumen setelah pengurangan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-4-2=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan logaritma nilai ini."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2}\\log 4=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$2$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $3^{{}^{3}\\log 9-{}^{3}\\log 27}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$243$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{3}\\log 9=2,\\quad {}^{3}\\log 27=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusikan selisih pada eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{2-3}=3^{-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{1}{3}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan ${}^{3}\\log ((x-4)^2)=2$ mempunyai dua solusi real. Berapakah hasil kali kedua solusi?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$25$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Argumen logaritma harus positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x\\ne 4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ubah ke bentuk eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(x-4)^2=3^{2}=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Ambil kedua kemungkinan tanda akar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=4\\pm 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Kalikan kedua akar yang memenuhi domain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(4-3)(4+3)=4^2-3^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$7$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $3^x+3^{x+4}=738$, tentukan $3^{x-1}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktorkan suku berpangkat sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^x(1+3^4)=738"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bagi kedua ruas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^x=\\dfrac{738}{82}=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi lagi dengan basis."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{x-1}=\\dfrac{9}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $3^{2x}=3^{7-x+5}$, tentukan $3x+1$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2x=7-x+5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kumpulkan suku x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3x=12\\Rightarrow x=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3x+1=3\\cdot 4+1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$13$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $x={}^{3}\\log 27$, tentukan $\\left({}^{9}\\log 19683\\right)-x$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{9}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{15}{2}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi untuk x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Nyatakan logaritma kedua sebagai rasio pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{9}\\log 19683=\\dfrac{9}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{9}{2}-3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{3}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)=a\\cdot 3^x+c$ memiliki $f(0)=14$ dan $f(1)=24$. Tentukan $f(2)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$45$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$126$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$24$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$36$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$54$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan kedua nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a+c=14,\\quad 3a+c=24"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Eliminasi c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3-1)a=10\\Rightarrow a=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "c=14-5=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(2)=5\\cdot 3^2+9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$54$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\sqrt[3]{19683}\\cdot\\sqrt{729}=3^x$, nilai $x$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$15$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Akar pangkat k membagi eksponen dengan k."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt[3]{19683}=3^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Sederhanakan akar kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt{729}=3^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3+3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$6$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-21-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $a=9$, nilai $\\left(a^{-\\dfrac{2}{2}}\\right)^{-3}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$243$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{729}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$729$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Nyatakan a sebagai basis yang sesuai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=3^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan pangkat dalam kurung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^{-\\dfrac{2}{2}}=3^{-2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan dengan pangkat luar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3^{-2})^{-3}=3^{6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$729$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "id": "bs-k10-eks-sulit-24",
+  "nama": "Bank Soal Sulit - Paket 24",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-24-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\dfrac{(2^3)^2}{2^3}=2^x$, tentukan $x+4$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Kalikan pangkat pada perpangkatan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(2^3)^2=2^{6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangi pangkat penyebut."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=6-3=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x+4=3+4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$7$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^x+2^{x+3}=144$, tentukan $2^{x-1}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktorkan suku berpangkat sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^x(1+2^3)=144"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bagi kedua ruas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^x=\\dfrac{144}{9}=16"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi lagi dengan basis."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{x-1}=\\dfrac{16}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$8$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $u={}^{3}\\log 27$ dan $v={}^{3}\\log 81$, tentukan $\\left({}^{81}\\log 2187\\right)\\cdot u-v$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{7}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{7}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{5}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{37}{4}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan dua nilai variabel."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "u=3,\\quad v=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ubah basis logaritma yang tersisa."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{81}\\log 2187=\\dfrac{7}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung sesuai urutan operasi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{7}{4}\\cdot 3-4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{5}{4}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Model percobaan menyisakan $\\dfrac{1}{2}$ dari jumlah sebelumnya setiap 3 jam. Jika jumlah awal 80 gram, berapa gram yang telah berkurang setelah 9 jam?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$80$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$70$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$60$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$75$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Hitung banyak periode."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=\\dfrac{9}{3}=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung jumlah yang tersisa."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M=80\\left(\\dfrac{1}{2}\\right)^3=10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan dari jumlah awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "80-10"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$70$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $x$ memenuhi $\\sqrt[3]{3^{11-5}}=3^x$. Tentukan $2x-3$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah akar menjadi pangkat pecahan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{\\dfrac{11-5}{3}}=3^x"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Samakan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=\\dfrac{6}{3}=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2x-3=2\\cdot 2-3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$1$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Model jumlah unduhan adalah $N(t)=9\\cdot 3^{\\dfrac{t}{5}}$, dengan t dalam menit. Jika jumlah mencapai 81, berapa nilai t?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$15$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bagi nilai akhir dengan nilai awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{\\dfrac{t}{5}}=\\dfrac{81}{9}=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gunakan logaritma basis yang sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{t}{5}={}^{3}\\log 9=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan panjang periode."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=5\\cdot 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$10$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $a=4$, nilai $\\left(a^{-\\dfrac{2}{2}}\\right)^{-3}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{64}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Nyatakan a sebagai basis yang sesuai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=2^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan pangkat dalam kurung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^{-\\dfrac{2}{2}}=2^{-2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan dengan pangkat luar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(2^{-2})^{-3}=2^{6}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$64$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)=a\\cdot 3^x+c$ memiliki $f(0)=11$ dan $f(1)=27$. Tentukan $f(3)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$216$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$297$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$75$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$213$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$219$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan kedua nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a+c=11,\\quad 3a+c=27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Eliminasi c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3-1)a=16\\Rightarrow a=8"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "c=11-8=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(3)=8\\cdot 3^3+3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$219$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $x={}^{3}\\log 27$, tentukan $\\left({}^{27}\\log 531441\\right)-x$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi untuk x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Nyatakan logaritma kedua sebagai rasio pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{27}\\log 531441=\\dfrac{12}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{12}{3}-3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$1$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-24-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)={}^{2}\\log (x-4)$ memenuhi $f(a)=2$. Tentukan $f(a-2)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan a dengan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-4=2^2\\Rightarrow a=8"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung argumen setelah pengurangan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-2-4=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan logaritma nilai ini."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2}\\log 2=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$1$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

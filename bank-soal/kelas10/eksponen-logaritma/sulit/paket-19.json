@@ -1,0 +1,749 @@
+{
+  "id": "bs-k10-eks-sulit-19",
+  "nama": "Bank Soal Sulit - Paket 19",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-19-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika ${}^{x}\\log 27=3$ dengan $x>0$ dan $x\\ne1$, tentukan $x+5$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah dari logaritma menjadi perpangkatan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^3=27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Basis harus positif dan bukan 1."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung ekspresi tujuan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x+5=3+5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$8$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan $2^{2x}-3\\cdot 2^x=4$ memiliki solusi real. Berapa nilai $x$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Misalkan t sebagai hasil perpangkatan positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=2^x>0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktorkan persamaan kuadrat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(t-4)(t+1)=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Akar negatif ditolak karena t positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=4=2^2\\Rightarrow x=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$2$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Untuk $a=2$ dan $b=5$, tentukan $\\dfrac{(a^{-4}b^4)^2}{a^{-9}b^{7}}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$50$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{5}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Distribusikan pangkat dua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(a^{-4}b^4)^2=a^{-8}b^{8}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan pangkat pembilang dan penyebut."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^{-8-(-9)}b^{8-7}=ab"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi nilai a dan b."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "ab=2\\cdot 5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$10$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah berkas arsip sekolah tumbuh menurut $N(t)=N_0r^t$ dengan $r>1$. Hari ke-2 ada 40 berkas dan hari ke-4 ada 160 berkas. Berapa jumlah pada hari ke-5?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$160$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$640$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$162$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$40$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$320$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bagi kedua pengamatan untuk menghilangkan nilai awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^{2}=\\dfrac{160}{40}=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ambil akar positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan jumlah terakhir dengan r."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(5)=160\\cdot 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$320$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Untuk fungsi $f(x)=3\\cdot2^{-x}$, tentukan hasil bagi $f(-4)$ dengan $f(4)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{256}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$256$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Masukkan x negatif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(-4)=3\\cdot 2^4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Masukkan x positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(4)=3\\cdot 2^{-4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi kedua nilai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{f(-4)}{f(4)}=2^{8}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$256$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Panjang dua objek adalah $4\\cdot10^{-7}$ m dan $4\\cdot10^{-4}$ m. Berapa kali panjang objek kedua dibandingkan pertama?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$100$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1000$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$100000000000$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1001$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{1000}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bentuk hasil bagi panjang kedua terhadap pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R=\\dfrac{4\\cdot10^{-4}}{4\\cdot10^{-7}}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Pisahkan koefisien dan kurangi pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R=\\dfrac{4}{4}\\cdot10^{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$1000$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $\\dfrac{{}^{3}\\log 81-{}^{3}\\log 243}{{}^{3}\\log 9}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{5}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{9}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{1}{2}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan nilai logaritma pembilang."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{3}\\log 81=4,\\quad {}^{3}\\log 243=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Tentukan penyebut."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{3}\\log 9=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi hasil."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{4-5}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-\\dfrac{1}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diketahui $\\dfrac{3^x}{3^y}=3$ dan $3^x(3^y)^2=81$. Berapa $x+3y$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan sifat pembagian dan perkalian."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x-y=1,\\quad x+2y=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan kedua persamaan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3y=3\\Rightarrow y=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi pada persamaan pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=1+1=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung nilai yang diminta."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x+3y=2+3\\cdot 1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$5$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tentukan nilai ${}^{81}\\log 9+{}^{9}\\log 9$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan rasio pangkat pada basis yang sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{81}\\log 9=\\dfrac{2}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Lakukan pada suku kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{9}\\log 9=\\dfrac{2}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan kedua pecahan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{2}{4}+\\dfrac{2}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{3}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-19-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika ${}^{2}\\log (x-3)+{}^{2}\\log 16={}^{2}\\log 96$, tentukan $x$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$99$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Argumen x-d harus positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x>3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gabungkan penjumlahan logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2}\\log (16(x-3))={}^{2}\\log 96"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Samakan argumen dan bagi faktor konstan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x-3=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Solusi memenuhi domain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$9$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

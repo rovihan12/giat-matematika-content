@@ -1,0 +1,749 @@
+{
+  "id": "bs-k10-eks-sulit-28",
+  "nama": "Bank Soal Sulit - Paket 28",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-28-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)=a\\cdot 3^x+c$ memiliki $f(0)=6$ dan $f(1)=12$. Tentukan $f(4)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$240$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$243$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$246$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$486$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$84$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan kedua nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a+c=6,\\quad 3a+c=12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Eliminasi c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3-1)a=6\\Rightarrow a=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan c."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "c=6-3=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung nilai fungsi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "f(4)=3\\cdot 3^4+3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$246$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Fungsi $f(x)={}^{2}\\log (x-4)$ memenuhi $f(a)=3$. Tentukan $f(a-6)$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Tentukan a dengan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-4=2^3\\Rightarrow a=12"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung argumen setelah pengurangan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a-6-4=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Tentukan logaritma nilai ini."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2}\\log 2=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$1$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $a=27$, nilai $\\left(a^{-\\dfrac{3}{3}}\\right)^{-3}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$19684$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$19683$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{19683}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$729$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Nyatakan a sebagai basis yang sesuai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a=3^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan pangkat dalam kurung."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^{-\\dfrac{3}{3}}=3^{-3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan dengan pangkat luar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3^{-3})^{-3}=3^{9}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$19683$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan ${}^{2}\\log ((x-2)^2)=4$ mempunyai dua solusi real. Berapakah hasil kali kedua solusi?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Argumen logaritma harus positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x\\ne 2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ubah ke bentuk eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(x-2)^2=2^{4}=16"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Ambil kedua kemungkinan tanda akar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=2\\pm 4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Kalikan kedua akar yang memenuhi domain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(2-4)(2+4)=2^2-4^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-12$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah peserta tantangan membaca pada akhir putaran ke-t mengikuti $N(t)=6\\cdot 3^t$ (putaran 0 adalah kondisi awal). Putaran minimum agar jumlah mencapai sedikitnya 439 adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Karena basis lebih dari satu, jumlah terus naik."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(t)=6\\cdot 3^t"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Periksa putaran sebelum batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(3)=162<439"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Periksa putaran berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(4)=486\\geq 439"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$4$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\sqrt[2]{256}\\cdot\\sqrt{256}=2^x$, nilai $x$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$0$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Akar pangkat k membagi eksponen dengan k."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt[2]{256}=2^4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Sederhanakan akar kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt{256}=2^4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=4+4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$8$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $x={}^{2}\\log 4$, tentukan $\\left({}^{16}\\log 64\\right)-x$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{1}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{7}{2}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi untuk x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Nyatakan logaritma kedua sebagai rasio pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{16}\\log 64=\\dfrac{6}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{6}{4}-2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-\\dfrac{1}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^{3x}=2^{7-x+5}$, tentukan $3x+1$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3x=7-x+5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kumpulkan suku x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4x=12\\Rightarrow x=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3x+1=3\\cdot 3+1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$10$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $2^{{}^{2}\\log 16-{}^{2}\\log 32}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$512$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{2}\\log 16=4,\\quad {}^{2}\\log 32=5"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusikan selisih pada eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{4-5}=2^{-1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{1}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-28-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^x+2^{x+3}=576$, tentukan $2^{x-1}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$128$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktorkan suku berpangkat sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^x(1+2^3)=576"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bagi kedua ruas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^x=\\dfrac{576}{9}=64"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Bagi lagi dengan basis."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{x-1}=\\dfrac{64}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$32$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

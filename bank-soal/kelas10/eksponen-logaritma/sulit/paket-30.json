@@ -1,0 +1,757 @@
+{
+  "id": "bs-k10-eks-sulit-30",
+  "nama": "Bank Soal Sulit - Paket 30",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-30-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\left(\\dfrac{1}{2^2}\\right)^x=2^{2-16}$, berapakah $x^2$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$49$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$36$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-49$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$64$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah basis pecahan menjadi pangkat negatif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(2^{-2})^x=2^{-2x}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Samakan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "-2x=2-16\\Rightarrow x=7"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kuadratkan nilai x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^2=7^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$49$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Dua sistem penyimpanan mengikuti $A(t)=64\\cdot2^t$ dan $B(t)=8\\cdot4^t$ dengan t dalam jam. Pada jam keberapa keduanya memiliki kapasitas yang sama?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan kedua fungsi dan ubah basis 4."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "64\\cdot2^t=8\\cdot2^{2t}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Bagi dengan faktor bersama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^3=2^t"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Samakan eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "t=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Tentukan nilai ${}^{27}\\log 27+{}^{27}\\log 9$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{5}{6}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{5}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{5}{3}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan rasio pangkat pada basis yang sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{27}\\log 27=\\dfrac{3}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Lakukan pada suku kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{27}\\log 9=\\dfrac{2}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan kedua pecahan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{3}{3}+\\dfrac{2}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{5}{3}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Diketahui $\\dfrac{2^x}{2^y}=8$ dan $2^x(2^y)^2=64$. Berapa $x+3y$?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan sifat pembagian dan perkalian."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x-y=3,\\quad x+2y=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan kedua persamaan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3y=3\\Rightarrow y=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi pada persamaan pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3+1=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Hitung nilai yang diminta."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x+3y=4+3\\cdot 1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$7$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sebuah indeks sinyal didefinisikan $I(P)={}^{10}\\log P$. Dua sinyal mempunyai P sebesar 1000000 dan 10. Berapa selisih indeks pertama dan kedua?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Hitung indeks pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "I(1000000)=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Hitung indeks kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "I(10)=1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kurangkan menurut urutan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "6-1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$5$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika ${}^{3}\\log (x-3)+{}^{3}\\log 81={}^{3}\\log 891$, tentukan $x$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$15$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$894$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$14$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Argumen x-d harus positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x>3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Gabungkan penjumlahan logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{3}\\log (81(x-3))={}^{3}\\log 891"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Samakan argumen dan bagi faktor konstan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x-3=11"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Solusi memenuhi domain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=14"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$14$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^x=\\dfrac{(8)^2}{16}$, tentukan nilai $2^{x+1}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$32$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$16$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1024$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$8$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah pembilang dan penyebut ke basis sama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^x=\\dfrac{2^{6}}{2^4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Samakan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=6-4=2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung pangkat berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "2^{x+1}=2^{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$8$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah berkas arsip sekolah tumbuh menurut $N(t)=N_0r^t$ dengan $r>1$. Hari ke-1 ada 27 berkas dan hari ke-4 ada 729 berkas. Berapa jumlah pada hari ke-5?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$732$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2187$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$27$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$729$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6561$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Bagi kedua pengamatan untuk menghilangkan nilai awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r^{3}=\\dfrac{729}{27}=27"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ambil akar positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "r=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan jumlah terakhir dengan r."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(5)=729\\cdot 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$2187$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai ${}^{\\dfrac{1}{2}}\\log 16+{}^{8}\\log 4$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{10}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{14}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{14}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-\\dfrac{5}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Basis kebalikan menghasilkan pangkat negatif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{\\dfrac{1}{2}}\\log 16=-4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Nyatakan logaritma kedua sebagai rasio pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{8}\\log 4=\\dfrac{2}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "-4+\\dfrac{2}{3}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-\\dfrac{10}{3}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-30-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Untuk $a=2$ dan $b=3$, tentukan $\\dfrac{(a^{-3}b^2)^2}{a^{-7}b^{3}}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$18$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{2}{3}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Distribusikan pangkat dua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(a^{-3}b^2)^2=a^{-6}b^{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kurangkan pangkat pembilang dan penyebut."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "a^{-6-(-7)}b^{4-3}=ab"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi nilai a dan b."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "ab=2\\cdot 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$6$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}

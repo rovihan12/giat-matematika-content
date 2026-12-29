@@ -1,0 +1,741 @@
+{
+  "id": "bs-k10-eks-sulit-18",
+  "nama": "Bank Soal Sulit - Paket 18",
+  "kelas": 10,
+  "kategori": "Eksponen dan Logaritma",
+  "tingkat": "SULIT",
+  "deskripsi": "Sifat eksponen, persamaan dan fungsi eksponensial, serta pengayaan logaritma",
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "bs-k10-eks-sulit-18-q01",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $\\left({}^{4}\\log 16\\right)\\left({}^{16}\\log 16\\right)+{}^{16}\\log 4$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{5}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{3}{2}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{2}$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Sederhanakan perkalian logaritma berantai."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{4}{2}\\cdot\\dfrac{4}{4}=\\dfrac{4}{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Logaritma terakhir."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{16}\\log 4=\\dfrac{2}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{4}{2}+\\dfrac{2}{4}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$\\dfrac{5}{2}$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q02",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jumlah peserta simulasi pada akhir putaran ke-t mengikuti $N(t)=4\\cdot 3^t$ (putaran 0 adalah kondisi awal). Putaran minimum agar jumlah mencapai sedikitnya 195 adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Karena basis lebih dari satu, jumlah terus naik."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(t)=4\\cdot 3^t"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Periksa putaran sebelum batas."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(3)=108<195"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Periksa putaran berikutnya."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "N(4)=324\\geq 195"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$4$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q03",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan $3^{x^2+28}=3^{11x}$ memiliki dua akar real. Selisih akar terbesar dan terkecil adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$28$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x^2-11x+28=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktorkan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(x-4)(x-7)=0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung selisih akar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "7-4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q04",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $2^{4x}=2^{17-x+3}$, tentukan $3x+1$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$13$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$5$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ]
+      ],
+      "jawaban_benar": 0,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Samakan eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "4x=17-x+3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kumpulkan suku x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "5x=20\\Rightarrow x=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Substitusi."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3x+1=3\\cdot 4+1"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$13$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q05",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $x$ yang memenuhi ${}^{2}\\log \\dfrac{x+6}{x}=2$ dengan $x>0$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$4$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Ubah ke bentuk eksponen dengan x positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{x+6}{x}=2^2=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Kalikan dengan x."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(4-1)x=6"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Selesaikan dan periksa syarat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=2>0"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$2$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q06",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Persamaan ${}^{3}\\log ((x-3)^2)=4$ mempunyai dua solusi real. Berapakah hasil kali kedua solusi?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$90$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-72$"
+          }
+        ]
+      ],
+      "jawaban_benar": 4,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Argumen logaritma harus positif."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x\\ne 3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Ubah ke bentuk eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(x-3)^2=3^{4}=81"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Ambil kedua kemungkinan tanda akar."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3\\pm 9"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 4:** Kalikan kedua akar yang memenuhi domain."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "(3-9)(3+9)=3^2-9^2"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$-72$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q07",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\sqrt[4]{531441}\\cdot\\sqrt{6561}=3^x$, nilai $x$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$11$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$7$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$12$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$20$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$-1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 1,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Akar pangkat k membagi eksponen dengan k."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt[4]{531441}=3^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Sederhanakan akar kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\sqrt{6561}=3^4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Jumlahkan pangkat."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "x=3+4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$7$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q08",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Sistem pemurnian menyisakan setengah zat setiap tahap selama 3 tahap pertama. Pada masing-masing dari 1 tahap berikutnya, jumlahnya menjadi seperempat dari sebelumnya. Jika awalnya 1536 gram, berapa gram tersisa?"
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$384$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$6$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$48$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$96$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$192$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktor tahap pertama."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R_1=\\left(\\dfrac12\\right)^3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktor tahap kedua."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "R_2=\\left(\\dfrac14\\right)^1=\\left(\\dfrac12\\right)^{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Kalikan faktor dengan jumlah awal."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "M=1536\\left(\\dfrac12\\right)^{5}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$48$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q09",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Nilai $3^{{}^{3}\\log 81-{}^{3}\\log 27}$ adalah ..."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$2187$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$\\dfrac{1}{3}$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$3$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ]
+      ],
+      "jawaban_benar": 3,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Gunakan definisi logaritma."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "{}^{3}\\log 81=4,\\quad {}^{3}\\log 27=3"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Substitusikan selisih pada eksponen."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{4-3}=3^{1}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$3$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    },
+    {
+      "id": "bs-k10-eks-sulit-18-q10",
+      "pertanyaan": [
+        {
+          "tipe": "paragraph",
+          "text": "Jika $\\dfrac{3^4+3^{8}}{82}=3^x$, tentukan $3^{x-2}$."
+        }
+      ],
+      "pilihan": [
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$1$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$729$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$9$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$10$"
+          }
+        ],
+        [
+          {
+            "tipe": "paragraph",
+            "text": "$81$"
+          }
+        ]
+      ],
+      "jawaban_benar": 2,
+      "pembahasan": [
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 1:** Faktorkan pangkat terkecil."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "\\dfrac{3^4(1+3^4)}{82}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 2:** Faktor kurung sama dengan penyebut."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^x=3^4\\Rightarrow x=4"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Langkah 3:** Hitung pangkat tujuan."
+        },
+        {
+          "tipe": "formula_block",
+          "latex": "3^{x-2}=3^{2}"
+        },
+        {
+          "tipe": "paragraph",
+          "text": "**Kesimpulan:** Jadi, jawabannya adalah **$9$**."
+        }
+      ],
+      "tingkat": "SULIT"
+    }
+  ]
+}
